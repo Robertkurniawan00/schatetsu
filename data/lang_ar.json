@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "ar_x1",
+    "prompt": "مَا اسْمُكَ؟ — اِسْمِي ( ＿＿ )",
+    "reading": "mā smuka?",
+    "question": "Cara menjawab pertanyaan 'Siapa namamu?' dengan tepat (APT A1):",
+    "answer": "طَارِقٌ، أَهْلًا وَسَهْلًا",
+    "distractors": [
+      "السَّاعَةُ الثَّالِثَةُ",
+      "فِي الْمَدِينَةِ",
+      "شُكْرًا كَثِيرًا"
+    ],
+    "meaning_id": "nama saya Thariq, salam kenal",
+    "meaning_en": "my name is Tariq, welcome",
+    "example": "مَا اسْمُكِ؟ — اِسْمِي سَارَةُ.",
+    "explanation": "مَا اسْمُكَ (laki-laki) / مَا اسْمُكِ (perempuan).",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "APT A1",
+    "speakText": "ما اسمك؟ اسمي طارق"
+  },
+  {
+    "id": "ar_x2",
+    "prompt": "الحُرُوفُ الشَّمْسِيَّةُ وَالقَمَرِيَّةُ (الشَّمْس / القَمَر)",
+    "reading": "alif-lam syamsiyah & qamariyah",
+    "question": "Pada kata 「الشَّمْسُ」 (matahari), huruf لْ pada 「ال」:",
+    "answer": "Melebur ke huruf ش bertasydid (tidak dibaca lam-nya)",
+    "distractors": [
+      "Selalu dibaca jelas 'al-' keras",
+      "Dihilangkan beserta alifnya di tulisan",
+      "Mengubah vokal menjadi tanwin akhir"
+    ],
+    "meaning_id": "asimilasi alif-lam syamsiyah",
+    "meaning_en": "sun-letter assimilation",
+    "example": "الشَّمْسُ (asy-syamsu) vs القَمَرُ (al-qamaru).",
+    "explanation": "Kaidah baca wajib saat membaca teks Arab fusha.",
+    "level": 1,
+    "section": "script",
+    "examTag": "APT Script",
+    "speakText": "الشمس القمر"
+  },
+  {
+    "id": "ar_x3",
+    "prompt": "أَيْنَ ( ＿＿ )؟ — هُوَ فِي الْمَكْتَبِ.",
+    "reading": "ayna...",
+    "question": "Tanya lokasi kata benda maskulin tunggal:",
+    "answer": "الْمُدِيرُ",
+    "distractors": [
+      "الْمُدِيرَةُ",
+      "هِيَ",
+      "كَيْفَ"
+    ],
+    "meaning_id": "di mana direktur itu?",
+    "meaning_en": "where is the manager?",
+    "example": "أَيْنَ الكِتَابُ؟ — هُوَ عَلَى الطَّاوِلَةِ.",
+    "explanation": "هُوَ (dia lk.) merujuk ke mudzakkar (الْمُدِيرُ).",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "APT A1",
+    "speakText": "أين المدير؟ هو في المكتب"
+  },
+  {
+    "id": "ar_x4",
+    "prompt": "تَقَعُ الْمَدِينَةُ ( ＿＿ ) سَاحِلِ الْبَحْرِ.",
+    "reading": "taqaʿu al-madīnatu...",
+    "question": "Huruf jar yang berpasangan dengan posisi 'di atas/di tepi pantai':",
+    "answer": "عَلَى",
+    "distractors": [
+      "عَنْ",
+      "بِـ",
+      "مُنْذُ"
+    ],
+    "meaning_id": "kota itu terletak di pantai",
+    "meaning_en": "located on the sea coast",
+    "example": "يَقَعُ الْمَتْحَفُ فِي وَسَطِ الْمَدِينَةِ.",
+    "explanation": "عَلَى سَاحِلِ = di pesisir pantai.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "APT A2",
+    "speakText": "تقع المدينة على ساحل البحر"
+  },
+  {
+    "id": "ar_x5",
+    "prompt": "تَنْظِيمُ الْوَقْتِ",
+    "reading": "tanẓīmu al-waqti",
+    "question": "Apa arti istilah produktivitas kerja ini?",
+    "answer": "Manajemen / pengaturan waktu",
+    "distractors": [
+      "Pembatalan jadwal kerja",
+      "Pengukuran jarak jauh",
+      "Penambahan jam lembur"
+    ],
+    "meaning_id": "manajemen waktu",
+    "meaning_en": "time management",
+    "example": "تَنْظِيمُ الْوَقْتِ مُهِمٌّ لِلنَّجَاحِ الدِّرَاسِيِّ.",
+    "explanation": "نَظَّمَ (mengatur) -> تَنْظِيمٌ (pengaturan).",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "APT B1",
+    "speakText": "تنظيم الوقت"
+  },
+  {
+    "id": "ar_x6",
+    "prompt": "هَؤُلَاءِ ( ＿＿ ) مُجْتَهِدُونَ.",
+    "reading": "hāʾulāʾi...",
+    "question": "Pilih bentuk jamak mudzakkar salim berakal yang cocok untuk 'هَؤُلَاءِ':",
+    "answer": "مُهَنْدِسُونَ",
+    "distractors": [
+      "مُهَنْدِسٌ",
+      "مُهَنْدِسَانِ",
+      "مُهَنْدِسَةٌ"
+    ],
+    "meaning_id": "mereka ini para insinyur yang tekun",
+    "meaning_en": "these are diligent engineers",
+    "example": "هَؤُلَاءِ مُعَلِّمُونَ مُخْلِصُونَ.",
+    "explanation": "Jamak mudzakkar salim berakhiran ـُونَ pada posisi marfu’.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "APT B1",
+    "speakText": "هؤلاء مهندسون مجتهدون"
+  },
+  {
+    "id": "ar_x7",
+    "prompt": "الْمُحَاضَرَةُ التَّعْلِيمِيَّةُ",
+    "reading": "al-muḥāḍaratu",
+    "question": "Apa arti kata الْمُحَاضَرَةُ di lingkungan kampus (APT B1/B2)?",
+    "answer": "Kuliah / ceramah akademik",
+    "distractors": [
+      "Lapangan olahraga",
+      "Kantin mahasiswa",
+      "Kartu perpustakaan"
+    ],
+    "meaning_id": "kuliah / ceramah ilmiah",
+    "meaning_en": "academic lecture",
+    "example": "حَضَرَ الطُّلَّابُ مُحَاضَرَةً عَنِ التَّارِيخِ.",
+    "explanation": "Akar kata ح-ض-ر = hadir/ceramah.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "APT B1",
+    "speakText": "المحاضرة التعليمية"
+  },
+  {
+    "id": "ar_x8",
+    "prompt": "كُلَّمَا اجْتَهَدَ الإِنْسَانُ، ( ＿＿ ) فُرَصُ نَجَاحِهِ.",
+    "reading": "kullamā jtahada...",
+    "question": "Lengkapi korelasi kondisional 'Semakin giat berusaha, semakin bertambah peluangnya':",
+    "answer": "زَادَتْ",
+    "distractors": [
+      "نَقَصَتْ",
+      "انْعَدَمَتْ",
+      "غَابَتْ"
+    ],
+    "meaning_id": "semakin bertambah peluang suksesnya",
+    "meaning_en": "the greater his chances of success",
+    "example": "كُلَّمَا قَرَأْتَ أَكْثَرَ، اتَّسَعَتْ مَعْرِفَتُكَ.",
+    "explanation": "كُلَّمَا A، B = setiap kali/semakin A, maka B.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "APT B2",
+    "speakText": "كلما اجتهد الإنسان زادت فرص نجاحه"
+  },
+  {
+    "id": "ar_x9",
+    "prompt": "\"تُشِيرُ الإِحْصَائِيَّاتُ إِلَى ارْتِفَاعِ نِسْبَةِ القِرَاءَةِ الرَّقْمِيَّةِ.\"",
+    "reading": "reading B2",
+    "question": "Makna kalimat laporan resmi ini:",
+    "answer": "Statistik menunjukkan peningkatan persentase bacaan digital",
+    "distractors": [
+      "Jumlah pembaca buku menurun hingga nol persen",
+      "Perpustakaan melarang penggunaan perangkat digital",
+      "Belum ada data statistik mengenai minat baca"
+    ],
+    "meaning_id": "statistik tunjukkan kenaikan baca digital",
+    "meaning_en": "statistics show rise in digital reading",
+    "example": "تُشِيرُ الدِّرَاسَاتُ إِلَى أَهَمِّيَّةِ التَّعَلُّمِ الْمُسْتَمِرِّ.",
+    "explanation": "إِحْصَائِيَّاتُ = statistik; رَقْمِيَّةٌ = digital.",
+    "level": 3,
+    "section": "reading",
+    "examTag": "APT B2",
+    "speakText": "تشير الإحصائيات إلى ارتفاع نسبة القراءة الرقمية"
+  },
+  {
+    "id": "ar_x10",
+    "prompt": "لَيْسَ مِنَ السَّهْلِ تَحْقِيقُ التَّوَازُنِ دُونَ تَخْطِيطٍ مُسْبَقٍ.",
+    "reading": "C1 prose",
+    "question": "Apa arti kata التَّوَازُنُ dan تَخْطِيطٍ مُسْبَقٍ?",
+    "answer": "Keseimbangan & perencanaan matang sebelumnya",
+    "distractors": [
+      "Kecepatan tinggi & keberuntungan mendadak",
+      "Persaingan ketat & pengeluaran besar",
+      "Kemudahan teknis & peralatan mahal"
+    ],
+    "meaning_id": "keseimbangan tanpa perencanaan dini",
+    "meaning_en": "balance without prior planning",
+    "example": "يَتَطَلَّبُ النَّجَاحُ تَخْطِيطًا مُسْبَقًا.",
+    "explanation": "وَزَنَ -> تَوَازُن (keseimbangan); خَطَّطَ -> تَخْطِيط (perencanaan).",
+    "level": 4,
+    "section": "reading",
+    "examTag": "APT C1",
+    "speakText": "تحقيق التوازن دون تخطيط مسبق"
+  },
+  {
+    "id": "ar_x11",
+    "prompt": "تَفَاقَمَتِ الْمُشْكِلَةُ",
+    "reading": "tafāqamat C1",
+    "question": "Makna verba resmi laras berita C1/C2 ini:",
+    "answer": "Masalahnya semakin memburuk / kian meruncing",
+    "distractors": [
+      "Masalah langsung terselesaikan dengan damai",
+      "Masalah sengaja disembunyikan sementara",
+      "Masalah berubah menjadi keuntungan"
+    ],
+    "meaning_id": "bertambah parah / meruncing",
+    "meaning_en": "worsened / escalated severely",
+    "example": "يَجِبُ التَّدَخُّلُ السَّرِيعُ قَبْلَ أَنْ تَتَفَاقَمَ الأَزْمَةُ.",
+    "explanation": "تَفَاقَمَ = meningkat ke arah genting/buruk.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "APT C1",
+    "speakText": "تفاقمت المشكلة"
+  },
+  {
+    "id": "ar_x12",
+    "prompt": "طَالَبَ الْخُبَرَاءُ بِإِيجَادِ حُلُولٍ جَذْرِيَّةٍ لَا مُسَكِّنَاتٍ مُؤَقَّتَةٍ.",
+    "reading": "Native C2",
+    "question": "Perbedaan makna حُلُولٍ جَذْرِيَّةٍ dengan مُسَكِّنَاتٍ مُؤَقَّتَةٍ:",
+    "answer": "Solusi tuntas hingga ke akar vs pereda sementara",
+    "distractors": [
+      "Solusi mahal vs solusi gratis tanpa syarat",
+      "Kebijakan lokal vs perjanjian internasional",
+      "Laporan tertulis vs pidato lisan"
+    ],
+    "meaning_id": "solusi mendasar vs pereda sementara",
+    "meaning_en": "root-cause solutions vs temporary band-aids",
+    "example": "نَحْتَاجُ إِلَى إِصْلَاحٍ جَذْرِيٍّ فِي النِّظَامِ التَّعْلِيمِيِّ.",
+    "explanation": "جَذْرٌ (akar) -> جَذْرِيٌّ (fundamental/mengakar).",
+    "level": 5,
+    "section": "reading",
+    "examTag": "APT Native",
+    "speakText": "إيجاد حلول جذرية لا مسكنات مؤقتة"
+  },
+  {
+    "id": "ar_x13",
+    "prompt": "رُبَّ ضَارَّةٍ نَافِعَةٌ",
+    "reading": "ḥikmah Native",
+    "question": "Padanan makna pepatah klasik Arab ini dalam bahasa Indonesia:",
+    "answer": "Ada hikmah tersembunyi di balik musibah (blessing in disguise)",
+    "distractors": [
+      "Kerugian kecil selalu berujung kegagalan besar",
+      "Jangan menunda pekerjaan di pagi hari",
+      "Semua orang akan menuai kemalasan"
+    ],
+    "meaning_id": "hikmah di balik kesulitan",
+    "meaning_en": "a blessing in disguise",
+    "example": "رُبَّ ضَارَّةٍ نَافِعَةٌ؛ فَقَدْ تَعَلَّمْنَا الكَثِيرَ مِنْ تِلْكَ التَّجْرِبَةِ.",
+    "explanation": "Pepatah fusha paling otentik di dunia Arab.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "APT Native",
+    "speakText": "رب ضارة نافعة"
+  },
+  {
+    "id": "ar_x14",
+    "prompt": "التَّنْوِينُ: كِتَابٌ / كِتَابًا / كِتَابٍ",
+    "reading": "tanwin dasar",
+    "question": "Bagaimana cara membaca tanda tanwin fathatain (ـًا) pada kata كِتَابًا?",
+    "answer": "[ban] — bunyi -an di akhir kata",
+    "distractors": [
+      "[bun] — bunyi -un di akhir kata",
+      "[bin] — bunyi -in di akhir kata",
+      "[ba] — tanpa bunyi nun"
+    ],
+    "meaning_id": "tanwin fathah (-an)",
+    "meaning_en": "fathatain nunation (-an)",
+    "example": "قَرَأْتُ كِتَابًا مُفِيدًا.",
+    "explanation": "Tanwin fathatain (ـًا) dilafalkan -an, dhammatain -un, kasratain -in.",
+    "level": 1,
+    "section": "script",
+    "examTag": "APT Lv.1",
+    "speakText": "قَرَأْتُ كِتَابًا"
+  },
+  {
+    "id": "ar_x15",
+    "prompt": "أَنَا أَشْرَبُ ( ＿＿ ) كُلَّ صَبَاحٍ.",
+    "reading": "kosakata harian",
+    "question": "Pilih kata benda minuman \"kopi\" dalam bahasa Arab:",
+    "answer": "الْقَهْوَةَ",
+    "distractors": [
+      "الْكُرْسِيَّ",
+      "الْقَلَمَ",
+      "الْمَكْتَبَةَ"
+    ],
+    "meaning_id": "kopi",
+    "meaning_en": "coffee",
+    "example": "أَشْرَبُ الْقَهْوَةَ قَبْلَ الذَّهَابِ إِلَى الْعَمَلِ.",
+    "explanation": "الْقَهْوَة = kopi.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "APT Lv.1",
+    "speakText": "أَشْرَبُ الْقَهْوَةَ"
+  },
+  {
+    "id": "ar_x16",
+    "prompt": "الْكِتَابُ ( ＿＿ ) الطَّاوِلَةِ.",
+    "reading": "huruf jarr",
+    "question": "Preposisi tempat yang berarti \"di atas meja\":",
+    "answer": "عَلَى",
+    "distractors": [
+      "إِلَى",
+      "عَنْ",
+      "مِنْ"
+    ],
+    "meaning_id": "di atas",
+    "meaning_en": "on / upon",
+    "example": "الْحَاسُوبُ عَلَى الطَّاوِلَةِ.",
+    "explanation": "عَلَى berarti di atas permukaan sesuatu.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "APT Lv.1",
+    "speakText": "الْكِتَابُ عَلَى الطَّاوِلَةِ"
+  },
+  {
+    "id": "ar_x17",
+    "prompt": "صَبَاحُ الْخَيْرِ — صَبَاحُ ( ＿＿ )",
+    "reading": "sapaan pagi",
+    "question": "Balasan baku untuk sapaan \"صَبَاحُ الْخَيْرِ\" (Selamat pagi):",
+    "answer": "النُّورِ",
+    "distractors": [
+      "الْمَسَاءِ",
+      "الْمَاءِ",
+      "الْبَيْتِ"
+    ],
+    "meaning_id": "selamat pagi juga (balasan)",
+    "meaning_en": "good morning response",
+    "example": "صَبَاحُ الْخَيْرِ يَا أُسْتَاذُ! — صَبَاحُ النُّورِ!",
+    "explanation": "Sapaan صَبَاحُ الْخَيْرِ dijawab صَبَاحُ النُّورِ (pagi yang bercahaya).",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "APT Lv.1",
+    "speakText": "صَبَاحُ النُّورِ"
+  },
+  {
+    "id": "ar_x18",
+    "prompt": "هِيَ ( ＿＿ ) الدَّرْسَ الآنَ.",
+    "reading": "fiil mudhari muannats",
+    "question": "Pilih kata kerja masa kini untuk subjek perempuan tunggal \"هِيَ\":",
+    "answer": "تَكْتُبُ",
+    "distractors": [
+      "يَكْتُبُ",
+      "أَكْتُبُ",
+      "نَكْتُبُ"
+    ],
+    "meaning_id": "dia (pr) sedang menulis",
+    "meaning_en": "she is writing",
+    "example": "هِيَ تَكْتُبُ الدَّرْسَ فِي دَفْتَرِهَا.",
+    "explanation": "Mudhari untuk هِيَ diawali huruf تَـ (تَكْتُبُ).",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "APT Lv.1",
+    "speakText": "هِيَ تَكْتُبُ الدَّرْسَ الآنَ"
+  },
+  {
+    "id": "ar_x19",
+    "prompt": "الْمَسْتَشْفَى",
+    "reading": "al-mustasyfa",
+    "question": "Apa arti kata benda tempat \"الْمُستَشْفَى\"?",
+    "answer": "Rumah sakit",
+    "distractors": [
+      "Kantor pos",
+      "Bandara internasional",
+      "Toko buku"
+    ],
+    "meaning_id": "rumah sakit",
+    "meaning_en": "hospital",
+    "example": "يَعْمَلُ الطَّبِيبُ فِي الْمُسْتَشْفَى.",
+    "explanation": "Akar ش-ف-ي (kesembuhan) -> الْمُسْتَشْفَى (tempat mencari kesembuhan/RS).",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "APT Lv.1",
+    "speakText": "الْمُسْتَشْفَى"
+  },
+  {
+    "id": "ar_x20",
+    "prompt": "نَحْنُ ( ＿＿ ) فِي الْمَدْرَسَةِ.",
+    "reading": "dhamir jamak",
+    "question": "Kata benda jamak maskulin beraturan untuk \"kami adalah para pelajar\":",
+    "answer": "طُلَّابٌ",
+    "distractors": [
+      "طَالِبٌ",
+      "طَالِبَةٌ",
+      "مَكْتَبَةٌ"
+    ],
+    "meaning_id": "para siswa/mahasiswa",
+    "meaning_en": "students",
+    "example": "نَحْنُ طُلَّابٌ فِي قِسْمِ اللُّغَاتِ.",
+    "explanation": "طَالِبٌ tunggal, طُلَّابٌ adalah jamak taksir (para pelajar).",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "APT Lv.1",
+    "speakText": "نَحْنُ طُلَّابٌ فِي الْمَدْرَسَةِ"
+  },
+  {
+    "id": "ar_x21",
+    "prompt": "\"تُفْتَحُ الْمَكْتَبَةُ مِنَ السَّاعَةِ الثَّامِنَةِ صَبَاحًا حَتَّى الرَّابِعَةِ مَسَاءً.\"",
+    "reading": "bacaan waktu APT 1",
+    "question": "Kapan perpustakaan buka menurut pengumuman singkat ini?",
+    "answer": "Dari pukul 8 pagi hingga 4 sore",
+    "distractors": [
+      "Dari pukul 6 pagi hingga 12 siang",
+      "Sepanjang malam saja",
+      "Hanya setiap hari Minggu"
+    ],
+    "meaning_id": "buka pukul 08.00–16.00",
+    "meaning_en": "open from 8 a.m. to 4 p.m.",
+    "example": "تُفْتَحُ الْمَكْتَبَةُ كُلَّ يَوْمٍ صَبَاحًا.",
+    "explanation": "الثَّامِنَةِ (8) صَبَاحًا (pagi) حَتَّى (sampai) الرَّابِعَةِ (4) مَسَاءً (sore).",
+    "level": 1,
+    "section": "reading",
+    "examTag": "APT Lv.1",
+    "speakText": "تُفْتَحُ الْمَكْتَبَةُ مِنَ الثَّامِنَةِ حَتَّى الرَّابِعَةِ"
+  },
+  {
+    "id": "ar_x22",
+    "prompt": "التَّاءُ الْمَرْبُوطَةُ (ة) وَالْهَاءُ (ه)",
+    "reading": "ta marbutah",
+    "question": "Manakah kata benda muannats yang diakhiri Ta Marbutah (ة) dengan dua titik?",
+    "answer": "مَدِينَةٌ (kota)",
+    "distractors": [
+      "وَجْهٌ (wajah)",
+      "مِيَاهٌ (air)",
+      "إِلَيْهِ (kepadanya)"
+    ],
+    "meaning_id": "ta marbutah penanda muannats",
+    "meaning_en": "feminine marker ta marbutah",
+    "example": "تَقَعُ مَدِينَةُ جَاكَرْتَا فِي جَزِيرَةِ جَاوَةَ.",
+    "explanation": "ة di akhir nomina (مَدِينَةٌ, سَيَّارَةٌ) berbunyi [t] saat disambung (idhofah/tanwin).",
+    "level": 2,
+    "section": "script",
+    "examTag": "APT Lv.2",
+    "speakText": "مَدِينَةٌ جَمِيلَةٌ"
+  },
+  {
+    "id": "ar_x23",
+    "prompt": "ذَهَبْتُ مَعَ أُسْرَتِي إِلَى ( ＿＿ ) لِلسَّفَرِ بِالطَّائِرَةِ.",
+    "reading": "kosakata transportasi",
+    "question": "Tempat yang dituju untuk bepergian naik pesawat terbang:",
+    "answer": "الْمَطَارِ",
+    "distractors": [
+      "الْمَحَطَّةِ",
+      "الْمُلْتَقَى",
+      "الْمَلْعَبِ"
+    ],
+    "meaning_id": "bandara",
+    "meaning_en": "airport",
+    "example": "وَصَلْنَا إِلَى الْمَطَارِ قَبْلَ الرِّحْلَةِ بِسَاعَتَيْنِ.",
+    "explanation": "الْمَطَار = bandara (dari طَارَ = terbang).",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "APT Lv.2",
+    "speakText": "الْمَطَارُ"
+  },
+  {
+    "id": "ar_x24",
+    "prompt": "أُرِيدُ أَنْ ( ＿＿ ) اللُّغَةَ الْعَرَبِيَّةَ جَيِّدًا.",
+    "reading": "an + manshub",
+    "question": "Pilih bentuk fiil mudhari manshub (berharakat akhir fathah) setelah \"أَنْ\":",
+    "answer": "أَتَعَلَّمَ",
+    "distractors": [
+      "أَتَعَلَّمُ",
+      "تَعَلَّمْتُ",
+      "يَتَعَلَّمُ"
+    ],
+    "meaning_id": "untuk belajar",
+    "meaning_en": "to learn",
+    "example": "أُحِبُّ أَنْ أَقْرَأَ الْقِصَصَ الْقَصِيرَةَ.",
+    "explanation": "Huruf \"أَنْ\" menashabkan fiil mudhari sehingga harakat akhirnya menjadi fathah (أَتَعَلَّمَ).",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "APT Lv.2",
+    "speakText": "أُرِيدُ أَنْ أَتَعَلَّمَ اللُّغَةَ الْعَرَبِيَّةَ"
+  },
+  {
+    "id": "ar_x25",
+    "prompt": "تَنَاوُلُ الْفَطُورِ",
+    "reading": "kosakata harian",
+    "question": "Apa arti frasa \"تَنَاوُلُ الْفَطُورِ صَبَاحًا\"?",
+    "answer": "Sarapan di pagi hari",
+    "distractors": [
+      "Tidur siang di kamar",
+      "Mencuci pakaian di rumah",
+      "Berbelanja di pasar malam"
+    ],
+    "meaning_id": "sarapan pagi",
+    "meaning_en": "having breakfast",
+    "example": "مِنَ الصِّحَّةِ تَنَاوُلُ الْفَطُورِ كُلَّ صَبَاحٍ.",
+    "explanation": "الْفَطُور = makan pagi / sarapan.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "APT Lv.2",
+    "speakText": "تَنَاوُلُ الْفَطُورِ"
+  },
+  {
+    "id": "ar_x26",
+    "prompt": "كَانَتِ الرِّحْلَةُ ( ＿＿ ) جِدًّا.",
+    "reading": "khabar kaana manshub",
+    "question": "Pilih khabar كَانَ yang berstatus manshub (tanwin fathah):",
+    "answer": "مُمْتِعَةً",
+    "distractors": [
+      "مُمْتِعَةٌ",
+      "مُمْتِعٌ",
+      "مُمْتِعَةٍ"
+    ],
+    "meaning_id": "sangat menyenangkan",
+    "meaning_en": "very enjoyable",
+    "example": "كَانَ الِامْتِحَانُ سَهْلًا بِفَضْلِ التَّحْضِيرِ.",
+    "explanation": "كَانَ merafa’kan isimnya dan menashabkan khabarnya (مُمْتِعَةً).",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "APT Lv.2",
+    "speakText": "كَانَتِ الرِّحْلَةُ مُمْتِعَةً جِدًّا"
+  },
+  {
+    "id": "ar_x27",
+    "prompt": "الطَّقْسُ الْمُعْتَدِلُ",
+    "reading": "kosakata cuaca",
+    "question": "Bagaimana suasana cuaca jika disebut \"مُعْتَدِلٌ\"?",
+    "answer": "Sejuk / bersahabat / sedang",
+    "distractors": [
+      "Badai petir sangat kencang",
+      "Sangat terik membakar",
+      "Beku bersalju lebat"
+    ],
+    "meaning_id": "cuaca sejuk/sedang",
+    "meaning_en": "mild / moderate weather",
+    "example": "فِي فَصْلِ الرَّبِيعِ يَكُونُ الطَّقْسُ مُعْتَدِلًا.",
+    "explanation": "مُعْتَدِل = seimbang, sedang, tidak ekstrem.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "APT Lv.2",
+    "speakText": "الطَّقْسُ مُعْتَدِلٌ"
+  },
+  {
+    "id": "ar_x28",
+    "prompt": "سَافَرَ أَخِي ( ＿＿ ) الْقِطَارِ إِلَى الْقَاهِرَةِ.",
+    "reading": "huruf jarr alat",
+    "question": "Huruf jarr yang berarti \"dengan / menaiki\" sarana transportasi:",
+    "answer": "بِـ (بِالْقِطَارِ)",
+    "distractors": [
+      "عَنْ",
+      "حَتَّى",
+      "رُبَّ"
+    ],
+    "meaning_id": "dengan (sarana)",
+    "meaning_en": "by (means of)",
+    "example": "أَذْهَبُ إِلَى الْجَامِعَةِ بِالْحَافِلَةِ.",
+    "explanation": "بِـ + alat transportasi menyatakan naik sarana tersebut.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "APT Lv.2",
+    "speakText": "سَافَرَ بِالْقِطَارِ"
+  },
+  {
+    "id": "ar_x29",
+    "prompt": "\"يُنْصَحُ بِمُمَارَسَةِ الرِّيَاضَةِ ثَلَاثَ مَرَّاتٍ أُسْبُوعِيًّا لِتَقْوِيَةِ الْجِسْمِ.\"",
+    "reading": "bacaan kesehatan APT 2",
+    "question": "Berapa kali olahraga dianjurkan setiap pekan?",
+    "answer": "Tiga kali seminggu",
+    "distractors": [
+      "Sebulan sekali saja",
+      "Sepuluh jam setiap hari",
+      "Hanya pada musim panas"
+    ],
+    "meaning_id": "tiga kali seminggu",
+    "meaning_en": "three times a week",
+    "example": "الرِّيَاضَةُ الْمُنْتَظِمَةُ تَحْفَظُ الصِّحَّةَ.",
+    "explanation": "ثَلَاثَ مَرَّاتٍ أُسْبُوعِيًّا = tiga kali per pekan.",
+    "level": 2,
+    "section": "reading",
+    "examTag": "APT Lv.2",
+    "speakText": "ثَلَاثَ مَرَّاتٍ أُسْبُوعِيًّا"
+  },
+  {
+    "id": "ar_x30",
+    "prompt": "الْهَمْزَةُ: قَطْع (أ / إ) وَوَصْل (ا)",
+    "reading": "hamzah qath & washl",
+    "question": "Pada kata perintah (فِعْلُ الأَمْر) tiga huruf seperti \"اِقْرَأْ\" dan \"اُكْتُبْ\", jenis hamzahnya adalah:",
+    "answer": "Hamzah Washl (ditulis tanpa kepala ain)",
+    "distractors": [
+      "Hamzah Qath’ (wajib bertanda أ)",
+      "Alif Maqshurah (ى)",
+      "Ta Marbutah (ة)"
+    ],
+    "meaning_id": "hamzah washl pada fi’il amar tsulatsi",
+    "meaning_en": "hamzatul wasl in three-letter imperatives",
+    "example": "اِقْرَأْ هَذِهِ الْجُمْلَةَ بِصَوْتٍ وَاضِحٍ.",
+    "explanation": "Bentuk perintah kata kerja 3 huruf (اقرأ, اكتب, اجلس) selalu memakai Hamzah Washl.",
+    "level": 3,
+    "section": "script",
+    "examTag": "APT Lv.3",
+    "speakText": "اِقْرَأْ وَاكْتُبْ"
+  },
+  {
+    "id": "ar_x31",
+    "prompt": "رَأَيْتُ الْمُعَلِّمِينَ ( ＿＿ ) طُلَّابَهُمْ.",
+    "reading": "hal jamak mudzakkar",
+    "question": "Kata sifat/haal untuk jamak mudzakkar salim dalam posisi nashab:",
+    "answer": "يُشَجِّعُونَ",
+    "distractors": [
+      "يُشَجِّعُ",
+      "تُشَجِّعِينَ",
+      "مُشَجِّعُونَ بِالْمَاضِي"
+    ],
+    "meaning_id": "sedang menyemangati (jamak)",
+    "meaning_en": "encouraging (plural)",
+    "example": "شَاهَدْتُ الطُّلَّابَ يَجْتَهِدُونَ فِي الْمَكْتَبَةِ.",
+    "explanation": "Klausa verba jamak \"يُشَجِّعُونَ\" sesuai merujuk kepada \"الْمُعَلِّمِينَ\".",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "APT Lv.3",
+    "speakText": "رَأَيْتُ الْمُعَلِّمِينَ يُشَجِّعُونَ طُلَّابَهُمْ"
+  },
+  {
+    "id": "ar_x32",
+    "prompt": "تَطْوِيرُ الْمَهَارَاتِ",
+    "reading": "kosakata karier APT 3",
+    "question": "Apa arti ungkapan \"تَطْوِيرُ الْمَهَارَاتِ الْمِهَنِيَّةِ\"?",
+    "answer": "Pengembangan keterampilan profesional",
+    "distractors": [
+      "Penurunan gaji tahunan",
+      "Pembatalan jadwal pelatihan",
+      "Pengurangan jam belajar"
+    ],
+    "meaning_id": "pengembangan keterampilan profesional",
+    "meaning_en": "developing professional skills",
+    "example": "تُسَاعِدُ الدَّوْرَاتُ التَّدْرِيبِيَّةُ عَلَى تَطْوِيرِ الْمَهَارَاتِ.",
+    "explanation": "تَطْوِير = pengembangan, مَهَارَات = keterampilan.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "APT Lv.3",
+    "speakText": "تَطْوِيرُ الْمَهَارَاتِ"
+  },
+  {
+    "id": "ar_x33",
+    "prompt": "إِذَا اجْتَهَدَ الطَّالِبُ، ( ＿＿ ) فِي الِامْتِحَانِ.",
+    "reading": "jawab syarat",
+    "question": "Pilih fiil madhi yang tepat sebagai jawaban syarat \"إِذَا اجْتَهَدَ ...\":",
+    "answer": "نَجَحَ",
+    "distractors": [
+      "يَنْجَحَنْ",
+      "فَشِلَ",
+      "نَامَ"
+    ],
+    "meaning_id": "niscaya ia lulus",
+    "meaning_en": "he succeeds",
+    "example": "إِذَا نَظَّمْتَ وَقْتَكَ، أَنْجَزْتَ أَعْمَالَكَ بِسُهُولَةٍ.",
+    "explanation": "Dalam pola syarat umum bahasa Arab, madhi + madhi menyatakan kepastian hukum sebab-akibat.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "APT Lv.3",
+    "speakText": "إِذَا اجْتَهَدَ الطَّالِبُ نَجَحَ"
+  },
+  {
+    "id": "ar_x34",
+    "prompt": "الْأَمْنُ السِّيبْرَانِيُّ",
+    "reading": "istilah teknologi modern",
+    "question": "Apa maksud istilah modern \"الْأَمْنُ السِّيبْرَانِيُّ\"?",
+    "answer": "Keamanan siber / keamanan jaringan digital",
+    "distractors": [
+      "Lalu lintas laut antarbenua",
+      "Pendidikan seni lukis klasik",
+      "Sistem pengairan pertanian"
+    ],
+    "meaning_id": "keamanan siber",
+    "meaning_en": "cybersecurity",
+    "example": "أَصْبَحَ الْأَمْنُ السِّيبْرَانِيُّ ضَرُورَةً لِحِمَايَةِ الْبَيَانَاتِ.",
+    "explanation": "سِيبْرَانِيّ adalah serapan modern untuk \"cyber\".",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "APT Lv.3",
+    "speakText": "الْأَمْنُ السِّيبْرَانِيُّ"
+  },
+  {
+    "id": "ar_x35",
+    "prompt": "لَمْ أَزُرْ مَدِينَةَ ( ＿＿ ) قَبْلُ.",
+    "reading": "mudhaf ilaih mamnu min sharf",
+    "question": "Lengkapi kata \"أَبَدًا / قَطُّ\" yang paling baku untuk meniadakan pengalaman masa lampau:",
+    "answer": "قَطُّ",
+    "distractors": [
+      "غَدًا",
+      "سَوْفَ",
+      "لَعَلَّ"
+    ],
+    "meaning_id": "sama sekali (masa lampau)",
+    "meaning_en": "never (past negation)",
+    "example": "لَمْ أَسْمَعْ بِهَذَا الْخَبَرِ قَطُّ.",
+    "explanation": "قَطُّ khusus dipakai menyertai kalimat negasi masa lampau (لَمْ / مَا).",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "APT Lv.3",
+    "speakText": "لَمْ أَزُرْهَا قَطُّ"
+  },
+  {
+    "id": "ar_x36",
+    "prompt": "الْمُبَادَرَةُ الذَّاتِيَّةُ",
+    "reading": "kosakata sosial",
+    "question": "Apa arti frasa \"الْمُبَادَرَةُ الذَّاتِيَّةُ\"?",
+    "answer": "Inisiatif pribadi / kesadaran mengambil langkah pertama",
+    "distractors": [
+      "Keterlambatan laporan rutin",
+      "Ketakutan mengambil keputusan",
+      "Penolakan terhadap tugas tim"
+    ],
+    "meaning_id": "inisiatif mandiri",
+    "meaning_en": "self-initiative",
+    "example": "يُقَدِّرُ الْمُدِيرُ الْمُوَظَّفِينَ ذَوِي الْمُبَادَرَةِ الذَّاتِيَّةِ.",
+    "explanation": "مُبَادَرَة = prakarsa/inisiatif.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "APT Lv.3",
+    "speakText": "الْمُبَادَرَةُ الذَّاتِيَّةُ"
+  },
+  {
+    "id": "ar_x37",
+    "prompt": "\"أَظْهَرَتِ الدِّرَاسَةُ أَنَّ النَّوْمَ الْكَافِيَ يُحَسِّنُ التَّرْكِيزَ وَيُرَسِّخُ الذَّاكِرَةَ.\"",
+    "reading": "bacaan riset APT 3",
+    "question": "Apa manfaat tidur yang cukup menurut hasil studi di atas?",
+    "answer": "Meningkatkan konsentrasi dan memperkuat daya ingat",
+    "distractors": [
+      "Mengurangi minat terhadap pelajaran",
+      "Membuat tubuh cepat lelah di pagi hari",
+      "Menurunkan kemampuan membaca cepat"
+    ],
+    "meaning_id": "tingkatkan fokus & perkuat ingatan",
+    "meaning_en": "improves concentration and consolidates memory",
+    "example": "يُنْصَحُ بِالنَّوْمِ سَبْعَ سَاعَاتٍ يَوْمِيًّا.",
+    "explanation": "التَّرْكِيز = konsentrasi, الذَّاكِرَة = memori/ingatan.",
+    "level": 3,
+    "section": "reading",
+    "examTag": "APT Lv.3",
+    "speakText": "النَّوْمُ الْكَافِي يُحَسِّنُ التَّرْكِيزَ"
+  },
+  {
+    "id": "ar_x38",
+    "prompt": "حَلُّ النِّزَاعَاتِ سِلْمِيًّا",
+    "reading": "kosakata diplomasi",
+    "question": "Apa makna frasa \"حَلُّ النِّزَاعَاتِ بِالطُّرُقِ السِّلْمِيَّةِ\"?",
+    "answer": "Penyelesaian sengketa secara damai",
+    "distractors": [
+      "Peningkatan tarif pajak impor",
+      "Penutupan perbatasan darat",
+      "Penundaan pemilihan umum"
+    ],
+    "meaning_id": "penyelesaian konflik secara damai",
+    "meaning_en": "peaceful conflict resolution",
+    "example": "يَسْعَى الْحُكَمَاءُ إِلَى حَلِّ النِّزَاعَاتِ بِالْحِوَارِ.",
+    "explanation": "نِزَاعَات = konflik/perselisihan, سِلْمِيَّة = damai.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "APT Lv.3",
+    "speakText": "حَلُّ النِّزَاعَاتِ سِلْمِيًّا"
+  },
+  {
+    "id": "ar_x39",
+    "prompt": "كَتَابَةُ الْهَمْزَةِ الْمُتَوَسِّطَةِ: مَسْأَلَة / بِئْر / سُؤَال",
+    "reading": "hamzah mutawassithah",
+    "question": "Mengapa pada kata \"بِئْر\" hamzah tengah ditulis di atas huruf Ya tanpa titik (ئ)?",
+    "answer": "Karena harakat kasrah sebelum sukun adalah vokal terkuat (kasrah menang atas sukun)",
+    "distractors": [
+      "Karena kata benda selalu memakai ئ",
+      "Karena huruf ب selalu memicu نبرَة",
+      "Karena bunyi aslinya adalah و"
+    ],
+    "meaning_id": "kaidah kekuatan harakat hamzah tengah",
+    "meaning_en": "medial hamzah vowel-strength hierarchy",
+    "example": "تَلَأْلَأَتِ النُّجُومُ وَطُرِحَتْ مَسْأَلَةٌ مُهِمَّةٌ.",
+    "explanation": "Urutan kekuatan harakat: Kasrah (ئ) > Dhammah (ؤ) > Fathah (أ) > Sukun.",
+    "level": 4,
+    "section": "script",
+    "examTag": "APT Lv.4",
+    "speakText": "مَسْأَلَة وَبِئْر وَسُؤَال"
+  },
+  {
+    "id": "ar_x40",
+    "prompt": "لَا بُدَّ ( ＿＿ ) التَّحَقُّقِ مِنْ مَصَادِرِ الْمَعْلُومَاتِ قَبْلَ نَشْرِهَا.",
+    "reading": "la budda min",
+    "question": "Preposisi wajib setelah ungkapan \"لَا بُدَّ\" (mutlak harus / tak dapat tidak):",
+    "answer": "مِنَ",
+    "distractors": [
+      "عَنْ",
+      "إِلَى",
+      "فِي"
+    ],
+    "meaning_id": "harus / wajib (min)",
+    "meaning_en": "must / indispensable",
+    "example": "لَا بُدَّ مِنَ التَّخْطِيطِ السَّلِيمِ لِضَمَانِ النَّجَاحِ.",
+    "explanation": "Ungkapan baku: لَا بُدَّ مِنْ + mashdar.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "APT Lv.4",
+    "speakText": "لَا بُدَّ مِنَ التَّحَقُّقِ"
+  },
+  {
+    "id": "ar_x41",
+    "prompt": "تَكْرِيسُ الْجُهُودِ",
+    "reading": "kolokasi sastra/jurnalistik",
+    "question": "Apa arti ungkapan \"تَكْرِيسُ الْجُهُودِ لِخِدْمَةِ الْمُجْتَمَعِ\"?",
+    "answer": "Mencurahkan segenap upaya bagi pengabdian masyarakat",
+    "distractors": [
+      "Menghindari kerja sama kelompok",
+      "Menunda proyek hingga tahun depan",
+      "Membatasi anggaran sosial"
+    ],
+    "meaning_id": "mencurahkan segenap upaya",
+    "meaning_en": "dedicating efforts to",
+    "example": "كَرَّسَتِ الْمُؤَسَّسَةُ جُهُودَهَا لِدَعْمِ التَّعْلِيمِ الرَّقْمِيِّ.",
+    "explanation": "تَكْرِيس = mendedikasikan secara penuh.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "APT Lv.4",
+    "speakText": "تَكْرِيسُ الْجُهُودِ"
+  },
+  {
+    "id": "ar_x42",
+    "prompt": "مَا زَالَ الْبَاحِثُ ( ＿＿ ) عَنْ تَفْسِيرٍ دَقِيقٍ لِلظَّاهِرَةِ.",
+    "reading": "akhawat kaana khabar",
+    "question": "Bentuk isim fail (pelaku aktif) yang tepat sebagai khabar مَا زَالَ (manshub):",
+    "answer": "بَاحِثًا",
+    "distractors": [
+      "بَاحِثٌ",
+      "بَحَثُوا",
+      "مَبْحُوثٌ"
+    ],
+    "meaning_id": "masih terus mencari",
+    "meaning_en": "still searching",
+    "example": "مَا زَالَتِ الْفُرْصَةُ مُتَاحَةً أَمَامَ الْجَمِيعِ.",
+    "explanation": "مَا زَالَ bekerja seperti كَانَ: isim marfu’, khabar manshub (بَاحِثًا).",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "APT Lv.4",
+    "speakText": "مَا زَالَ الْبَاحِثُ بَاحِثًا عَنْ تَفْسِيرٍ"
+  },
+  {
+    "id": "ar_x43",
+    "prompt": "الْحَوْكَمَةُ الرَّشِيدَةُ",
+    "reading": "istilah tata kelola",
+    "question": "Apa arti istilah politik/manajemen \"الْحَوْكَمَةُ الرَّشِيدَةُ\"?",
+    "answer": "Tata kelola yang baik (good governance)",
+    "distractors": [
+      "Perluasan wilayah pedesaan",
+      "Pemasaran daring lintas batas",
+      "Pengurangan tenaga pengajar"
+    ],
+    "meaning_id": "tata kelola yang baik",
+    "meaning_en": "good governance",
+    "example": "تُعَزِّزُ الْحَوْكَمَةُ الرَّشِيدَةُ الشَّفَافِيَةَ وَالْمُسَاءَلَةَ.",
+    "explanation": "حَوْكَمَة = governance, رَشِيدَة = bijak/baik.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "APT Lv.4",
+    "speakText": "الْحَوْكَمَةُ الرَّشِيدَةُ"
+  },
+  {
+    "id": "ar_x44",
+    "prompt": "أَشَارَ التَّقْرِيرُ إِلَى أَنَّ الْإِنْتَاجَ ارْتَفَعَ ( ＿＿ ) كَبِيرٍ هَذَا الْعَامَ.",
+    "reading": "shifah muannats majrurah",
+    "question": "Lengkapi ungkapan persentase/kadar \"secara besar / signifikan\":",
+    "answer": "بِشَكْلٍ",
+    "distractors": [
+      "عَلَى لَوْنٍ",
+      "فِي مَكَانٍ",
+      "مِنْ جِهَةٍ"
+    ],
+    "meaning_id": "secara signifikan",
+    "meaning_en": "significantly / in a major way",
+    "example": "تَحَسَّنَتْ جَوْدَةُ الْخَدَمَاتِ بِشَكْلٍ مَلْحُوظٍ.",
+    "explanation": "\"بِشَكْلٍ + صِفَة\" membentuk keterangan cara baku setara \"-ly\".",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "APT Lv.4",
+    "speakText": "ارْتَفَعَ بِشَكْلٍ كَبِيرٍ"
+  },
+  {
+    "id": "ar_x45",
+    "prompt": "تَدَاعِيَاتٌ اقْتِصَادِيَّةٌ",
+    "reading": "kosakata berita APT 4",
+    "question": "Apa arti kata jamak \"تَدَاعِيَاتٌ\" dalam analisis krisis?",
+    "answer": "Dampak lanjutan atau rentetan implikasi",
+    "distractors": [
+      "Keuntungan bersih akhir kuartal",
+      "Rencana pembukaan cabang baru",
+      "Peningkatan cadangan pangan"
+    ],
+    "meaning_id": "rentetan dampak / implikasi",
+    "meaning_en": "repercussions / fallout",
+    "example": "نَاقَشَ الْخُبَرَاءُ التَّدَاعِيَاتِ الِاقْتِصَادِيَّةَ لِارْتِفَاعِ أَسْعَارِ الطَّاقَةِ.",
+    "explanation": "تَدَاعِيَات = dampak berantai akibat suatu peristiwa.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "APT Lv.4",
+    "speakText": "تَدَاعِيَاتٌ اقْتِصَادِيَّةٌ"
+  },
+  {
+    "id": "ar_x46",
+    "prompt": "\"يَتَطَلَّبُ التَّحَوُّلُ الرَّقْمِيُّ تَأْهِيلَ الْكَوَادِرِ الْبَشَرِيَّةِ لَا مُجَرَّدَ شِرَاءِ الْأَجْهِزَةِ الْحَدِيثَةِ.\"",
+    "reading": "bacaan APT 4",
+    "question": "Apa pesan pokok kalimat opini tentang transformasi digital di atas?",
+    "answer": "Keberhasilan transformasi digital bergantung pada kesiapan SDM, bukan sekadar beli perangkat",
+    "distractors": [
+      "Pembelian perangkat keras sudah cukup tanpa pelatihan",
+      "Staf manusia sebaiknya diganti seluruhnya oleh mesin",
+      "Transformasi digital hanya berlaku di sektor perbankan"
+    ],
+    "meaning_id": "kesiapan SDM lebih menentukan daripada sekadar membeli perangkat",
+    "meaning_en": "digital transformation requires upskilling people, not merely buying hardware",
+    "example": "الِاسْتِثْمَارُ فِي الْإِنْسَانِ أَسَاسُ النَّهْضَةِ.",
+    "explanation": "الْكَوَادِرِ الْبَشَرِيَّةِ = kader/sumber daya manusia; لَا مُجَرَّدَ = bukan sekadar.",
+    "level": 4,
+    "section": "reading",
+    "examTag": "APT Lv.4",
+    "speakText": "تَأْهِيلُ الْكَوَادِرِ لَا مُجَرَّدُ شِرَاءِ الْأَجْهِزَةِ"
+  },
+  {
+    "id": "ar_x47",
+    "prompt": "تَبَايُنُ الْآرَاءِ",
+    "reading": "kosakata wacana",
+    "question": "Apa makna frasa \"تَبَايُنُ الْآرَاءِ بَيْنَ الْأَعْضَاءِ\"?",
+    "answer": "Perbedaan atau keragaman sudut pandang antaranggota",
+    "distractors": [
+      "Kesepakatan bulat sejak menit pertama",
+      "Penghentian rapat secara mendadak",
+      "Penulisan risalah tanpa tanda tangan"
+    ],
+    "meaning_id": "perbedaan pandangan",
+    "meaning_en": "divergence of opinions",
+    "example": "رَغْمَ تَبَايُنِ الْآرَاءِ، تَوَصَّلَ الْمَجْلِسُ إِلَى قَرَارٍ مُشْتَرَكٍ.",
+    "explanation": "تَبَايُن = perbedaan/variasi yang jelas.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "APT Lv.4",
+    "speakText": "تَبَايُنُ الْآرَاءِ"
+  },
+  {
+    "id": "ar_x48",
+    "prompt": "الْهَمْزَةُ الْمُتَطَرِّفَةُ: قَرَأَ / بُطْءٌ / شَاطِئٌ",
+    "reading": "hamzah mutatharrifah",
+    "question": "Mengapa pada kata \"بُطْءٌ\" (kelambanan) hamzah di ujung kata ditulis berdiri sejajar di garis (ء)?",
+    "answer": "Karena huruf sebelumnya (طْ) berharakat sukun",
+    "distractors": [
+      "Karena huruf ب di awal berharakat dhammah",
+      "Karena kata tersebut bersifat jamak",
+      "Karena diakhiri tanwin dhammah"
+    ],
+    "meaning_id": "kaidah hamzah di akhir kata",
+    "meaning_en": "word-final hamzah rule",
+    "example": "سِرْنَا بِبُطْءٍ عَلَى الشَّاطِئِ الَّذِي تَلَأْلَأَ فِيهِ الضَّوْءُ.",
+    "explanation": "Hamzah di ujung kata hanya melihat harakat huruf tepat sebelumnya; sukun -> di atas garis (ء).",
+    "level": 5,
+    "section": "script",
+    "examTag": "APT Lv.5",
+    "speakText": "بُطْءٌ وَشَاطِئٌ"
+  },
+  {
+    "id": "ar_x49",
+    "prompt": "حَرِيٌّ بِالْبَاحِثِ أَنْ ( ＿＿ ) الْمَوْضُوعِيَّةَ فِي تَحْلِيلِهِ.",
+    "reading": "uslub balaghah/akademik",
+    "question": "Pilih kata kerja yang paling tepat secara makna & harakat manshub (\"sepatutnya menjunjung tinggi objektivitas\"):",
+    "answer": "يَتَوَخَّى",
+    "distractors": [
+      "يَتَجَاهَلُ",
+      "يَنْسَى",
+      "يُفْسِدَ نَصًّا"
+    ],
+    "meaning_id": "sepatutnya mengupayakan dengan cermat",
+    "meaning_en": "ought to adhere carefully to",
+    "example": "حَرِيٌّ بِصُنَّاعِ الْقَرَارِ أَنْ يَتَوَخَّوُا الدِّقَّةَ.",
+    "explanation": "تَوَخَّى = berhati-hati mengupayakan/menjaga (mis. objektivitas/ketelitian).",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "APT Lv.5",
+    "speakText": "حَرِيٌّ بِالْبَاحِثِ أَنْ يَتَوَخَّى الْمَوْضُوعِيَّةَ"
+  },
+  {
+    "id": "ar_x50",
+    "prompt": "لَا يُسْتَهَانُ بِهِ",
+    "reading": "ungkapan klasik/modern",
+    "question": "Jika sebuah faktor disebut \"عَامِلٌ لَا يُسْتَهَانُ بِهِ\", maknanya adalah:",
+    "answer": "Faktor penting yang tidak boleh diremehkan",
+    "distractors": [
+      "Unsur kecil yang layak diabaikan",
+      "Kendala yang mudah dihapuskan",
+      "Syarat yang tidak lagi berlaku"
+    ],
+    "meaning_id": "tidak boleh diremehkan",
+    "meaning_en": "not to be underestimated",
+    "example": "يُمَثِّلُ الْوَعْيُ الْمُجْتَمَعِيُّ عَامِلًا لَا يُسْتَهَانُ بِهِ.",
+    "explanation": "اِسْتَهَانَ بِـ = meremehkan.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "APT Lv.5",
+    "speakText": "عَامِلٌ لَا يُسْتَهَانُ بِهِ"
+  },
+  {
+    "id": "ar_x51",
+    "prompt": "سَدَّتِ التِّقْنِيَةُ الْفَجْوَةَ، ( ＿＿ ) أَفْرَزَتْ تَحَدِّيَاتٍ أَخْلَاقِيَّةً غَيْرَ مَسْبُوقَةٍ.",
+    "reading": "konektor kontras C1",
+    "question": "Penghubung resmi bermakna \"namun di sisi lain / melainkan justru\":",
+    "answer": "غَيْرَ أَنَّهَا",
+    "distractors": [
+      "لِكَيْ تَظَلَّ",
+      "مِنْ أَجْلِ ذَلِكَ",
+      "حَسْبَمَا"
+    ],
+    "meaning_id": "namun demikian",
+    "meaning_en": "however / nevertheless",
+    "example": "حَقَّقَتِ الْمُبَادَرَةُ نَجَاحًا، غَيْرَ أَنَّهَا تَحْتَاجُ إِلَى دَعْمٍ مُسْتَدَامٍ.",
+    "explanation": "غَيْرَ أَنَّ = akan tetapi / namun (laras tulis tinggi).",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "APT Lv.5",
+    "speakText": "غَيْرَ أَنَّهَا أَفْرَزَتْ تَحَدِّيَاتٍ"
+  },
+  {
+    "id": "ar_x52",
+    "prompt": "اسْتِشْرَافُ الْمُسْتَقْبَلِ",
+    "reading": "kosakata strategis",
+    "question": "Apa arti istilah akademik \"اسْتِشْرَافُ الْمُسْتَقْبَلِ\"?",
+    "answer": "Membaca dan memetakan prospek masa depan secara visioner",
+    "distractors": [
+      "Mengulang kesalahan masa lalu",
+      "Membekukan anggaran riset",
+      "Mengkritik sejarah sastra lama"
+    ],
+    "meaning_id": "proyeksi visioner masa depan",
+    "meaning_en": "future foresight / horizon scanning",
+    "example": "تَعْتَمِدُ الدُّوَلُ الْمُتَقَدِّمَةُ عَلَى مُؤَسَّسَاتِ اسْتِشْرَافِ الْمُسْتَقْبَلِ.",
+    "explanation": "اِسْتِشْرَاف = mengamati dari tempat tinggi untuk meninjau arah ke depan.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "APT Lv.5",
+    "speakText": "اسْتِشْرَافُ الْمُسْتَقْبَلِ"
+  },
+  {
+    "id": "ar_x53",
+    "prompt": "\"لَا تَقْتَصِرُ جَوْدَةُ التَّعْلِيمِ عَلَى حَشْوِ الْأَذْهَانِ بِالْمَعْلُومَاتِ، بَلْ تَتَجَاوَزُهُ إِلَى تَنْمِيَةِ التَّفْكِيرِ النَّقْدِيِّ.\"",
+    "reading": "bacaan APT Lv.5",
+    "question": "Apa gagasan inti kritik pendidikan pada kutipan ini?",
+    "answer": "Pendidikan bermutu melatih nalar kritis, bukan sekadar menjejali hafalan",
+    "distractors": [
+      "Hafalan fakta mentah adalah satu-satunya tujuan sekolah",
+      "Berpikir kritis hanya cocok untuk tingkat universitas akhir",
+      "Informasi faktual tidak dibutuhkan dalam diskusi kelas"
+    ],
+    "meaning_id": "melampaui hafalan menuju nalar kritis",
+    "meaning_en": "quality education nurtures critical thinking beyond cramming facts",
+    "example": "الْعَقْلُ النَّاقِدُ يَمَيِّزُ بَيْنَ الرَّأْيِ وَالْحَقِيقَةِ.",
+    "explanation": "حَشْو الأذهان = menjejali benak; تَتَجَاوَزُهُ إِلَى = melampauinya menuju...",
+    "level": 5,
+    "section": "reading",
+    "examTag": "APT Lv.5",
+    "speakText": "تَنْمِيَةُ التَّفْكِيرِ النَّقْدِيِّ"
+  },
+  {
+    "id": "ar_x54",
+    "prompt": "ضَرْبٌ مِنَ الْمُحَالِ",
+    "reading": "balaghah C1",
+    "question": "Makna ungkapan sastra \"هَذَا ضَرْبٌ مِنَ الْمُحَالِ\" adalah:",
+    "answer": "Hal yang termasuk mustahil / di luar nalar untuk terjadi",
+    "distractors": [
+      "Contoh keberhasilan paling cepat",
+      "Jenis pelatihan tingkat dasar",
+      "Jalan pintas menuju kesuksesan"
+    ],
+    "meaning_id": "sesuatu yang mustahil",
+    "meaning_en": "next to impossible / sheer impossibility",
+    "example": "تَحْقِيقُ التَّنْمِيَةِ دُونَ تَعْلِيمٍ ضَرْبٌ مِنَ الْمُحَالِ.",
+    "explanation": "ضَرْبٌ مِنْ = suatu jenis/bentuk dari...",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "APT Lv.5",
+    "speakText": "ضَرْبٌ مِنَ الْمُحَالِ"
+  },
+  {
+    "id": "ar_x55",
+    "prompt": "جَدِيرٌ بِالذِّكْرِ أَنَّ الْمُعْطَيَاتِ الرَّاهِنَةَ تَدْحَضُ هَذِهِ الْفَرْضِيَّةَ.",
+    "reading": "verba ilmiah C1",
+    "question": "Apa arti kata kerja \"تَدْحَضُ\" dalam wacana pembuktian ilmiah?",
+    "answer": "Membantah / menggugurkan secara meyakinkan",
+    "distractors": [
+      "Membenarkan tanpa syarat",
+      "Menyimpan di arsip negara",
+      "Menggandakan jumlah sampel"
+    ],
+    "meaning_id": "membantah / mematahkan argumen",
+    "meaning_en": "refutes / disproves",
+    "example": "جَاءَتِ الْبَرَاهِينُ الْجَدِيدَةُ لِتَدْحَضَ الشَّائِعَاتِ.",
+    "explanation": "دَحَضَ الْحُجَّةَ = mematahkan argumen dengan bukti kuat.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "APT Lv.5",
+    "speakText": "الْمُعْطَيَاتُ تَدْحَضُ الْفَرْضِيَّةَ"
+  }
+]

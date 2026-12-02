@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "ko_x1",
+    "prompt": "오늘 몇 시에 ( ＿＿ )?",
+    "reading": "oneul myeot si-e...",
+    "question": "Pilih kata kerja bentuk sopan untuk 'bertemu':",
+    "answer": "만나요",
+    "distractors": [
+      "가요",
+      "봐요",
+      "읽어요"
+    ],
+    "meaning_id": "hari ini bertemu jam berapa",
+    "meaning_en": "what time do we meet today",
+    "example": "오늘 오후 3시에 강남역에서 만나요.",
+    "explanation": "만나다 + 아요 = 만나요.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "TOPIK I Lv.1",
+    "speakText": "오늘 몇 시에 만나요?"
+  },
+  {
+    "id": "ko_x2",
+    "prompt": "ㅃ / ㅉ / ㄸ",
+    "reading": "ssang-bieup / jieut / digeut",
+    "question": "Kelompok konsonan ganda (쌍자음) dalam Hangul diucapkan dengan cara:",
+    "answer": "Tekanan udara kuat tanpa aspirasi (tegang/keras)",
+    "distractors": [
+      "Suara berbisik sangat pelan",
+      "Selalu berbunyi vokal panjang",
+      "Selalu diletakkan di akhir kata"
+    ],
+    "meaning_id": "konsonan ganda tegas",
+    "meaning_en": "tense double consonants",
+    "example": "빵 (roti), 찌개 (sup), 딸 (anak perempuan).",
+    "explanation": "ㅃ, ㅉ, ㄸ, ㄲ, ㅆ adalah konsonan tensi (된소리).",
+    "level": 1,
+    "section": "script",
+    "examTag": "TOPIK Hangul",
+    "speakText": "빵 찌개 딸"
+  },
+  {
+    "id": "ko_x3",
+    "prompt": "사과 세 ( ＿＿ ) 주세요",
+    "reading": "sagwa se ... juseyo",
+    "question": "Pilih kata bantu bilangan untuk buah/benda (bukan orang/hewan):",
+    "answer": "개",
+    "distractors": [
+      "명",
+      "권",
+      "잔"
+    ],
+    "meaning_id": "tolong beri tiga buah apel",
+    "meaning_en": "three apples please",
+    "example": "오렌지 다섯 개 주세요.",
+    "explanation": "개 dipakai untuk buah & benda; 명 untuk orang; 권 untuk buku; 잔 untuk cangkir.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "TOPIK I Lv.1",
+    "speakText": "사과 세 개 주세요"
+  },
+  {
+    "id": "ko_x4",
+    "prompt": "이 옷은 너무 비싸서 ( ＿＿ ) 못 사요",
+    "reading": "i oseun neomu bissaseo...",
+    "question": "Pilih kata yang tepat untuk 'membeli':",
+    "answer": "살 수 없어서",
+    "distractors": [
+      "자서",
+      "먹어서",
+      "신어서"
+    ],
+    "meaning_id": "terlalu mahal jadi tidak bisa beli",
+    "meaning_en": "too expensive to buy",
+    "example": "비가 와서 집에 갈 수 없어요.",
+    "explanation": "-아서/어서 menyatakan sebab sehingga tidak sanggup (-ㄹ 수 없다).",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "TOPIK I Lv.2",
+    "speakText": "이 옷은 너무 비싸서 살 수 없어서 못 사요"
+  },
+  {
+    "id": "ko_x5",
+    "prompt": "건강을 ( ＿＿ ) 매일 운동해요",
+    "reading": "geongangeul ... maeil undonghaeyo",
+    "question": "Pilih ungkapan tujuan formal 'demi kesehatan':",
+    "answer": "위해서",
+    "distractors": [
+      "대신에",
+      "덕분에",
+      "때문에"
+    ],
+    "meaning_id": "demi menjaga kesehatan",
+    "meaning_en": "for the sake of health",
+    "example": "가족을 위해서 열심히 일해요.",
+    "explanation": "N + 을/를 위해서 = demi / untuk kepentingan N.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "TOPIK I Lv.2",
+    "speakText": "건강을 위해서 매일 운동해요"
+  },
+  {
+    "id": "ko_x6",
+    "prompt": "예약",
+    "reading": "yeyak",
+    "question": "Apa arti kosakata layanan pelanggan TOPIK ini?",
+    "answer": "Reservasi / pemesanan awal",
+    "distractors": [
+      "Pembayaran tunai",
+      "Pengembalian dana",
+      "Pengiriman barang"
+    ],
+    "meaning_id": "reservasi / booking",
+    "meaning_en": "reservation",
+    "example": "호텔 방을 미리 예약했어요.",
+    "explanation": "예약하다 = melakukan reservasi terlebih dahulu.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "TOPIK I Lv.2",
+    "speakText": "예약"
+  },
+  {
+    "id": "ko_x7",
+    "prompt": "환승",
+    "reading": "hwanseung",
+    "question": "Arti kata papan petunjuk stasiun kereta Korea (TOPIK I/II):",
+    "answer": "Transfer / ganti jalur kereta atau bus",
+    "distractors": [
+      "Pintu keluar darurat",
+      "Loket penjualan tiket",
+      "Kereta terakhir malam"
+    ],
+    "meaning_id": "transfer jalur (transit)",
+    "meaning_en": "transit / transfer line",
+    "example": "서울역에서 4호선으로 환승하세요.",
+    "explanation": "환승역 = stasiun transit perpindahan jalur.",
+    "level": 2,
+    "section": "reading",
+    "examTag": "TOPIK II Lv.3",
+    "speakText": "환승"
+  },
+  {
+    "id": "ko_x8",
+    "prompt": "열심히 노력한 ( ＿＿ ) 시험에 합격했어요",
+    "reading": "yeolsimhi noryeokhan ...",
+    "question": "Pilih penanda sebab positif 'berkat kerja keras':",
+    "answer": "덕분에",
+    "distractors": [
+      "바람에",
+      "탓에",
+      "대신에"
+    ],
+    "meaning_id": "berkat berusaha keras lulus ujian",
+    "meaning_en": "thanks to hard work, passed",
+    "example": "선생님 덕분에 한국어가 늘었어요.",
+    "explanation": "덕분에 selalu untuk hasil positif; 탓에/바람에 untuk akibat negatif.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "TOPIK II Lv.3",
+    "speakText": "열심히 노력한 덕분에 시험에 합격했어요"
+  },
+  {
+    "id": "ko_x9",
+    "prompt": "이 서류는 내일까지 반드시 ( ＿＿ ) 합니다",
+    "reading": "i seoryuneun naeilkkaji...",
+    "question": "Kosakata kantor formal 'harus diserahkan/dikumpulkan':",
+    "answer": "제출해야",
+    "distractors": [
+      "포기해야",
+      "취소해야",
+      "거절해야"
+    ],
+    "meaning_id": "harus diserahkan besok",
+    "meaning_en": "must be submitted by tomorrow",
+    "example": "지원서를 온라인으로 제출하세요.",
+    "explanation": "제출하다 = menyerahkan dokumen resmi.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "TOPIK II Lv.4",
+    "speakText": "이 서류는 내일까지 반드시 제출해야 합니다"
+  },
+  {
+    "id": "ko_x10",
+    "prompt": "잠깐 나갔다 ( ＿＿ ) 비가 갑자기 쏟아졌어요",
+    "reading": "jamkkan nagatda ...",
+    "question": "Akhiran pergantian aksi mendadak di tengah jalan ('ketika sedang/tiba-tiba'):",
+    "answer": "오는 길에",
+    "distractors": [
+      "오자마자",
+      "오기 전에",
+      "오는 대신에"
+    ],
+    "meaning_id": "di jalan pulang tiba-tiba hujan",
+    "meaning_en": "on the way back it poured",
+    "example": "집에 가는 길에 친구를 우연히 만났어요.",
+    "explanation": "-(으)ㄴ/는 길에 = di tengah perjalanan.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "TOPIK II Lv.4",
+    "speakText": "잠깐 나갔다 오는 길에 비가 갑자기 쏟아졌어요"
+  },
+  {
+    "id": "ko_x11",
+    "prompt": "소비자들의 관심을 ( ＿＿ ) 위해 광고를 새롭게 만들었다",
+    "reading": "sobijadeurui gwansimeul...",
+    "question": "Kolokasi berita bisnis TOPIK II untuk 'menarik perhatian konsumen':",
+    "answer": "끌기",
+    "distractors": [
+      "버리기",
+      "놓치기",
+      "감추기"
+    ],
+    "meaning_id": "untuk menarik perhatian konsumen",
+    "meaning_en": "to attract consumer attention",
+    "example": "이 영화는 관객의 관심을 크게 끌었어요.",
+    "explanation": "관심을 끌다 = menarik minat/perhatian.",
+    "level": 4,
+    "section": "reading",
+    "examTag": "TOPIK II Lv.5",
+    "speakText": "소비자들의 관심을 끌기 위해 광고를 새롭게 만들었다"
+  },
+  {
+    "id": "ko_x12",
+    "prompt": "원인 규명",
+    "reading": "wonin gyumyeong",
+    "question": "Istilah laporan berita/jurnalistik TOPIK II Lv.5–6 ini berarti:",
+    "answer": "Investigasi / penelusuran penyebab secara jelas",
+    "distractors": [
+      "Peningkatan anggaran tahunan",
+      "Pengurangan jam kerja",
+      "Pembatalan kontrak kerja"
+    ],
+    "meaning_id": "penyelidikan penyebab masalah",
+    "meaning_en": "fact-finding / determining the cause",
+    "example": "사고의 정확한 원인 규명이 시급합니다.",
+    "explanation": "규명하다 = menyelidiki fakta hingga jelas tuntas.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "TOPIK II Lv.5",
+    "speakText": "원인 규명"
+  },
+  {
+    "id": "ko_x13",
+    "prompt": "할 ( ＿＿ ) 다 했는데도 결과가 아쉽다",
+    "reading": "hal ... da haetneundedo...",
+    "question": "Ekspresi idiomatis TOPIK II ('Sudah melakukan semaksimal mungkin / segala yang bisa dilakukan'):",
+    "answer": "만큼은",
+    "distractors": [
+      "뿐더러",
+      "테니까",
+      "걸랑"
+    ],
+    "meaning_id": "walau sudah berusaha semampunya",
+    "meaning_en": "even though did everything possible",
+    "example": "최선을 다할 만큼 했으니 후회는 없어요.",
+    "explanation": "-(으)ㄹ 만큼 하다 = berbuat sesuai kadar/semaksimal mungkin.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "TOPIK II Lv.5",
+    "speakText": "할 만큼은 다 했는데도 결과가 아쉽다"
+  },
+  {
+    "id": "ko_x14",
+    "prompt": "금시초문",
+    "reading": "geumsichomun",
+    "question": "Makna idiom Sino-Korea (한자성어) tingkat tinggi TOPIK II Lv.6:",
+    "answer": "Baru pertama kali mendengar hal itu sama sekali",
+    "distractors": [
+      "Sudah hafal di luar kepala sejak lama",
+      "Membaca berkas berkali-kali hingga paham",
+      "Mendengar gosip dari semua tetangga"
+    ],
+    "meaning_id": "baru pertama kali dengar",
+    "meaning_en": "heard for the very first time",
+    "example": "그 사람이 사직했다는 소식은 금시초문이에요.",
+    "explanation": "今時初聞 = baru sekarang pertama kali mendengar.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "TOPIK II Lv.6",
+    "speakText": "금시초문"
+  },
+  {
+    "id": "ko_x15",
+    "prompt": "그 정책은 단기적인 성과에 그칠 것이 아니라 장기적 비전을 ( ＿＿ )",
+    "reading": "janggijeok bijeoneul...",
+    "question": "Lengkapi kalimat opini formal editorial berita TOPIK Native:",
+    "answer": "내포하고 있어야 한다",
+    "distractors": [
+      "방해하고 말아야 한다",
+      "무시할 따름이다",
+      "포기하곤 했다"
+    ],
+    "meaning_id": "harus memuat visi jangka panjang",
+    "meaning_en": "must embody long-term vision",
+    "example": "이 제안에는 여러 시사점이 내포되어 있습니다.",
+    "explanation": "내포하다 = mengandung / menyimpan makna atau tujuan mendalam.",
+    "level": 5,
+    "section": "reading",
+    "examTag": "TOPIK Native",
+    "speakText": "그 정책은 단기적인 성과에 그칠 것이 아니라 장기적 비전을 내포하고 있어야 한다"
+  },
+  {
+    "id": "ko_x16",
+    "prompt": "가뭄에 콩 나듯 하다",
+    "reading": "gamume kong nadeut hada",
+    "question": "Arti peribahasa asli Korea ('seperti kacang tumbuh di musim kemarau'):",
+    "answer": "Terjadi sangat jarang / langka sekali",
+    "distractors": [
+      "Muncul serentak dalam jumlah besar",
+      "Tumbuh subur sepanjang tahun",
+      "Terlambat datang tanpa alasan"
+    ],
+    "meaning_id": "sangat jarang terjadi",
+    "meaning_en": "few and far between",
+    "example": "요즘은 편지를 직접 쓰는 사람이 가뭄에 콩 나듯 해요.",
+    "explanation": "Peribahasa Korea klasik (속담) tingkat C2/Native.",
+    "level": 5,
+    "section": "reading",
+    "examTag": "TOPIK Native",
+    "speakText": "가뭄에 콩 나듯 하다"
+  },
+  {
+    "id": "ko_x17",
+    "prompt": "ㅓ / ㅗ (모음 구별)",
+    "reading": "eo / o",
+    "question": "Vokal manakah yang berbunyi [o] bulat dengan bibir membulat?",
+    "answer": "ㅗ",
+    "distractors": [
+      "ㅓ",
+      "ㅡ",
+      "ㅣ"
+    ],
+    "meaning_id": "vokal o bulat",
+    "meaning_en": "rounded vowel o",
+    "example": "오늘 (o-neul) = hari ini",
+    "explanation": "ㅗ diucapkan dengan bibir membulat [o], sedangkan ㅓ lebih terbuka [eo].",
+    "level": 1,
+    "section": "script",
+    "examTag": "TOPIK I Lv.1",
+    "speakText": "오늘"
+  },
+  {
+    "id": "ko_x18",
+    "prompt": "물 좀 ( ＿＿ )",
+    "reading": "mul jom ...",
+    "question": "Lengkapi ungkapan meminta air dengan sopan di restoran:",
+    "answer": "주세요",
+    "distractors": [
+      "가요",
+      "자요",
+      "읽어요"
+    ],
+    "meaning_id": "tolong beri air",
+    "meaning_en": "water please",
+    "example": "여기 물 좀 주세요.",
+    "explanation": "Kata benda + 주세요 berarti \"tolong berikan ...\".",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "TOPIK I Lv.1",
+    "speakText": "여기 물 좀 주세요."
+  },
+  {
+    "id": "ko_x19",
+    "prompt": "받침 (Konsonant Akhir)",
+    "reading": "batchim",
+    "question": "Pada suku kata \"밥\", bunyi huruf ㅂ di posisi akhir dibaca:",
+    "answer": "[p] tertahan",
+    "distractors": [
+      "[m]",
+      "[l]",
+      "[ng]"
+    ],
+    "meaning_id": "konsonan akhir p",
+    "meaning_en": "final consonant p",
+    "example": "밥을 먹어요 (ba-beul meo-geo-yo).",
+    "explanation": "Huruf ㅂ sebagai batchim dilafalkan [p] tertahan jika berdiri sendiri atau sebelum jeda.",
+    "level": 1,
+    "section": "script",
+    "examTag": "TOPIK I Lv.1",
+    "speakText": "밥"
+  },
+  {
+    "id": "ko_x20",
+    "prompt": "어제 친구를 ( ＿＿ )",
+    "reading": "eoje chingu-reul ...",
+    "question": "Pilih bentuk lampau yang benar untuk \"bertemu teman kemarin\":",
+    "answer": "만났어요",
+    "distractors": [
+      "만나요",
+      "만날 거예요",
+      "만나고 있어요"
+    ],
+    "meaning_id": "bertemu (lampau)",
+    "meaning_en": "met (past tense)",
+    "example": "어제 카페에서 친구를 만났어요.",
+    "explanation": "Akhiran -았어요 / -었어요 menyatakan kejadian lampau.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "TOPIK I Lv.1",
+    "speakText": "어제 친구를 만났어요."
+  },
+  {
+    "id": "ko_x21",
+    "prompt": "화장실이 ( ＿＿ )에 있어요?",
+    "reading": "hwajangsil-i ...",
+    "question": "Kata tanya yang tepat untuk \"Di mana toilet?\":",
+    "answer": "어디",
+    "distractors": [
+      "언제",
+      "누구",
+      "무엇"
+    ],
+    "meaning_id": "di mana",
+    "meaning_en": "where",
+    "example": "실례지만 화장실이 어디에 있어요?",
+    "explanation": "어디 menanyakan lokasi (\"di mana\").",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "TOPIK I Lv.1",
+    "speakText": "화장실이 어디에 있어요?"
+  },
+  {
+    "id": "ko_x22",
+    "prompt": "저는 커피를 ( ＿＿ ) 마셔요",
+    "reading": "jeoneun keopi-reul ...",
+    "question": "Pilih kata keterangan negatif \"tidak minum kopi\":",
+    "answer": "안",
+    "distractors": [
+      "못",
+      "잘",
+      "더"
+    ],
+    "meaning_id": "tidak",
+    "meaning_en": "not (negation)",
+    "example": "밤에는 커피를 안 마셔요.",
+    "explanation": "안 + kata kerja berarti \"tidak melakukan\" secara pilihan/kebiasaan.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "TOPIK I Lv.1",
+    "speakText": "저는 커피를 안 마셔요."
+  },
+  {
+    "id": "ko_x23",
+    "prompt": "월요일 · 화요일 · ( ＿＿ )",
+    "reading": "woryoil hwayoil ...",
+    "question": "Hari setelah Selasa (화요일) dalam bahasa Korea adalah:",
+    "answer": "수요일",
+    "distractors": [
+      "목요일",
+      "금요일",
+      "일요일"
+    ],
+    "meaning_id": "hari Rabu",
+    "meaning_en": "Wednesday",
+    "example": "수요일 오후에 한국어 수업이 있어요.",
+    "explanation": "Urutan hari: 월(Sen), 화(Sel), 수(Rab), 목(Kam), 금(Jum), 토(Sab), 일(Min).",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "TOPIK I Lv.1",
+    "speakText": "수요일"
+  },
+  {
+    "id": "ko_x24",
+    "prompt": "\"오늘은 맑고 따뜻합니다. 공원에 사람이 많습니다.\"",
+    "reading": "oneureun malkko...",
+    "question": "Bagaimana cuaca pada bacaan singkat di atas?",
+    "answer": "Cerah dan hangat",
+    "distractors": [
+      "Hujan deras dan dingin",
+      "Berangin dan bersalju",
+      "Mendung dan gelap"
+    ],
+    "meaning_id": "cerah dan hangat",
+    "meaning_en": "clear and warm",
+    "example": "봄에는 날씨가 맑고 따뜻해요.",
+    "explanation": "맑다 = cerah, 따뜻하다 = hangat.",
+    "level": 1,
+    "section": "reading",
+    "examTag": "TOPIK I Lv.1",
+    "speakText": "오늘은 맑고 따뜻합니다."
+  },
+  {
+    "id": "ko_x25",
+    "prompt": "연음 법칙: 한국어 [한구거]",
+    "reading": "yeoneum",
+    "question": "Mengapa \"한국어\" dibaca [한구거] bukan [한국어]?",
+    "answer": "Batchim ㄱ menyambung ke vokal ㅇ berikutnya",
+    "distractors": [
+      "Batchim ㄱ luluh hilang",
+      "Vokal ㅓ berubah jadi ㅏ",
+      "Huruf ㅎ dibaca ganda"
+    ],
+    "meaning_id": "hukum penghubung bunyi",
+    "meaning_en": "liaison rule",
+    "example": "한국어 공부가 재미있어요.",
+    "explanation": "Konsonan akhir (batchim) sebelum suku kata berawal ㅇ berpindah menjadi bunyi awal.",
+    "level": 2,
+    "section": "script",
+    "examTag": "TOPIK I Lv.2",
+    "speakText": "한국어"
+  },
+  {
+    "id": "ko_x26",
+    "prompt": "도서관에 ( ＿＿ ) 책을 빌렸어요",
+    "reading": "doseogwan-e ...",
+    "question": "Pilih penghubung urutan aksi \"pergi ke perpustakaan lalu meminjam buku\":",
+    "answer": "가서",
+    "distractors": [
+      "가면",
+      "가지만",
+      "가거나"
+    ],
+    "meaning_id": "pergi lalu...",
+    "meaning_en": "went and then...",
+    "example": "도서관에 가서 한국어 책을 빌렸어요.",
+    "explanation": "-아/어서 menghubungkan dua tindakan berurutan di tempat tujuan.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "TOPIK I Lv.2",
+    "speakText": "도서관에 가서 책을 빌렸어요."
+  },
+  {
+    "id": "ko_x27",
+    "prompt": "이 자리 ( ＿＿ ) 괜찮아요?",
+    "reading": "i jari ...",
+    "question": "Isi kata tanya sopan \"Bolehkah saya duduk di kursi ini?\":",
+    "answer": "앉아도",
+    "distractors": [
+      "앉으면",
+      "앉아서",
+      "앉으러"
+    ],
+    "meaning_id": "bolehkah duduk",
+    "meaning_en": "may I sit",
+    "example": "실례지만 이 자리에 앉아도 괜찮아요?",
+    "explanation": "-아/어도 괜찮아요 / 돼요 meminta izin secara sopan.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "TOPIK I Lv.2",
+    "speakText": "이 자리에 앉아도 괜찮아요?"
+  },
+  {
+    "id": "ko_x28",
+    "prompt": "감기 ( ＿＿ )",
+    "reading": "gamgi",
+    "question": "Apa arti kosakata kesehatan \"감기\"?",
+    "answer": "Flu / masuk angin",
+    "distractors": [
+      "Sakit gigi",
+      "Patah tulang",
+      "Alergi debu"
+    ],
+    "meaning_id": "flu / pilek",
+    "meaning_en": "common cold",
+    "example": "감기에 걸려서 따뜻한 차를 마셨어요.",
+    "explanation": "감기에 걸리다 berarti terkena flu.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "TOPIK I Lv.2",
+    "speakText": "감기에 걸렸어요."
+  },
+  {
+    "id": "ko_x29",
+    "prompt": "여기에서 사진 찍지 ( ＿＿ )",
+    "reading": "sajin jjikji ...",
+    "question": "Bentuk larangan sopan \"Tolong jangan memotret di sini\":",
+    "answer": "마세요",
+    "distractors": [
+      "주세요",
+      "보세요",
+      "버리세요"
+    ],
+    "meaning_id": "jangan memotret",
+    "meaning_en": "please do not take photos",
+    "example": "미술관 안에서는 사진을 찍지 마세요.",
+    "explanation": "-지 마세요 digunakan untuk larangan sopan.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "TOPIK I Lv.2",
+    "speakText": "사진 찍지 마세요."
+  },
+  {
+    "id": "ko_x30",
+    "prompt": "기숙사 / 아파트",
+    "reading": "gisuksa / apateu",
+    "question": "Apa arti \"기숙사\" dalam kehidupan mahasiswa/pekerja?",
+    "answer": "Asrama",
+    "distractors": [
+      "Kantor pos",
+      "Pasar malam",
+      "Pelabuhan"
+    ],
+    "meaning_id": "asrama",
+    "meaning_en": "dormitory",
+    "example": "학교 근처 기숙사에서 살아요.",
+    "explanation": "기숙사 = asrama sekolah atau perusahaan.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "TOPIK I Lv.2",
+    "speakText": "기숙사"
+  },
+  {
+    "id": "ko_x31",
+    "prompt": "\"서울역에서 2호선으로 갈아타세요.\"",
+    "reading": "ihoseoneuro galataseyo",
+    "question": "Apa instruksi utama kalimat petunjuk arah ini?",
+    "answer": "Pindah ke jalur kereta nomor 2 di Stasiun Seoul",
+    "distractors": [
+      "Keluar di Pintu 2 Stasiun Seoul",
+      "Tunggu kereta 2 menit lagi",
+      "Beli tiket pulang-pergi untuk 2 orang"
+    ],
+    "meaning_id": "pindah ke Jalur 2",
+    "meaning_en": "transfer to Line 2",
+    "example": "시청역에서 2호선으로 갈아탔어요.",
+    "explanation": "갈아타다 = transit / berganti kendaraan.",
+    "level": 2,
+    "section": "reading",
+    "examTag": "TOPIK I Lv.2",
+    "speakText": "서울역에서 2호선으로 갈아타세요."
+  },
+  {
+    "id": "ko_x32",
+    "prompt": "약속 시간을 꼭 ( ＿＿ )",
+    "reading": "yaksok sigan-eul kkok ...",
+    "question": "Kata kerja yang berkolokasi dengan 약속 시간 (menepati janji waktu):",
+    "answer": "지키세요",
+    "distractors": [
+      "만드세요",
+      "배우세요",
+      "쓰세요"
+    ],
+    "meaning_id": "menepati (janji)",
+    "meaning_en": "keep (an appointment)",
+    "example": "회의 약속 시간을 꼭 지켜 주세요.",
+    "explanation": "약속을 지키다 = menepati janji.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "TOPIK I Lv.2",
+    "speakText": "약속 시간을 꼭 지키세요."
+  },
+  {
+    "id": "ko_x33",
+    "prompt": "비가 올 ( ＿＿ ) 우산을 챙겼어요",
+    "reading": "biga ol ...",
+    "question": "Partikel/bentuk \"karena khawatir hujan akan turun / siapa tahu hujan\":",
+    "answer": "까 봐",
+    "distractors": [
+      "대로",
+      "만큼",
+      "뿐"
+    ],
+    "meaning_id": "khawatir kalau-kalau",
+    "meaning_en": "in case / worried that",
+    "example": "비가 올까 봐 가방에 우산을 넣었어요.",
+    "explanation": "-(으)ㄹ까 봐 menyatakan kekhawatiran atau langkah antisipasi.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "TOPIK II Lv.3",
+    "speakText": "비가 올까 봐 우산을 챙겼어요."
+  },
+  {
+    "id": "ko_x34",
+    "prompt": "실수하지 ( ＿＿ ) 메모를 해 두세요",
+    "reading": "silsuhaji ...",
+    "question": "Pilih pola \"agar supaya tidak melakukan kesalahan\":",
+    "answer": "않도록",
+    "distractors": [
+      "기 전에",
+      "는 동안",
+      "더라도"
+    ],
+    "meaning_id": "agar tidak",
+    "meaning_en": "so that not",
+    "example": "실수하지 않도록 중요한 내용을 적으세요.",
+    "explanation": "-지 않도록 berarti \"agar tidak ...\".",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "TOPIK II Lv.3",
+    "speakText": "실수하지 않도록 메모를 해 두세요."
+  },
+  {
+    "id": "ko_x35",
+    "prompt": "경음화: 국밥 [국빱]",
+    "reading": "gyeongeumhwa",
+    "question": "Mengapa kata \"국밥\" dilafalkan [국빱]?",
+    "answer": "Konsonan ㄱ memicu ㅂ menjadi konsonan tegang ㅃ",
+    "distractors": [
+      "Huruf ㅂ hilang seluruhnya",
+      "Konsonan ㄱ berubah menjadi ㄴ",
+      "Vokal ㅏ memanjang"
+    ],
+    "meaning_id": "penguatan konsonan (tensifikasi)",
+    "meaning_en": "consonant tensification",
+    "example": "뜨거운 국밥 한 그릇 먹었어요.",
+    "explanation": "Batchim obstruen (ㄱ,ㄷ,ㅂ) diikuti ㄱ,ㄷ,ㅂ,ㅅ,ㅈ menghasilkan bunyi tegang.",
+    "level": 3,
+    "section": "script",
+    "examTag": "TOPIK II Lv.3",
+    "speakText": "국밥"
+  },
+  {
+    "id": "ko_x36",
+    "prompt": "대중교통 이용 ( ＿＿ )",
+    "reading": "daejung-gyotong",
+    "question": "Apa maksud kata \"대중교통\"?",
+    "answer": "Transportasi umum",
+    "distractors": [
+      "Lalu lintas pribadi",
+      "Jalan tol berbayar",
+      "Parkir bawah tanah"
+    ],
+    "meaning_id": "transportasi umum",
+    "meaning_en": "public transportation",
+    "example": "출퇴근 시간에는 대중교통이 편리합니다.",
+    "explanation": "대중 = publik/massa, 교통 = transportasi.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "TOPIK II Lv.3",
+    "speakText": "대중교통"
+  },
+  {
+    "id": "ko_x37",
+    "prompt": "모르는 사람과 이야기하는 것을 ( ＿＿ ) 편이에요",
+    "reading": "iyaegihaneun geoseul ...",
+    "question": "Kata kerja untuk \"cenderung enggan / merasa canggung\":",
+    "answer": "어려워하는",
+    "distractors": [
+      "기뻐하는",
+      "자랑하는",
+      "부러워하는"
+    ],
+    "meaning_id": "merasa kesulitan / canggung",
+    "meaning_en": "find difficult / shy about",
+    "example": "처음 본 사람 앞에서는 말을 어려워하는 편입니다.",
+    "explanation": "Kata sifat + -아/어하다 mengubah perasaan menjadi kata kerja (merasa ...).",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "TOPIK II Lv.3",
+    "speakText": "이야기하는 것을 어려워하는 편이에요."
+  },
+  {
+    "id": "ko_x38",
+    "prompt": "\"재활용 쓰레기는 정해진 요일에 분리해서 버려야 합니다.\"",
+    "reading": "jaehwaryong sseuregi...",
+    "question": "Aturan apa yang disampaikan pengumuman ini?",
+    "answer": "Sampah daur ulang harus dipilah dan dibuang pada hari yang ditentukan",
+    "distractors": [
+      "Semua sampah dibuang setiap pagi",
+      "Sampah plastik tidak boleh dibuang",
+      "Daur ulang hanya dilakukan akhir tahun"
+    ],
+    "meaning_id": "pilah sampah daur ulang di hari tertentu",
+    "meaning_en": "sort recyclables on designated days",
+    "example": "종이와 플라스틱을 분리해서 버리세요.",
+    "explanation": "분리해서 버리다 = memilah lalu membuang.",
+    "level": 3,
+    "section": "reading",
+    "examTag": "TOPIK II Lv.3",
+    "speakText": "재활용 쓰레기는 분리해서 버려야 합니다."
+  },
+  {
+    "id": "ko_x39",
+    "prompt": "한국에 오래 살다 ( ＿＿ ) 김치를 좋아하게 됐어요",
+    "reading": "salda ...",
+    "question": "Lengkapi pola \"setelah terus menjalani suatu hal akhirnya menjadi ...\":",
+    "answer": "보니",
+    "distractors": [
+      "면서",
+      "거나",
+      "지만"
+    ],
+    "meaning_id": "setelah menjalani / lama-lama",
+    "meaning_en": "after doing continuously",
+    "example": "매일 연습하다 보니 발음이 좋아졌어요.",
+    "explanation": "-다 보니 menyatakan hasil atau temuan setelah berulang kali melakukan sesuatu.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "TOPIK II Lv.3",
+    "speakText": "오래 살다 보니 김치를 좋아하게 됐어요."
+  },
+  {
+    "id": "ko_x40",
+    "prompt": "취미 생활 / 스트레스 해소",
+    "reading": "chwimi / seuteureseu haeso",
+    "question": "Apa arti \"스트레스 해소\"?",
+    "answer": "Penghilang / pelepas stres",
+    "distractors": [
+      "Sumber tekanan kerja",
+      "Jadwal lembur mingguan",
+      "Pemeriksaan tekanan darah"
+    ],
+    "meaning_id": "pelepasan stres",
+    "meaning_en": "stress relief",
+    "example": "주말 등산은 좋은 스트레스 해소 방법입니다.",
+    "explanation": "해소 = meredakan / melarutkan / menghilangkan.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "TOPIK II Lv.3",
+    "speakText": "스트레스 해소"
+  },
+  {
+    "id": "ko_x41",
+    "prompt": "비음화: 국민 [궁민]",
+    "reading": "bieumhwa",
+    "question": "Mengapa \"국민\" dilafalkan [궁민]?",
+    "answer": "Batchim ㄱ bertemu ㅁ berubah menjadi sengau ㅇ",
+    "distractors": [
+      "Batchim ㄱ dibaca ㅂ",
+      "Huruf ㅁ hilang",
+      "Suku kata kedua mendapat penekanan"
+    ],
+    "meaning_id": "asimilasi sengau (nasalisasi)",
+    "meaning_en": "nasal assimilation",
+    "example": "모든 국민은 법 앞에 평등합니다.",
+    "explanation": "ㄱ sebelum ㄴ/ㅁ berasimilasi menjadi bunyi sengau [ㅇ].",
+    "level": 4,
+    "section": "script",
+    "examTag": "TOPIK II Lv.4",
+    "speakText": "국민"
+  },
+  {
+    "id": "ko_x42",
+    "prompt": "이번 행사는 날씨와 ( ＿＿ ) 진행됩니다",
+    "reading": "nalssiwa ...",
+    "question": "Pilih ungkapan formal \"terlepas dari / tanpa memandang cuaca\":",
+    "answer": "관계없이",
+    "distractors": [
+      "덕분에",
+      "비롯해",
+      "대신에"
+    ],
+    "meaning_id": "terlepas dari / tanpa memandang",
+    "meaning_en": "regardless of",
+    "example": "실내 행사라서 날씨와 관계없이 예정대로 열립니다.",
+    "explanation": "명사 + -와/과 관계없이 = terlepas dari ...",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "TOPIK II Lv.4",
+    "speakText": "날씨와 관계없이 진행됩니다."
+  },
+  {
+    "id": "ko_x43",
+    "prompt": "근무 환경 개선",
+    "reading": "geunmu hwangyeong gaeseon",
+    "question": "Apa makna frasa \"근무 환경 개선\"?",
+    "answer": "Perbaikan lingkungan kerja",
+    "distractors": [
+      "Penutupan cabang perusahaan",
+      "Pemotongan anggaran tahunan",
+      "Perekrutan staf magang"
+    ],
+    "meaning_id": "perbaikan lingkungan kerja",
+    "meaning_en": "improvement of working conditions",
+    "example": "직원 만족도를 높이기 위해 근무 환경 개선에 힘쓰고 있다.",
+    "explanation": "근무 환경 = lingkungan kerja, 개선 = perbaikan/pembenahan.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "TOPIK II Lv.4",
+    "speakText": "근무 환경 개선"
+  },
+  {
+    "id": "ko_x44",
+    "prompt": "그 소식을 듣자마자 눈물이 ( ＿＿ )",
+    "reading": "nunmuri ...",
+    "question": "Pilih ungkapan idiom/ekspresi natural untuk \"air mata hampir keluar / meluap\":",
+    "answer": "날 뻔했다",
+    "distractors": [
+      "될 줄 몰랐다",
+      "기 마련이다",
+      "는 셈이다"
+    ],
+    "meaning_id": "hampir keluar",
+    "meaning_en": "almost welled up",
+    "example": "합격 소식을 듣고 감동해서 눈물이 날 뻔했어요.",
+    "explanation": "-(으)ㄹ 뻔하다 = hampir saja terjadi sesuatu.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "TOPIK II Lv.4",
+    "speakText": "눈물이 날 뻔했다."
+  },
+  {
+    "id": "ko_x45",
+    "prompt": "\"무인 점포가 증가하면서 인건비는 줄었지만 보안 문제도 함께 제기되고 있다.\"",
+    "reading": "muin jeompo...",
+    "question": "Apa inti pernyataan tentang toko tanpa kasir (무인 점포) di atas?",
+    "answer": "Biaya tenaga kerja turun, tetapi muncul isu keamanan",
+    "distractors": [
+      "Toko tutup karena kekurangan pelanggan",
+      "Biaya gaji karyawan naik tajam",
+      "Pelanggan dilarang membayar tunai"
+    ],
+    "meaning_id": "biaya SDM turun namun isu keamanan muncul",
+    "meaning_en": "lower labor costs yet rising security concerns",
+    "example": "최근 무인 카페가 많이 생겼습니다.",
+    "explanation": "인건비 = biaya tenaga kerja, 보안 문제 = masalah keamanan.",
+    "level": 4,
+    "section": "reading",
+    "examTag": "TOPIK II Lv.4",
+    "speakText": "무인 점포가 증가하면서 보안 문제도 제기되고 있다."
+  },
+  {
+    "id": "ko_x46",
+    "prompt": "설문 결과를 ( ＿＿ ) 정책을 수정했다",
+    "reading": "seolmun gyeolgwareul ...",
+    "question": "Partikel konektor resmi \"berdasarkan hasil survei\":",
+    "answer": "바탕으로",
+    "distractors": [
+      "위하여",
+      "향하여",
+      "마찬가지로"
+    ],
+    "meaning_id": "berdasarkan / bertumpu pada",
+    "meaning_en": "based on",
+    "example": "시민 의견을 바탕으로 새 노선을 설계했습니다.",
+    "explanation": "-(으)ㄹ 바탕으로 = berdasarkan (data/pendapat).",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "TOPIK II Lv.4",
+    "speakText": "결과를 바탕으로 정책을 수정했다."
+  },
+  {
+    "id": "ko_x47",
+    "prompt": "신뢰 회복",
+    "reading": "silloe hoebok",
+    "question": "Apa arti istilah ekonomi/sosial \"신뢰 회복\"?",
+    "answer": "Pemulihan kepercayaan",
+    "distractors": [
+      "Penurunan suku bunga",
+      "Kenaikan harga bahan pokok",
+      "Pengurangan jam operasional"
+    ],
+    "meaning_id": "pemulihan kepercayaan",
+    "meaning_en": "restoration of trust",
+    "example": "투명한 정보 공개를 통해 고객의 신뢰 회복에 나섰다.",
+    "explanation": "신뢰 = kepercayaan, 회복 = pemulihan.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "TOPIK II Lv.4",
+    "speakText": "신뢰 회복"
+  },
+  {
+    "id": "ko_x48",
+    "prompt": "\"스마트폰 사용 시간과 수면의 질 사이에는 뚜렷한 상관관계가 나타났다.\"",
+    "reading": "sanggwangwangye...",
+    "question": "Kesimpulan penelitian yang tepat dari kalimat ini adalah:",
+    "answer": "Durasi pemakaian ponsel berkaitan jelas dengan kualitas tidur",
+    "distractors": [
+      "Ponsel meningkatkan kualitas tidur malam",
+      "Tidak ada hubungan antara tidur dan gawai",
+      "Semua responden tidur kurang dari tiga jam"
+    ],
+    "meaning_id": "korelasi jelas antara gawai & kualitas tidur",
+    "meaning_en": "clear correlation between phone use and sleep quality",
+    "example": "수면 건강을 위해 취침 전 스마트폰 사용을 줄여야 한다.",
+    "explanation": "상관관계 = hubungan korelasi, 뚜렷하다 = jelas/mencolok.",
+    "level": 4,
+    "section": "reading",
+    "examTag": "TOPIK II Lv.4",
+    "speakText": "수면의 질 사이에 상관관계가 나타났다."
+  },
+  {
+    "id": "ko_x49",
+    "prompt": "사자성어: 동고동락 (同苦同樂)",
+    "reading": "donggodongnak",
+    "question": "Apa makna peribahasa \"동고동락\"?",
+    "answer": "Berbagi suka dan duka bersama",
+    "distractors": [
+      "Bekerja sendirian tanpa bantuan",
+      "Menunda pekerjaan hingga esok",
+      "Mencari keuntungan pribadi"
+    ],
+    "meaning_id": "senasib sepenanggungan",
+    "meaning_en": "sharing joys and sorrows together",
+    "example": "오랜 동료들과 동고동락하며 회사를 키웠다.",
+    "explanation": "同(sama) 苦(pahit) 同(sama) 樂(senang).",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "TOPIK II Lv.5",
+    "speakText": "동고동락"
+  },
+  {
+    "id": "ko_x50",
+    "prompt": "새로운 기술이 도입된다고 해서 기존 인력이 모두 대체되는 ( ＿＿ )",
+    "reading": "daeche-doeneun ...",
+    "question": "Pilih akhir kalimat argumentatif yang menepis generalisasi berlebih (\"bukan berarti demikian\"):",
+    "answer": "것은 아니다",
+    "distractors": [
+      "바가 크다",
+      "셈 치다",
+      "지경이다"
+    ],
+    "meaning_id": "bukan berarti demikian",
+    "meaning_en": "does not necessarily mean",
+    "example": "자동화가 진행된다고 해서 인간의 역할이 사라지는 것은 아니다.",
+    "explanation": "-다고 해서 ~(으)ㄴ 것은 아니다 = bukan berarti hanya karena X maka pasti Y.",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "TOPIK II Lv.5",
+    "speakText": "모두 대체되는 것은 아니다."
+  },
+  {
+    "id": "ko_x51",
+    "prompt": "구개음화: 같이 [가치]",
+    "reading": "gugaeumhwa",
+    "question": "Mengapa kata \"같이\" dilafalkan [가치]?",
+    "answer": "Batchim ㅌ bertemu vokal ㅣ mengalami palatalisasi menjadi ㅊ",
+    "distractors": [
+      "Huruf ㅌ luluh tanpa bunyi",
+      "Vokal ㅣ berubah jadi ㅓ",
+      "Huruf ㄱ dibaca ㅋ"
+    ],
+    "meaning_id": "palatalisasi konsonan ㄷ/ㅌ",
+    "meaning_en": "palatalization rule",
+    "example": "친구와 같이 도서관에 갔습니다.",
+    "explanation": "ㄷ/ㅌ diikuti 이 dibaca [ㅈ/ㅊ].",
+    "level": 5,
+    "section": "script",
+    "examTag": "TOPIK II Lv.5",
+    "speakText": "같이"
+  },
+  {
+    "id": "ko_x52",
+    "prompt": "사회적 합의 도출",
+    "reading": "sahoejeok habui dochul",
+    "question": "Apa arti frasa formal \"사회적 합의 도출\"?",
+    "answer": "Pencapaian / penarikan konsensus sosial",
+    "distractors": [
+      "Penolakan usulan undang-undang",
+      "Pembubaran komite pengawas",
+      "Penghentian subsidi energi"
+    ],
+    "meaning_id": "pencapaian konsensus sosial",
+    "meaning_en": "reaching social consensus",
+    "example": "이해관계자 간의 대화를 통해 사회적 합의를 도출해야 한다.",
+    "explanation": "합의 도출 = menghasilkan kesepakatan bersama.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "TOPIK II Lv.5",
+    "speakText": "사회적 합의 도출"
+  },
+  {
+    "id": "ko_x53",
+    "prompt": "규제를 완화할 경우 단기적 효과는 크겠으나 장기적으로는 부작용을 ( ＿＿ )",
+    "reading": "bujagyong-eul ...",
+    "question": "Kata kerja akademis yang tepat untuk \"sulit menghindari efek samping\":",
+    "answer": "피하기 어렵다",
+    "distractors": [
+      "따르기 쉽다",
+      "이루기 좋다",
+      "마치기 빠르다"
+    ],
+    "meaning_id": "sulit dihindari",
+    "meaning_en": "hard to avoid",
+    "example": "성급한 정책 변경은 예상치 못한 부작용을 피하기 어렵다.",
+    "explanation": "부작용을 피하기 어렵다 = sulit menghindari dampak negatif.",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "TOPIK II Lv.5",
+    "speakText": "장기적으로는 부작용을 피하기 어렵다."
+  },
+  {
+    "id": "ko_x54",
+    "prompt": "\"겉으로 드러난 수치만으로는 지역 사회의 실질적 삶의 질을 온전히 평가하기 힘들다.\"",
+    "reading": "siljiljeok salm-ui jil...",
+    "question": "Pesan utama wacana evaluasi kebijakan ini adalah:",
+    "answer": "Angka permukaan saja tidak cukup menilai kualitas hidup nyata",
+    "distractors": [
+      "Statistik ekonomi selalu akurat seratus persen",
+      "Kehidupan daerah tertinggal tidak dapat diukur",
+      "Anggaran sosial harus dipangkas separuh"
+    ],
+    "meaning_id": "angka statistik saja belum cukup menilai kualitas hidup",
+    "meaning_en": "surface metrics alone cannot fully assess real quality of life",
+    "example": "다차원적 지표를 통해 삶의 질을 살펴야 한다.",
+    "explanation": "수치 = angka/statistik, 실질적 = substantif/nyata.",
+    "level": 5,
+    "section": "reading",
+    "examTag": "TOPIK II Lv.5",
+    "speakText": "수치만으로는 실질적 삶의 질을 평가하기 힘들다."
+  },
+  {
+    "id": "ko_x55",
+    "prompt": "사자성어: 호시탐탐 (虎視眈眈)",
+    "reading": "hositamtam",
+    "question": "Makna ungkapan \"호시탐탐 노리다\" adalah:",
+    "answer": "Mengincar kesempatan dengan penuh kewaspadaan",
+    "distractors": [
+      "Menyerah sebelum bertanding",
+      "Berbicara tanpa berpikir panjang",
+      "Mengabaikan nasihat orang tua"
+    ],
+    "meaning_id": "mengincar tajam seperti harimau",
+    "meaning_en": "watching eagerly like a tiger for a chance",
+    "example": "경쟁사들이 신규 시장 진출 기회를 호시탐탐 노리고 있다.",
+    "explanation": "Tatapan tajam harimau yang menunggu momen tepat.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "TOPIK II Lv.5",
+    "speakText": "호시탐탐 노리고 있다."
+  },
+  {
+    "id": "ko_x56",
+    "prompt": "공공 이익을 우선시하는 ( ＿＿ ) 제도의 지속 가능성이 확보된다",
+    "reading": "gonggong iik...",
+    "question": "Konjungsi tingkat tinggi yang berarti \"hanya apabila / barulah jika ...\":",
+    "answer": "가운데서야 비로소",
+    "distractors": [
+      "탓에 도리어",
+      "만큼이나마",
+      "듯이 막상"
+    ],
+    "meaning_id": "barulah di tengah kondisi itu",
+    "meaning_en": "only within that context can...",
+    "example": "투명한 원칙이 바로 설 때 비로소 신뢰가 쌓인다.",
+    "explanation": "-(으)ㄹ 때/가운데서야 비로소 = barulah pada saat/kondisi tersebut tercapai hasil X.",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "TOPIK II Lv.5",
+    "speakText": "공공 이익을 우선시해야 비로소 지속 가능성이 확보된다."
+  }
+]

@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "fr_x1",
+    "prompt": "Excusez-moi, où ( ＿＿ ) les toilettes ?",
+    "reading": "DELF A1",
+    "question": "Verbe 'être' au pluriel pour 'les toilettes' (toujours pluriel en français):",
+    "answer": "sont",
+    "distractors": [
+      "est",
+      "es",
+      "êtes"
+    ],
+    "meaning_id": "di mana letak toilet?",
+    "meaning_en": "where are the restrooms?",
+    "example": "Les clés sont sur la table.",
+    "explanation": "'toilettes' selalu bentuk jamak dalam bahasa Prancis, maka memakai 'sont'.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "DELF A1",
+    "speakText": "Excusez-moi, où sont les toilettes ?"
+  },
+  {
+    "id": "fr_x2",
+    "prompt": "Les enfants / Nous avons (Liaison)",
+    "reading": "liaison & lettres muettes",
+    "question": "Que se passe-t-il phonétiquement entre 'les' + 'enfants' ou 'vous' + 'avez'?",
+    "answer": "La consonne finale muette 's' se prononce [z] devant la voyelle suivante",
+    "distractors": [
+      "La première voyelle disparaît totalement",
+      "On prononce uniquement le mot final",
+      "On ajoute un son [k] au milieu"
+    ],
+    "meaning_id": "aturan Liaison [z] antarkata berawalan vokal",
+    "meaning_en": "French vowel liaison rules",
+    "example": "Les_amis [lezami], Vous_êtes [vuzɛt].",
+    "explanation": "Liaison memperhalus alur bunyi ucapan Prancis alami.",
+    "level": 1,
+    "section": "script",
+    "examTag": "DELF Phonétique",
+    "speakText": "Les amis Vous êtes"
+  },
+  {
+    "id": "fr_x3",
+    "prompt": "Demain matin, je ( ＿＿ ) prendre le TGV pour Lyon.",
+    "reading": "futur proche",
+    "question": "Auxiliaire du futur proche ('akan segera naik kereta'):",
+    "answer": "vais",
+    "distractors": [
+      "suis",
+      "ai",
+      "voudrais"
+    ],
+    "meaning_id": "besok pagi saya akan naik TGV",
+    "meaning_en": "tomorrow I am going to take TGV",
+    "example": "Nous allons visiter le Louvre cet après-midi.",
+    "explanation": "Futur proche = aller (présent) + infinitif.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "DELF A1",
+    "speakText": "Demain matin, je vais prendre le TGV pour Lyon."
+  },
+  {
+    "id": "fr_x4",
+    "prompt": "Ce projet est beaucoup ( ＿＿ ) complexe que prévu.",
+    "reading": "comparatif",
+    "question": "Marqueur du comparatif de supériorité:",
+    "answer": "plus",
+    "distractors": [
+      "meilleur",
+      "mieux",
+      "très"
+    ],
+    "meaning_id": "jauh lebih rumit dari perkiraan",
+    "meaning_en": "much more complex than expected",
+    "example": "Cette méthode est plus rapide que l'ancienne.",
+    "explanation": "plus + adjectif + que; (bukan meilleur/mieux).",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "DELF A2",
+    "speakText": "Ce projet est beaucoup plus complexe que prévu."
+  },
+  {
+    "id": "fr_x5",
+    "prompt": "La date limite",
+    "reading": "DELF B1",
+    "question": "Équivalent français de 'deadline / tenggat waktu':",
+    "answer": "La date butoir / échéance maximale",
+    "distractors": [
+      "Le jour férié national",
+      "Le tarif préférentiel",
+      "Le billet aller-retour"
+    ],
+    "meaning_id": "batas waktu akhir",
+    "meaning_en": "deadline",
+    "example": "La date limite d'inscription est fixée au 15 mai.",
+    "explanation": "Istilah wajib administrasi dan pekerjaan di ujian DELF.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "DELF B1",
+    "speakText": "La date limite"
+  },
+  {
+    "id": "fr_x6",
+    "prompt": "Il travaille ici ( ＿＿ ) cinq ans.",
+    "reading": "préposition durée",
+    "question": "Action commencée dans le passé et qui continue au présent:",
+    "answer": "depuis",
+    "distractors": [
+      "pendant",
+      "pour",
+      "il y a"
+    ],
+    "meaning_id": "sudah bekerja di sini sejak 5 tahun lalu (masih berlanjut)",
+    "meaning_en": "has worked here for 5 years (ongoing)",
+    "example": "J'étudie le français depuis deux ans.",
+    "explanation": "depuis + présent = sudah berjalan hingga sekarang.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "DELF A2",
+    "speakText": "Il travaille ici depuis cinq ans."
+  },
+  {
+    "id": "fr_x7",
+    "prompt": "\"Toute réclamation doit être adressée par écrit dans un délai de 15 jours.\"",
+    "reading": "DELF B2",
+    "question": "Comment le client doit-il envoyer sa réclamation?",
+    "answer": "Secara tertulis maksimal dalam 15 hari",
+    "distractors": [
+      "Secara lisan langsung lewat telepon saja",
+      "Setelah menunggu minimal satu bulan",
+      "Hanya jika produk dibeli di luar negeri"
+    ],
+    "meaning_id": "keluhan dikirim tertulis dalam 15 hari",
+    "meaning_en": "claims must be submitted in writing within 15 days",
+    "example": "Veuillez confirmer votre demande par écrit.",
+    "explanation": "délai = tenggat; par écrit = secara tertulis.",
+    "level": 3,
+    "section": "reading",
+    "examTag": "DELF B2",
+    "speakText": "Toute réclamation doit être adressée par écrit dans un délai de quinze jours."
+  },
+  {
+    "id": "fr_x8",
+    "prompt": "J'ai peur qu'il n'y ( ＿＿ ) plus de places disponibles.",
+    "reading": "subjonctif crainte",
+    "question": "Après 'avoir peur que', on utilise le subjonctif de 'avoir' (il y ...):",
+    "answer": "ait",
+    "distractors": [
+      "a",
+      "aura",
+      "avait"
+    ],
+    "meaning_id": "khawatir sudah tidak ada tempat lagi",
+    "meaning_en": "afraid there are no more seats",
+    "example": "Je crains qu'il ne pleuve demain.",
+    "explanation": "Verbe de crainte + que + (ne explétif) + subjonctif.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "DELF B2",
+    "speakText": "J'ai peur qu'il n'y ait plus de places disponibles."
+  },
+  {
+    "id": "fr_x9",
+    "prompt": "La remise en question",
+    "reading": "DALF C1",
+    "question": "Signification dans un débat critique (DALF C1):",
+    "answer": "Evaluasi kritis ulang terhadap keyakinan/sistem yang ada",
+    "distractors": [
+      "Pemberian diskon akhir tahun",
+      "Pengembalian kunci apartemen",
+      "Pengulangan pelajaran dasar"
+    ],
+    "meaning_id": "peninjauan ulang kritis",
+    "meaning_en": "critical questioning / reassessment",
+    "example": "Cette crise a entraîné une profonde remise en question des méthodes.",
+    "explanation": "Konsep kunci esai argumentatif C1.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "DALF C1",
+    "speakText": "La remise en question"
+  },
+  {
+    "id": "fr_x10",
+    "prompt": "( ＿＿ ) vos efforts constants, la qualité du service s'est nettement améliorée.",
+    "reading": "cause positive C1",
+    "question": "Préposition introduisant une cause favorable:",
+    "answer": "Grâce à",
+    "distractors": [
+      "À cause de",
+      "Faute de",
+      "En dépit de"
+    ],
+    "meaning_id": "berkat upaya terus-menerus Anda",
+    "meaning_en": "thanks to your steady efforts",
+    "example": "Grâce à sa persévérance, elle a réussi le DALF C1.",
+    "explanation": "Grâce à = berkat (positif); À cause de = akibat (negatif/netral).",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "DELF B2",
+    "speakText": "Grâce à vos efforts constants"
+  },
+  {
+    "id": "fr_x11",
+    "prompt": "\"Force est de constater que cette mesure porte ses fruits.\"",
+    "reading": "DALF C2",
+    "question": "Que signifie la tournure soutenue 'Force est de constater que...'?",
+    "answer": "Harus diakui secara objektif bahwa...",
+    "distractors": [
+      "Dilarang keras menyimpulkan bahwa...",
+      "Sulit dipercaya sebelumnya bahwa...",
+      "Tanpa bukti apa pun dikira bahwa..."
+    ],
+    "meaning_id": "mau tidak mau harus diakui bahwa...",
+    "meaning_en": "one cannot help but acknowledge that...",
+    "example": "Force est de constater que les habitudes ont évolué.",
+    "explanation": "Tournure figée élégante du niveau C1–C2.",
+    "level": 5,
+    "section": "reading",
+    "examTag": "DALF C2",
+    "speakText": "Force est de constater que cette mesure porte ses fruits."
+  },
+  {
+    "id": "fr_x12",
+    "prompt": "Avoir le cœur sur la main",
+    "reading": "idiome natif",
+    "question": "Sens figuré de cette expression idiomatique:",
+    "answer": "Sangat dermawan dan siap menolong siapa saja",
+    "distractors": [
+      "Merasa sangat gugup sebelum ujian",
+      "Menyembunyikan perasaan yang sebenarnya",
+      "Menolak meminjamkan barang"
+    ],
+    "meaning_id": "amat pemurah & ringan tangan",
+    "meaning_en": "very generous and kind-hearted",
+    "example": "Nadia a toujours le cœur sur la main avec les nouveaux collègues.",
+    "explanation": "Expression idiomatique courante chez les natifs.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "DALF Native",
+    "speakText": "Avoir le cœur sur la main"
+  },
+  {
+    "id": "fr_x13",
+    "prompt": "Les nasales : an / en / on / in",
+    "reading": "voyelles nasales",
+    "question": "Dalam kata \"matin\" (pagi) dan \"pain\" (roti), gabungan huruf vokal + n berbunyi:",
+    "answer": "Vokal sengau [ɛ̃] tanpa melafalkan huruf n secara penuh",
+    "distractors": [
+      "[in] keras seperti bahasa Inggris",
+      "[an] panjang dengan huruf n terdengar jelas",
+      "[on] bulat dengan bibir tertutup"
+    ],
+    "meaning_id": "vokal sengau nasal [ɛ̃]",
+    "meaning_en": "nasal vowel [ɛ̃]",
+    "example": "Je mange du pain frais le matin.",
+    "explanation": "Vokal + m/n di akhir suku kata membentuk vokal sengau khas bahasa Prancis.",
+    "level": 1,
+    "section": "script",
+    "examTag": "DELF A1",
+    "speakText": "pain et matin"
+  },
+  {
+    "id": "fr_x14",
+    "prompt": "Elle ( ＿＿ ) française et habite à Lyon.",
+    "reading": "verbe être",
+    "question": "Lengkapi dengan bentuk kata kerja \"être\" untuk subjek \"elle\":",
+    "answer": "est",
+    "distractors": [
+      "es",
+      "suis",
+      "sont"
+    ],
+    "meaning_id": "adalah (dia)",
+    "meaning_en": "is (she)",
+    "example": "Marie est étudiante en architecture.",
+    "explanation": "Conjugaison être: je suis, tu es, il/elle est.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "DELF A1",
+    "speakText": "Elle est française."
+  },
+  {
+    "id": "fr_x15",
+    "prompt": "La boulangerie",
+    "reading": "la bu-lan-zhə-ri",
+    "question": "Produk apa yang paling identik dibeli di \"la boulangerie\"?",
+    "answer": "Roti baguette dan croissant",
+    "distractors": [
+      "Tiket kereta cepat TGV",
+      "Obat sakit kepala",
+      "Buku kamus sejarah"
+    ],
+    "meaning_id": "toko roti",
+    "meaning_en": "bakery",
+    "example": "J’achète une baguette chaude à la boulangerie.",
+    "explanation": "Boulangerie = toko roti Prancis.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "DELF A1",
+    "speakText": "la boulangerie"
+  },
+  {
+    "id": "fr_x16",
+    "prompt": "Nous ( ＿＿ ) beaucoup de temps libre le dimanche.",
+    "reading": "verbe avoir",
+    "question": "Pilih bentuk kata kerja \"avoir\" untuk subjek \"nous\":",
+    "answer": "avons",
+    "distractors": [
+      "avez",
+      "ont",
+      "as"
+    ],
+    "meaning_id": "memiliki (kami)",
+    "meaning_en": "have (we)",
+    "example": "Nous avons deux billets pour le concert.",
+    "explanation": "Avoir: nous avons, vous avez, ils/elles ont.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "DELF A1",
+    "speakText": "Nous avons du temps libre."
+  },
+  {
+    "id": "fr_x17",
+    "prompt": "Combien ( ＿＿ ) ce billet de train ?",
+    "reading": "coûter présent",
+    "question": "Lengkapi pertanyaan harga \"Berapa harga tiket kereta ini?\":",
+    "answer": "coûte",
+    "distractors": [
+      "coûtes",
+      "coûtons",
+      "coûtent"
+    ],
+    "meaning_id": "berharga",
+    "meaning_en": "costs",
+    "example": "Excusez-moi, combien coûte ce pull bleu ?",
+    "explanation": "Subjek tunggal \"ce billet\" berpasangan dengan bentuk ke-3 tunggal \"coûte\".",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "DELF A1",
+    "speakText": "Combien coûte ce billet ?"
+  },
+  {
+    "id": "fr_x18",
+    "prompt": "Je n’aime ( ＿＿ ) le café noir.",
+    "reading": "négation ne...pas",
+    "question": "Kata pelengkap penyangkalan baku bersama \"ne\":",
+    "answer": "pas",
+    "distractors": [
+      "plus très",
+      "aucun",
+      "encore"
+    ],
+    "meaning_id": "tidak",
+    "meaning_en": "not (ne ... pas)",
+    "example": "Il ne travaille pas le week-end.",
+    "explanation": "Struktur negasi dasar: ne/n’ + verbe + pas.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "DELF A1",
+    "speakText": "Je n’aime pas le café noir."
+  },
+  {
+    "id": "fr_x19",
+    "prompt": "L’addition, s’il vous plaît",
+    "reading": "la-di-syon",
+    "question": "Kapan pelanggan restoran mengucapkan \"L’addition, s’il vous plaît\" ?",
+    "answer": "Saat hendak meminta nota tagihan untuk membayar",
+    "distractors": [
+      "Saat baru memesan minuman dingin",
+      "Saat menanyakan arah stasiun metro",
+      "Saat memuji rasa hidangan pembuka"
+    ],
+    "meaning_id": "minta bon tagihan",
+    "meaning_en": "the check please",
+    "example": "Nous avons fini, l’addition s’il vous plaît.",
+    "explanation": "L’addition = tagihan restoran.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "DELF A1",
+    "speakText": "L’addition, s’il vous plaît."
+  },
+  {
+    "id": "fr_x20",
+    "prompt": "\"Le musée est ouvert tous les jours sauf le mardi, de 9 h à 18 h.\"",
+    "reading": "horaires musée",
+    "question": "Pada hari apa museum TUTUP setiap minggu?",
+    "answer": "Hari Selasa (mardi)",
+    "distractors": [
+      "Hari Senin (lundi)",
+      "Hari Kamis (jeudi)",
+      "Hari Minggu (dimanche)"
+    ],
+    "meaning_id": "tutup setiap Selasa",
+    "meaning_en": "closed on Tuesdays",
+    "example": "On peut visiter l’exposition vendredi après-midi.",
+    "explanation": "\"sauf le mardi\" = kecuali hari Selasa.",
+    "level": 1,
+    "section": "reading",
+    "examTag": "DELF A1",
+    "speakText": "Ouvert sauf le mardi."
+  },
+  {
+    "id": "fr_x21",
+    "prompt": "La cédille (ç) : \"français / garçon / leçon\"",
+    "reading": "cédille",
+    "question": "Apa fungsi tanda cedilla di bawah huruf c (ç) di depan huruf a, o, u?",
+    "answer": "Mengubah bunyi [k] menjadi bunyi lembut [s]",
+    "distractors": [
+      "Mengubah bunyi [s] menjadi [g]",
+      "Membuat huruf c menjadi bisu total",
+      "Menandakan kata harus dibaca panjang"
+    ],
+    "meaning_id": "mengubah bunyi [k] menjadi [s]",
+    "meaning_en": "softens c to [s] before a/o/u",
+    "example": "Nous commençons la leçon de français à neuf heures.",
+    "explanation": "Tanpa ç, \"ca/co/cu\" berbunyi [ka/ko/ku]; dengan ç berbunyi [sa/so/su].",
+    "level": 2,
+    "section": "script",
+    "examTag": "DELF A2",
+    "speakText": "français, garçon, leçon"
+  },
+  {
+    "id": "fr_x22",
+    "prompt": "Hier soir, Marie ( ＿＿ ) restée tard au bureau.",
+    "reading": "passé composé être",
+    "question": "Pilih auxiliary yang benar untuk verba gerakan/keadaan \"rester\" dengan subjek feminin:",
+    "answer": "est",
+    "distractors": [
+      "a",
+      "avait",
+      "sera"
+    ],
+    "meaning_id": "telah tinggal (passé composé)",
+    "meaning_en": "stayed (with être)",
+    "example": "Ils sont partis en vacances ce matin.",
+    "explanation": "Kelompok verba DR & MRS VANDERTRAMP (termasuk rester) memakai auxiliary \"être\" + penyesuaian gender (-e).",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "DELF A2",
+    "speakText": "Marie est restée tard au bureau."
+  },
+  {
+    "id": "fr_x23",
+    "prompt": "La correspondance (en train / métro)",
+    "reading": "la ko-res-pon-dans",
+    "question": "Di stasiun metro Paris, papan bertuliskan \"Correspondance\" menunjukkan:",
+    "answer": "Jalur pindah / transit ke rute kereta lain",
+    "distractors": [
+      "Loket pengembalian barang hilang",
+      "Pintu keluar menuju taman",
+      "Toilet khusus penumpang"
+    ],
+    "meaning_id": "transit / pindah jalur",
+    "meaning_en": "transfer / connection",
+    "example": "Il faut prendre une correspondance à Châtelet.",
+    "explanation": "Correspondance = perpindahan jalur transportasi.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "DELF A2",
+    "speakText": "prendre une correspondance"
+  },
+  {
+    "id": "fr_x24",
+    "prompt": "Tu as déjà visité Marseille ? — Non, je n’y suis ( ＿＿ ) allé.",
+    "reading": "négation jamais",
+    "question": "Kata keterangan negasi untuk \"belum pernah\":",
+    "answer": "jamais",
+    "distractors": [
+      "rien",
+      "personne",
+      "guère"
+    ],
+    "meaning_id": "belum pernah",
+    "meaning_en": "never",
+    "example": "Elle n’a jamais goûté ce fromage.",
+    "explanation": "Pasangan ne ... jamais menjawab pertanyaan pengalaman \"déjà\".",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "DELF A2",
+    "speakText": "Je n’y suis jamais allé."
+  },
+  {
+    "id": "fr_x25",
+    "prompt": "Rembourser",
+    "reading": "ran-bur-se",
+    "question": "Jika maskapai akan \"rembourser votre billet\", artinya:",
+    "answer": "Mengembalikan uang harga tiket Anda",
+    "distractors": [
+      "Mencetak ulang nomor kursi Anda",
+      "Mengubah kelas penerbangan gratis",
+      "Mempercepat jadwal keberangkatan"
+    ],
+    "meaning_id": "mengembalikan dana / refund",
+    "meaning_en": "refund / reimburse",
+    "example": "En cas d’annulation, le billet est intégralement remboursé.",
+    "explanation": "Rembourser = mengembalikan biaya yang telah dibayarkan.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "DELF A2",
+    "speakText": "rembourser un billet"
+  },
+  {
+    "id": "fr_x26",
+    "prompt": "Ce dictionnaire est aussi utile ( ＿＿ ) celui-là.",
+    "reading": "comparatif égalité",
+    "question": "Lengkapi perbandingan setara \"sama bergunanya dengan ...\": ",
+    "answer": "que",
+    "distractors": [
+      "de",
+      "comme",
+      "plus"
+    ],
+    "meaning_id": "daripada / dengan (perbandingan)",
+    "meaning_en": "as (comparative)",
+    "example": "Lyon est moins peuplé que Paris.",
+    "explanation": "Pola perbandingan baku Prancis: plus/moins/aussi + adj + que.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "DELF A2",
+    "speakText": "aussi utile que celui-là"
+  },
+  {
+    "id": "fr_x27",
+    "prompt": "Faire des économies",
+    "reading": "fer de-ze-ko-no-mi",
+    "question": "Apa arti ungkapan sehari-hari \"faire des économies\"?",
+    "answer": "Menabung / berhemat uang",
+    "distractors": [
+      "Meminjam buku di kampus",
+      "Mengatur jadwal perjalanan",
+      "Menjual barang bekas"
+    ],
+    "meaning_id": "menabung / berhemat",
+    "meaning_en": "save money",
+    "example": "Je cuisine à la maison pour faire des économies.",
+    "explanation": "Économies = uang tabungan / penghematan.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "DELF A2",
+    "speakText": "faire des économies"
+  },
+  {
+    "id": "fr_x28",
+    "prompt": "\"En raison des travaux sur la ligne B, des bus de remplacement circulent toutes les dix minutes.\"",
+    "reading": "avis RATP",
+    "question": "Apa solusi yang disediakan selama jalur B sedang diperbaiki?",
+    "answer": "Bus pengganti beroperasi setiap sepuluh menit",
+    "distractors": [
+      "Penumpang harus berjalan kaki ke kota lain",
+      "Semua tiket digratiskan sepanjang tahun",
+      "Jalur B beroperasi lebih cepat dari biasanya"
+    ],
+    "meaning_id": "bus pengganti setiap 10 menit",
+    "meaning_en": "replacement buses run every ten minutes",
+    "example": "Les voyageurs peuvent suivre l’horaire sur l’écran du quai.",
+    "explanation": "travaux = pekerjaan konstruksi/perbaikan; bus de remplacement = bus pengganti.",
+    "level": 2,
+    "section": "reading",
+    "examTag": "DELF A2",
+    "speakText": "Des bus de remplacement circulent."
+  },
+  {
+    "id": "fr_x29",
+    "prompt": "Les accents : \"où\" vs \"ou\" / \"a\" vs \"à\"",
+    "reading": "accents grammaticaux",
+    "question": "Manakah kalimat dengan penulisan accent grave yang membedakan makna dengan tepat?",
+    "answer": "Il va à la gare où travaille son frère.",
+    "distractors": [
+      "Il va a la gare ou travaille son frère.",
+      "Il va à la gare ou travaille son frère.",
+      "Il va a la gare où travaille son frère."
+    ],
+    "meaning_id": "à (preposisi) dan où (di mana)",
+    "meaning_en": "à (to) vs où (where)",
+    "example": "Tu préfères le thé ou le café ? — À midi, au café où nous déjeunons.",
+    "explanation": "à = ke/di (a = punya); où = di mana (ou = atau).",
+    "level": 3,
+    "section": "script",
+    "examTag": "DELF B1",
+    "speakText": "à la gare où travaille son frère"
+  },
+  {
+    "id": "fr_x30",
+    "prompt": "Si j’avais assez de vacances, je ( ＿＿ ) au Japon en automne.",
+    "reading": "conditionnel présent",
+    "question": "Lengkapi klausa hipotetis \"Si + imparfait -> conditionnel présent\":",
+    "answer": "partirais",
+    "distractors": [
+      "pars",
+      "suis parti",
+      "partirai"
+    ],
+    "meaning_id": "akan berangkat (pengandaian)",
+    "meaning_en": "would leave",
+    "example": "Si nous avions une voiture, nous visiterions la campagne.",
+    "explanation": "Aturan wajib Si: Si + Imparfait + Conditionnel présent (partirais).",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "DELF B1",
+    "speakText": "je partirais au Japon"
+  },
+  {
+    "id": "fr_x31",
+    "prompt": "La formation continue",
+    "reading": "for-ma-syon kon-ti-nu",
+    "question": "Dalam dunia kerja, apa arti \"la formation continue\"?",
+    "answer": "Pelatihan berkelanjutan bagi karyawan selama berkarier",
+    "distractors": [
+      "Cuti melahirkan penuh",
+      "Pemutusan hubungan kerja",
+      "Wawancara kerja pertama"
+    ],
+    "meaning_id": "pelatihan berkelanjutan",
+    "meaning_en": "continuing education",
+    "example": "L’entreprise finance la formation continue de ses équipes.",
+    "explanation": "Membantu pegawai memperbarui keahlian kerja.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "DELF B1",
+    "speakText": "la formation continue"
+  },
+  {
+    "id": "fr_x32",
+    "prompt": "Nous avons relu le rapport ( ＿＿ ) vous nous avez parlé hier.",
+    "reading": "pronom relatif dont",
+    "question": "Pilih kata ganti relatif wajib untuk verba berkonstruksi \"parler DE\" (\"laporan yang Anda bicarakan\"): ",
+    "answer": "dont",
+    "distractors": [
+      "que",
+      "où",
+      "lequel"
+    ],
+    "meaning_id": "yang (menggantikan de + benda)",
+    "meaning_en": "of which / about which",
+    "example": "Voici l’article dont le directeur nous a parlé ce matin.",
+    "explanation": "Ketika verba memakai preposisi \"de\" (parler de, avoir besoin de), pakai \"dont\".",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "DELF B1",
+    "speakText": "le rapport dont vous avez parlé"
+  },
+  {
+    "id": "fr_x33",
+    "prompt": "Se débrouiller",
+    "reading": "sə de-bru-ye",
+    "question": "Jika seorang pelancong berkata \"Je me débrouille en français\", maksudnya:",
+    "answer": "Saya bisa berkomunikasi cukup lancar secara mandiri",
+    "distractors": [
+      "Saya tidak mengerti satu kata pun",
+      "Saya seorang profesor sastra klasik",
+      "Saya selalu membutuhkan penerjemah penuh"
+    ],
+    "meaning_id": "bisa menangani sendiri / lumayan mampu",
+    "meaning_en": "manage / get by",
+    "example": "Avec quelques expressions de base, on se débrouille facilement en voyage.",
+    "explanation": "Se débrouiller = mampu mengatasi situasi dengan usaha sendiri.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "DELF B1",
+    "speakText": "Je me débrouille en français."
+  },
+  {
+    "id": "fr_x34",
+    "prompt": "Il faut agir vite ( ＿＿ ) perdre cette opportunité.",
+    "reading": "avant de / de peur de",
+    "question": "Preposisi sebelum infinitif bermakna \"agar tidak kehilangan / karena takut kehilangan\":",
+    "answer": "de peur de",
+    "distractors": [
+      "grâce à",
+      "faute à",
+      "malgré de"
+    ],
+    "meaning_id": "agar tidak / takut kehilangan",
+    "meaning_en": "for fear of losing",
+    "example": "Notez le code de confirmation de peur de l’oublier.",
+    "explanation": "de peur de + infinitif = karena khawatir akan / supaya tidak.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "DELF B1",
+    "speakText": "de peur de perdre cette opportunité"
+  },
+  {
+    "id": "fr_x35",
+    "prompt": "La prise de conscience",
+    "reading": "priz də kon-syans",
+    "question": "Apa makna frasa \"une prise de conscience écologique\"?",
+    "answer": "Tumbuhnya kesadaran terhadap isu lingkungan",
+    "distractors": [
+      "Penghapusan pajak kendaraan",
+      "Pembangunan pusat belanja baru",
+      "Penurunan jumlah taman kota"
+    ],
+    "meaning_id": "kesadaran / penyadaran",
+    "meaning_en": "awakening / awareness",
+    "example": "Ce documentaire a provoqué une réelle prise de conscience.",
+    "explanation": "Prendre conscience = mulai menyadari pentingnya suatu hal.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "DELF B1",
+    "speakText": "une prise de conscience"
+  },
+  {
+    "id": "fr_x36",
+    "prompt": "\"Bien que le télétravail réduise la fatigue des trajets, certains salariés regrettent le manque d’échanges spontanés.\"",
+    "reading": "texte DELF B1",
+    "question": "Apa kekurangan kerja jarak jauh yang dirasakan sebagian pegawai dalam kutipan ini?",
+    "answer": "Berkurangnya obrolan dan interaksi spontan antarrekan",
+    "distractors": [
+      "Biaya bensin meningkat dua kali lipat",
+      "Waktu perjalanan ke kantor menjadi jauh lebih lama",
+      "Kantor menghapus semua koneksi internet"
+    ],
+    "meaning_id": "kurangnya interaksi spontan",
+    "meaning_en": "lack of spontaneous exchanges",
+    "example": "Les réunions informelles renforcent la cohésion d’équipe.",
+    "explanation": "\"regrettent le manque d’échanges spontanés\" = menyayangkan kurangnya pertukaran spontan.",
+    "level": 3,
+    "section": "reading",
+    "examTag": "DELF B1",
+    "speakText": "Le manque d’échanges spontanés."
+  },
+  {
+    "id": "fr_x37",
+    "prompt": "Mettre en œuvre",
+    "reading": "metr an œvr",
+    "question": "Apa arti ungkapan profesional \"mettre en œuvre une solution\"?",
+    "answer": "Menerapkan atau merealisasikan solusi secara nyata",
+    "distractors": [
+      "Membatalkan rencana kerja",
+      "Menyembunyikan laporan keuangan",
+      "Mengganti seluruh staf proyek"
+    ],
+    "meaning_id": "melaksanakan / menerapkan",
+    "meaning_en": "implement / put into action",
+    "example": "La mairie va mettre en œuvre un plan de mobilité douce.",
+    "explanation": "Sinonim dekat \"appliquer / réaliser concrètement\".",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "DELF B1",
+    "speakText": "mettre en œuvre"
+  },
+  {
+    "id": "fr_x38",
+    "prompt": "Accord du participe passé avec \"avoir\" : COD placé avant",
+    "reading": "orthographe B2",
+    "question": "Manakah penulisan yang benar untuk kalimat \"Les lettres que j’ai (écrire)\"?",
+    "answer": "Les lettres que j’ai écrites",
+    "distractors": [
+      "Les lettres que j’ai écrit",
+      "Les lettres que j’ai écrite",
+      "Les lettres que j’ai écris"
+    ],
+    "meaning_id": "penyesuaian objek langsung di depan verba",
+    "meaning_en": "past participle agreement with preceding direct object",
+    "example": "La décision qu’ils ont prise s’est révélée juste.",
+    "explanation": "Dengan \"avoir\", participium menyesuaikan gender/jumlah jika COD berada sebelum kata kerja (\"que\" = les lettres, fem. jamak -> écrites).",
+    "level": 4,
+    "section": "script",
+    "examTag": "DELF B2",
+    "speakText": "Les lettres que j’ai écrites"
+  },
+  {
+    "id": "fr_x39",
+    "prompt": "Il est essentiel que vous ( ＿＿ ) ce dossier avant la séance plénière.",
+    "reading": "subjonctif présent",
+    "question": "Pilih bentuk subjonctif présent dari kata kerja \"prendre\":",
+    "answer": "preniez",
+    "distractors": [
+      "prenez",
+      "prendrez",
+      "avez pris"
+    ],
+    "meaning_id": "agar Anda mempelajari/mengambil (subjonctif)",
+    "meaning_en": "that you take (subjunctive)",
+    "example": "Je souhaite qu’ils comprennent bien les enjeux.",
+    "explanation": "Setelah ungkapan keharusan \"Il est essentiel que\", wajib menggunakan subjonctif (\"que vous preniez\").",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "DELF B2",
+    "speakText": "que vous preniez ce dossier"
+  },
+  {
+    "id": "fr_x40",
+    "prompt": "La pertinence",
+    "reading": "per-ti-nans",
+    "question": "Jika argumen seseorang diakui \"sa pertinence\", argumen itu dinilai:",
+    "answer": "Sangat relevan, tepat sasaran, dan berbobot",
+    "distractors": [
+      "Terlalu panjang tanpa isi",
+      "Mengulang pendapat lama tanpa bukti",
+      "Sulit dipahami pembaca"
+    ],
+    "meaning_id": "relevansi / ketepatan argumen",
+    "meaning_en": "relevance / soundness",
+    "example": "Le jury a souligné la pertinence de son analyse.",
+    "explanation": "Pertinent = relevan dan tajam tepat sasaran.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "DELF B2",
+    "speakText": "la pertinence de l’analyse"
+  },
+  {
+    "id": "fr_x41",
+    "prompt": "Faute de financement, le projet s’est arrêté, ( ＿＿ ) quoi l’équipe a dû se réorienter.",
+    "reading": "après / faute / moyennant quoi",
+    "question": "Pilih preposisi relatif dalam ungkapan formal \"yang sesudah peristiwa itu\" (\"après quoi\"):",
+    "answer": "après",
+    "distractors": [
+      "parmi",
+      "selon",
+      "hors"
+    ],
+    "meaning_id": "yang sesudahnya",
+    "meaning_en": "whereupon / after which",
+    "example": "Le rapport a été adopté à l’unanimité, après quoi la séance fut levée.",
+    "explanation": "Ungkapan relatif formal: après quoi (sesudah itu), faute de quoi (jika tidak), moyennant quoi (dengan imbalan itu).",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "DELF B2",
+    "speakText": "après quoi l’équipe a dû se réorienter"
+  },
+  {
+    "id": "fr_x42",
+    "prompt": "Tirer parti de",
+    "reading": "ti-re par-ti də",
+    "question": "Apa makna ungkapan \"tirer parti d’une expérience difficile\"?",
+    "answer": "Memanfaatkan pengalaman sulit tersebut menjadi keunggulan/pelajaran",
+    "distractors": [
+      "Menghindari seluruh proyek serupa",
+      "Menyalahkan rekan satu tim",
+      "Melupakan semua kejadian masa lalu"
+    ],
+    "meaning_id": "memanfaatkan / mengambil hikmah guna",
+    "meaning_en": "take advantage of / capitalize on",
+    "example": "Elle a su tirer parti de ses séjours à l’étranger.",
+    "explanation": "Tirer parti de = mengambil manfaat praktis dari suatu keadaan.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "DELF B2",
+    "speakText": "tirer parti de"
+  },
+  {
+    "id": "fr_x43",
+    "prompt": "Avant qu’il ne ( ＿＿ ) trop tard, prenons des mesures préventives.",
+    "reading": "subjonctif avec ne explétif",
+    "question": "Pilih bentuk subjonctif kata kerja \"être\" setelah \"avant que\":",
+    "answer": "soit",
+    "distractors": [
+      "est",
+      "sera",
+      "serait"
+    ],
+    "meaning_id": "sebelum terlambat",
+    "meaning_en": "before it is too late",
+    "example": "Agissons avant que la situation ne devienne critique.",
+    "explanation": "\"avant que\" selalu diikuti subjonctif (\"soit\"), sering disertai \"ne explétif\" bergaya tulis.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "DELF B2",
+    "speakText": "Avant qu’il ne soit trop tard"
+  },
+  {
+    "id": "fr_x44",
+    "prompt": "L’ambiguïté",
+    "reading": "lan-bi-gɥi-te",
+    "question": "Mengapa kontrak hukum harus menghindari \"toute ambiguïté\"?",
+    "answer": "Agar tidak menimbulkan penafsiran ganda yang membingungkan",
+    "distractors": [
+      "Supaya dokumen memiliki banyak halaman",
+      "Agar hanya pengacara yang bisa membaca",
+      "Supaya perjanjian cepat dibatalkan"
+    ],
+    "meaning_id": "makna ganda / ketaksaan",
+    "meaning_en": "ambiguity",
+    "example": "Une rédaction claire lève toute ambiguïté sur les délais.",
+    "explanation": "Ambigu = bermakna ganda atau kabur.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "DELF B2",
+    "speakText": "lever toute ambiguïté"
+  },
+  {
+    "id": "fr_x45",
+    "prompt": "\"Loin de freiner l’innovation, des normes claires rassurent les investisseurs sur la stabilité du marché.\"",
+    "reading": "éditorial DELF B2",
+    "question": "Apa efek regulasi yang jelas menurut kutipan editorial ini?",
+    "answer": "Memberi kepastian kepada investor alih-alih menghambat inovasi",
+    "distractors": [
+      "Menghentikan seluruh proyek teknologi baru",
+      "Memaksa investor keluar dari pasar lokal",
+      "Meningkatkan biaya produksi dua kali lipat"
+    ],
+    "meaning_id": "regulasi jelas menenangkan investor tanpa menghambat inovasi",
+    "meaning_en": "clear rules reassure investors rather than stifling innovation",
+    "example": "La prévisibilité réglementaire favorise les projets de long terme.",
+    "explanation": "\"Loin de freiner\" = jauh dari menghambat.",
+    "level": 4,
+    "section": "reading",
+    "examTag": "DELF B2",
+    "speakText": "Des normes claires rassurent les investisseurs."
+  },
+  {
+    "id": "fr_x46",
+    "prompt": "Céder à la facilité",
+    "reading": "se-de a la fa-si-li-te",
+    "question": "Apa arti ungkapan kritis \"céder à la facilité\"?",
+    "answer": "Memilih jalan gampang tanpa ketelitian atau kerja keras",
+    "distractors": [
+      "Membantu teman yang kesulitan",
+      "Menyerahkan proyek tepat waktu",
+      "Mengurangi biaya listrik rumah"
+    ],
+    "meaning_id": "mengambil jalan pintas malas",
+    "meaning_en": "take the easy way out",
+    "example": "Un vrai chercheur refuse de céder à la facilité des clichés.",
+    "explanation": "Facilité di sini bermakna serampangan demi praktis sesaat.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "DELF B2",
+    "speakText": "céder à la facilité"
+  },
+  {
+    "id": "fr_x47",
+    "prompt": "Accord de \"quelque\" : adverbe vs déterminant",
+    "reading": "grammaire orthographique C1",
+    "question": "Manakah kalimat dengan \"quelque\" bermakna keterangan \"sekitar / betapapun\" (invariabel tanpa -s)?",
+    "answer": "Quelque brillantes que soient ces idées, vérifions les coûts.",
+    "distractors": [
+      "Quelques brillantes que soient ces idées, vérifions les coûts.",
+      "Il a encore quelque années devant lui sans -s.",
+      "Quelque soient vos arguments, restez courtois."
+    ],
+    "meaning_id": "quelque + adj = invariabel tanpa -s",
+    "meaning_en": "invariable adverbial quelque before adjectives",
+    "example": "Quelque complexes que paraissent ces règles, elles sont logiques.",
+    "explanation": "\"quelque + adj + que + subjonctif\" bersifat adverbial sehingga TIDAK mendapat -s.",
+    "level": 5,
+    "section": "script",
+    "examTag": "DALF C1",
+    "speakText": "Quelque brillantes que soient ces idées."
+  },
+  {
+    "id": "fr_x48",
+    "prompt": "( ＿＿ ) ce modèle séduisant soit sur le papier, son déploiement reste coûteux.",
+    "reading": "concession Si + adj + que",
+    "question": "Konjungsi konsesif bergaya akademis (\"Betapapun menariknya model ini...\"):",
+    "answer": "Si ... que",
+    "distractors": [
+      "Tant ... comme",
+      "Autant ... pour",
+      "Même ... dont"
+    ],
+    "meaning_id": "betapapun ...-nya",
+    "meaning_en": "however ... though it may be",
+    "example": "Si habile que soit l’orateur, les faits finissent par prévaloir.",
+    "explanation": "Struktur: Si + adj + que + subjonctif = Betapapun + adj.",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "DALF C1",
+    "speakText": "Si séduisant que soit ce modèle."
+  },
+  {
+    "id": "fr_x49",
+    "prompt": "Corroborer",
+    "reading": "ko-ro-bo-re",
+    "question": "Jika bukti arsip baru \"corroborer\" hipotesis peneliti, artinya bukti itu:",
+    "answer": "Menguatkan dan mengonfirmasi kebenaran hipotesis tersebut",
+    "distractors": [
+      "Membantah seluruh catatan lapangan",
+      "Menyembunyikan data asli dari publik",
+      "Menunda publikasi selama lima tahun"
+    ],
+    "meaning_id": "menguatkan / menyokong bukti",
+    "meaning_en": "corroborate / substantiate",
+    "example": "Les relevés satellites corroborent pleinement les observations au sol.",
+    "explanation": "Corroborer = memperkuat argumen/bukti sebelumnya.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "DALF C1",
+    "speakText": "corroborer une hypothèse"
+  },
+  {
+    "id": "fr_x50",
+    "prompt": "Nous redoutions que la réforme n’entraînât des retards ; il n’en ( ＿＿ ) rien.",
+    "reading": "passé simple littéraire",
+    "question": "Pilih bentuk passé simple sastrawi \"il n’en fut rien\" (hal itu tidak terjadi sama sekali):",
+    "answer": "fut",
+    "distractors": [
+      "est",
+      "sera",
+      "fût passé"
+    ],
+    "meaning_id": "sama sekali tidak terjadi",
+    "meaning_en": "nothing of the sort happened",
+    "example": "On craignait une pénurie, mais il n’en fut rien.",
+    "explanation": "Ungkapan baku tulisan berkelas: \"il n’en fut rien\" (dari verba être).",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "DALF C2",
+    "speakText": "il n’en fut rien"
+  },
+  {
+    "id": "fr_x51",
+    "prompt": "L’écueil",
+    "reading": "le-kœy",
+    "question": "Dalam kalimat \"éviter l’écueil du dogmatisme\", arti kata \"écueil\" adalah:",
+    "answer": "Batu karang / jebakan bahaya yang dapat menggagalkan upaya",
+    "distractors": [
+      "Keberhasilan gemilang di akhir riset",
+      "Sumber rujukan akademis utama",
+      "Strategi komunikasi paling modern"
+    ],
+    "meaning_id": "jebakan / batu sandungan berbahaya",
+    "meaning_en": "pitfall / hidden reef",
+    "example": "Une approche nuancée permet d’éviter l’écueil des généralisations hâtives.",
+    "explanation": "Makna harfiah: karang laut berbahaya; kiasan: jebakan pemikiran.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "DALF C1",
+    "speakText": "éviter l’écueil"
+  },
+  {
+    "id": "fr_x52",
+    "prompt": "\"Sous couvert de simplification administrative, certaines mesures tendent paradoxalement à alourdir les démarches des usagers.\"",
+    "reading": "synthèse DALF C1",
+    "question": "Paradoks apa yang dikritik penulis dalam kalimat ini?",
+    "answer": "Aturan yang diklaim menyederhanakan justru malah mempersulit langkah warga",
+    "distractors": [
+      "Administrasi digital telah sepenuhnya bebas dari keluhan",
+      "Pengguna layanan menolak segala bentuk penyederhanaan",
+      "Prosedur baru jauh lebih singkat dari sebelumnya"
+    ],
+    "meaning_id": "berkedok penyederhanaan, malah membebani prosedur",
+    "meaning_en": "under the guise of simplification, measures end up burdening users",
+    "example": "Évaluer l’expérience réelle des usagers évite cet effet pervers.",
+    "explanation": "Sous couvert de = dengan dalih/kedok; alourdir = memperberat.",
+    "level": 5,
+    "section": "reading",
+    "examTag": "DALF C1",
+    "speakText": "Sous couvert de simplification, alourdir les démarches."
+  },
+  {
+    "id": "fr_x53",
+    "prompt": "Battre en brèche",
+    "reading": "batr an bresh",
+    "question": "Apa arti ungkapan idiomatis \"battre en brèche une idée reçue\"?",
+    "answer": "Membongkar dan meruntuhkan anggapan keliru yang terlanjur mapan",
+    "distractors": [
+      "Menyetujui tradisi tanpa bertanya",
+      "Menghindari debat terbuka di forum",
+      "Menghafalkan teori lama secara pasif"
+    ],
+    "meaning_id": "meruntuhkan / membantah keras anggapan mapan",
+    "meaning_en": "demolish / shatter a preconceived notion",
+    "example": "Cette découverte bat en brèche des décennies de préjugés.",
+    "explanation": "Kiasan militer klasik: menjebol benteng -> mematahkan pendapat umum.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "DALF C2",
+    "speakText": "battre en brèche une idée reçue"
+  },
+  {
+    "id": "fr_x54",
+    "prompt": "À l’aune de",
+    "reading": "a lon də",
+    "question": "Apa arti frasa evaluatif \"juger une politique à l’aune de ses effets concrets\"?",
+    "answer": "Menilai berdasarkan ukuran atau tolok ukur dampak nyatanya",
+    "distractors": [
+      "Mengabaikan seluruh akibat di lapangan",
+      "Menentukan jadwal rapat secara acak",
+      "Mengulangi kebiasaan masa lalu"
+    ],
+    "meaning_id": "berdasarkan tolok ukur",
+    "meaning_en": "by the yardstick / standard of",
+    "example": "La crédibilité d’un programme se mesure à l’aune de sa mise en œuvre.",
+    "explanation": "L’aune = satuan ukur panjang kuno (\"ukur dengan tolok ukur X\").",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "DALF C1",
+    "speakText": "à l’aune de ses effets"
+  }
+]

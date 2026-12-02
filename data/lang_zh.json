@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "zh_x1",
+    "prompt": "今天星期( ＿＿ )？",
+    "reading": "jīntiān xīngqī ...?",
+    "question": "Kata tanya HSK 1 untuk menanyakan hari dalam minggu:",
+    "answer": "几",
+    "distractors": [
+      "多少",
+      "什么",
+      "谁"
+    ],
+    "meaning_id": "hari ini hari apa?",
+    "meaning_en": "what day of the week is today?",
+    "example": "今天星期五，明天周末。",
+    "explanation": "星期几 menanyakan hari (Senin–Sabtu).",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "HSK 1",
+    "speakText": "今天星期几？"
+  },
+  {
+    "id": "zh_x2",
+    "prompt": "ā á ǎ à (四声)",
+    "reading": "sì shēng",
+    "question": "Manakah nada ke-3 (上声 / nada turun-naik) pada suku kata 'ma' yang berarti 'kuda' (马)?",
+    "answer": "mǎ",
+    "distractors": [
+      "mā",
+      "má",
+      "mà"
+    ],
+    "meaning_id": "nada ketiga mǎ (kuda)",
+    "meaning_en": "3rd tone mǎ (horse)",
+    "example": "妈(mā) 麻(má) 马(mǎ) 骂(mà).",
+    "explanation": "Nada Mandarin mengubah arti total: 1 datar, 2 naik, 3 turun-naik, 4 turun tajam.",
+    "level": 1,
+    "section": "script",
+    "examTag": "HSK Pinyin",
+    "speakText": "马"
+  },
+  {
+    "id": "zh_x3",
+    "prompt": "桌子上( ＿＿ )一台电脑",
+    "reading": "zhuōzi shàng ... yī tái diànnǎo",
+    "question": "Pilih kata kerja keberadaan ('ada di atas meja'):",
+    "answer": "有",
+    "distractors": [
+      "是",
+      "在",
+      "坐"
+    ],
+    "meaning_id": "di atas meja ada sebuah komputer",
+    "meaning_en": "there is a computer on the desk",
+    "example": "房间里有两张床。",
+    "explanation": "Tempat + 有 + Benda menyatakan keberadaan tak tentu.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "HSK 1",
+    "speakText": "桌子上有一台电脑"
+  },
+  {
+    "id": "zh_x4",
+    "prompt": "请别( ＿＿ )，我已经准备好了",
+    "reading": "qǐng bié ..., wǒ yǐjīng zhǔnbèi hǎo le",
+    "question": "Kosakata HSK 2 'khawatir / cemas':",
+    "answer": "担心",
+    "distractors": [
+      "打算",
+      "帮忙",
+      "介绍"
+    ],
+    "meaning_id": "jangan khawatir",
+    "meaning_en": "please do not worry",
+    "example": "父母很担心他的健康。",
+    "explanation": "别担心 = jangan khawatir.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "HSK 2",
+    "speakText": "请别担心，我已经准备好了"
+  },
+  {
+    "id": "zh_x5",
+    "prompt": "他( ＿＿ )我高一点儿",
+    "reading": "tā ... wǒ gāo yīdiǎnr",
+    "question": "Kata pembanding standar HSK 2 ('Dia sedikit lebih tinggi dariku'):",
+    "answer": "比",
+    "distractors": [
+      "跟",
+      "对",
+      "向"
+    ],
+    "meaning_id": "dia lebih tinggi dariku",
+    "meaning_en": "he is a bit taller than me",
+    "example": "今天比昨天暖和。",
+    "explanation": "A + 比 + B + Kata Sifat menyatakan perbandingan.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "HSK 2",
+    "speakText": "他比我高一点儿"
+  },
+  {
+    "id": "zh_x6",
+    "prompt": "耐心",
+    "reading": "nài xīn",
+    "question": "Arti sifat baik HSK 3 (对学生很有耐心):",
+    "answer": "Sabar / penuh kesabaran",
+    "distractors": [
+      "Terburu-buru",
+      "Sangat keras kepala",
+      "Pemalu sekali"
+    ],
+    "meaning_id": "sabar",
+    "meaning_en": "patient / patience",
+    "example": "老师对每一位同学都很耐心。",
+    "explanation": "耐 (tahan) + 心 (hati) = sabar.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "HSK 3",
+    "speakText": "耐心"
+  },
+  {
+    "id": "zh_x7",
+    "prompt": "( ＿＿ )我认识他以来，他从来没迟到过",
+    "reading": "... wǒ rènshi tā yǐlái",
+    "question": "Pasangan kata depan HSK 4 pasangan '以来' ('sejak saat itu hingga kini'):",
+    "answer": "自从",
+    "distractors": [
+      "按照",
+      "关于",
+      "除了"
+    ],
+    "meaning_id": "sejak mengenalnya ia tak pernah telat",
+    "meaning_en": "ever since I met him",
+    "example": "自从来到中国，我的中文进步很大。",
+    "explanation": "自从... 以来 = sejak... hingga sekarang.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "HSK 4",
+    "speakText": "自从我认识他以来，他从来没迟到过"
+  },
+  {
+    "id": "zh_x8",
+    "prompt": "经验丰富",
+    "reading": "jīngyàn fēngfù",
+    "question": "Makna frasa rekrutmen kerja HSK 4 ini:",
+    "answer": "Berpengalaman luas / kaya pengalaman",
+    "distractors": [
+      "Kekurangan pengalaman kerja",
+      "Baru saja lulus kuliah",
+      "Menolak tugas lapangan"
+    ],
+    "meaning_id": "kaya pengalaman",
+    "meaning_en": "rich in experience",
+    "example": "公司希望招聘一位经验丰富的工程师。",
+    "explanation": "经验 (pengalaman) + 丰富 (kaya/melimpah).",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "HSK 4",
+    "speakText": "经验丰富"
+  },
+  {
+    "id": "zh_x9",
+    "prompt": "木 + 木 = 林 ； 火 + ？ = 炎",
+    "reading": "huìyì zì",
+    "question": "Bagaimana pembentukan makna Hanzi 會意字 (Huiyi) seperti 明 (日+月 = terang) dan 休 (亻+木 = istirahat)?",
+    "answer": "Menggabungkan dua/lebih unsur makna untuk arti baru",
+    "distractors": [
+      "Hanya meniru bunyi bahasa asing",
+      "Memotong bagian atas huruf secara acak",
+      "Menghilangkan seluruh radikal penyusun"
+    ],
+    "meaning_id": "huruf gabungan makna (Huiyi)",
+    "meaning_en": "compound ideograph characters",
+    "example": "休 (orang bersandar di pohon = istirahat), 明 (matahari+bulan = terang).",
+    "explanation": "Memahami 会意 membantu mengingat ribuan Hanzi dengan cepat.",
+    "level": 3,
+    "section": "script",
+    "examTag": "HSK Hanzi",
+    "speakText": "明 林 休"
+  },
+  {
+    "id": "zh_x10",
+    "prompt": "这件事我( ＿＿ )不知道，你别问我了",
+    "reading": "zhè jiàn shì wǒ ... bù zhīdào",
+    "question": "Kata keterangan HSK 5 untuk penekanan mutlak ('sama sekali tidak tahu'):",
+    "answer": "根本",
+    "distractors": [
+      "偶尔",
+      "几乎",
+      "仿佛"
+    ],
+    "meaning_id": "sama sekali tidak tahu",
+    "meaning_en": "do not know at all",
+    "example": "他根本没参加那次会议。",
+    "explanation": "根本 + 不/没 = sama sekali tidak.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "HSK 5",
+    "speakText": "这件事我根本不知道，你别问我了"
+  },
+  {
+    "id": "zh_x11",
+    "prompt": "尽管面临重重困难，团队依然按期交付了成果",
+    "reading": "jǐnguǎn miànlín chóngchóng kùnnan",
+    "question": "Makna teks HSK 5–6 di atas:",
+    "answer": "Walaupun menghadapi banyak kesulitan, tim tetap menyerahkan hasil tepat waktu",
+    "distractors": [
+      "Karena banyak kesulitan, tim menunda proyek tanpa batas",
+      "Tim menghindari semua tantangan agar cepat selesai",
+      "Hasil proyek tidak dapat diterima karena keterlambatan"
+    ],
+    "meaning_id": "tetap rampung tepat waktu meski banyak rintangan",
+    "meaning_en": "delivered on schedule despite numerous difficulties",
+    "example": "尽管市场波动大，产品依然广受欢迎。",
+    "explanation": "尽管..., 依然... = walaupun..., tetap saja...",
+    "level": 4,
+    "section": "reading",
+    "examTag": "HSK 5",
+    "speakText": "尽管面临重重困难，团队依然按期交付了成果"
+  },
+  {
+    "id": "zh_x12",
+    "prompt": "实事求是",
+    "reading": "shí shì qiú shì",
+    "question": "Arti Chengyu resmi HSK 6 yang sering dipakai dalam analisis akademik & bisnis:",
+    "answer": "Mencari kebenaran berdasarkan fakta nyata (objektif & realistis)",
+    "distractors": [
+      "Membesar-besarkan prestasi agar dipuji",
+      "Membuat keputusan berdasarkan tebakan belaka",
+      "Meniru ide orang lain tanpa verifikasi"
+    ],
+    "meaning_id": "objektif berdasarkan fakta nyata",
+    "meaning_en": "seek truth from facts",
+    "example": "做科研和做新闻都必须坚持实事求是的态度。",
+    "explanation": "Ungkapan inti penutur asli dalam laporan formal.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "HSK 6",
+    "speakText": "实事求是"
+  },
+  {
+    "id": "zh_x13",
+    "prompt": "莫名其妙",
+    "reading": "mò míng qí miào",
+    "question": "Arti Chengyu percakapan penutur asli HSK 6:",
+    "answer": "Membingungkan / aneh tidak jelas sebabnya",
+    "distractors": [
+      "Sangat indah luar biasa",
+      "Sudah direncanakan secara matang",
+      "Sangat fasih berbicara di depan umum"
+    ],
+    "meaning_id": "aneh bin ajaib / tak masuk akal",
+    "meaning_en": "baffling / without rhyme or reason",
+    "example": "他今天莫名其妙地发了一顿脾气。",
+    "explanation": "Dipakai luas dalam keseharian penutur asli Mandarin.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "HSK Native",
+    "speakText": "莫名其妙"
+  },
+  {
+    "id": "zh_x14",
+    "prompt": "总而言之，改革并非一蹴而就之事",
+    "reading": "yī cù ér jiù",
+    "question": "Dalam kalimat level HSK 6/Native tersebut, arti 「一蹴而就」 adalah:",
+    "answer": "Berhasil secara instan dalam sekali langkah",
+    "distractors": [
+      "Berjalan sangat lambat dan hati-hati",
+      "Batal sebelum proyek dimulai",
+      "Memerlukan biaya tak terbatas"
+    ],
+    "meaning_id": "terwujud seketika dalam satu langkah",
+    "meaning_en": "accomplish overnight at one stroke",
+    "example": "掌握任何一门外语都不是一蹴而就的。",
+    "explanation": "并非一蹴而就 = tidak dapat diraih secara instan.",
+    "level": 5,
+    "section": "reading",
+    "examTag": "HSK Native",
+    "speakText": "总而言之，改革并非一蹴而就之事"
+  },
+  {
+    "id": "zh_x15",
+    "prompt": "q / x / j + ü (拼音规则)",
+    "reading": "pinyin u-umlaut",
+    "question": "Bagaimana penulisan Pinyin yang benar untuk bunyi j/q/x diikuti vokal ü?",
+    "answer": "ju / qu / xu (titik di atas u dihilangkan)",
+    "distractors": [
+      "jü / qü / xü wajib bertitik",
+      "jou / qou / xou",
+      "jiu / qiu / xiu"
+    ],
+    "meaning_id": "aturan penulisan Pinyin j/q/x + ü",
+    "meaning_en": "Pinyin spelling rule for j/q/x + ü",
+    "example": "去 (qù) = pergi; 鱼 (yú) = ikan.",
+    "explanation": "Huruf j, q, x, y tidak pernah bertemu u biasa, sehingga ü ditulis u tanpa dua titik.",
+    "level": 1,
+    "section": "script",
+    "examTag": "HSK 1",
+    "speakText": "去学校"
+  },
+  {
+    "id": "zh_x16",
+    "prompt": "现在几( ＿＿ )？",
+    "reading": "xiànzài jǐ ...?",
+    "question": "Kata satuan waktu untuk menanyakan jam (\"Jam berapa sekarang?\"):",
+    "answer": "点",
+    "distractors": [
+      "个",
+      "岁",
+      "号"
+    ],
+    "meaning_id": "pukul / jam",
+    "meaning_en": "o’clock",
+    "example": "现在上午九点半。",
+    "explanation": "点 (diǎn) menyatakan pukul/jam dalam bahasa Mandarin.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "HSK 1",
+    "speakText": "现在几点？"
+  },
+  {
+    "id": "zh_x17",
+    "prompt": "他( ＿＿ )我的汉语老师",
+    "reading": "tā ... wǒ de Hànyǔ lǎoshī",
+    "question": "Verba kopula yang menghubungkan subjek dan profesi:",
+    "answer": "是",
+    "distractors": [
+      "在",
+      "有",
+      "叫"
+    ],
+    "meaning_id": "adalah",
+    "meaning_en": "is / am / are",
+    "example": "李老师是我的汉语老师。",
+    "explanation": "Subjek + 是 + kata benda menerangkan identitas.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "HSK 1",
+    "speakText": "他是我的汉语老师。"
+  },
+  {
+    "id": "zh_x18",
+    "prompt": "三( ＿＿ )米饭",
+    "reading": "sān ... mǐfàn",
+    "question": "Kata penggolong (量词) yang tepat untuk \"tiga mangkuk nasi\":",
+    "answer": "碗",
+    "distractors": [
+      "本",
+      "张",
+      "件"
+    ],
+    "meaning_id": "mangkuk",
+    "meaning_en": "bowl (measure word)",
+    "example": "我想吃一碗热米饭。",
+    "explanation": "碗 (wǎn) adalah kata penggolong untuk makanan bermangkuk.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "HSK 1",
+    "speakText": "一碗米饭"
+  },
+  {
+    "id": "zh_x19",
+    "prompt": "我( ＿＿ )吃苹果",
+    "reading": "wǒ ... chī píngguǒ",
+    "question": "Kata kerja keinginan sopan \"Saya ingin makan apel\":",
+    "answer": "想",
+    "distractors": [
+      "会",
+      "能",
+      "叫"
+    ],
+    "meaning_id": "ingin",
+    "meaning_en": "want to / would like to",
+    "example": "我想喝一杯热茶。",
+    "explanation": "想 + kata kerja menyatakan keinginan.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "HSK 1",
+    "speakText": "我想吃苹果。"
+  },
+  {
+    "id": "zh_x20",
+    "prompt": "人 + 木 = ( ＿＿ )",
+    "reading": "rén + mù",
+    "question": "Gabungan radikal orang (亻) dan pohon (木) bermakna \"beristirahat\":",
+    "answer": "休",
+    "distractors": [
+      "体",
+      "本",
+      "林"
+    ],
+    "meaning_id": "istirahat (xiū)",
+    "meaning_en": "rest (xiū)",
+    "example": "中午我们在树下休息一下。",
+    "explanation": "Orang bersandar di pohon membentuk aksara 休 (istirahat).",
+    "level": 1,
+    "section": "script",
+    "examTag": "HSK 1",
+    "speakText": "休息"
+  },
+  {
+    "id": "zh_x21",
+    "prompt": "你家有几( ＿＿ )人？",
+    "reading": "nǐ jiā yǒu jǐ ... rén?",
+    "question": "Kata penggolong khusus anggota keluarga dalam pertanyaan ini:",
+    "answer": "口",
+    "distractors": [
+      "条",
+      "双",
+      "辆"
+    ],
+    "meaning_id": "anggota keluarga (kata penggolong)",
+    "meaning_en": "measure word for family members",
+    "example": "我家有四口人：爸爸、妈妈、姐姐和我。",
+    "explanation": "口 (kǒu) digunakan secara khusus untuk menghitung jumlah anggota keluarga.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "HSK 1",
+    "speakText": "你家有几口人？"
+  },
+  {
+    "id": "zh_x22",
+    "prompt": "\"今天下雨了，我不去公园，我在家看书。\"",
+    "reading": "jīntiān xiàyǔ le...",
+    "question": "Apa yang dilakukan penutur hari ini?",
+    "answer": "Membaca buku di rumah",
+    "distractors": [
+      "Pergi jalan-jalan ke taman",
+      "Berbelanja di toko buku",
+      "Bermain bola bersama teman"
+    ],
+    "meaning_id": "membaca di rumah",
+    "meaning_en": "reading at home",
+    "example": "下雨天在家看书很舒服。",
+    "explanation": "在家看书 = membaca buku di rumah.",
+    "level": 1,
+    "section": "reading",
+    "examTag": "HSK 1",
+    "speakText": "我在家看书。"
+  },
+  {
+    "id": "zh_x23",
+    "prompt": "每天早上我( ＿＿ )去跑步",
+    "reading": "měitiān zǎoshang wǒ ...",
+    "question": "Partikel penanda waktu rutin \"selalu / setiap kali bangun langsung berlari\" -> 怎么表达 \"selalu / sering\"?",
+    "answer": "都",
+    "distractors": [
+      "过",
+      "着",
+      "把"
+    ],
+    "meaning_id": "semua / setiap kali selalu",
+    "meaning_en": "always / all",
+    "example": "每天早上我都喝一杯牛奶。",
+    "explanation": "每 + waktu + 都 + verba menekankan kebiasaan rutin tanpa kecuali.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "HSK 2",
+    "speakText": "每天早上我都去跑步。"
+  },
+  {
+    "id": "zh_x24",
+    "prompt": "请问，去机场怎么( ＿＿ )？",
+    "reading": "qǐngwèn, qù jīchǎng zěnme ...?",
+    "question": "Lengkapi kalimat bertanya arah \"Permisi, bagaimana cara menuju bandara?\":",
+    "answer": "走",
+    "distractors": [
+      "买",
+      "听",
+      "问"
+    ],
+    "meaning_id": "pergi / berjalan arahnya",
+    "meaning_en": "get to / go",
+    "example": "请问，去地铁站怎么走？",
+    "explanation": "\"去 + tempat + 怎么走？\" adalah pola baku menanyakan petunjuk arah.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "HSK 2",
+    "speakText": "去机场怎么走？"
+  },
+  {
+    "id": "zh_x25",
+    "prompt": "日 / 月 = ( ＿＿ )",
+    "reading": "rì + yuè",
+    "question": "Aksara gabungan Matahari (日) dan Bulan (月) yang berarti \"terang / besok\":",
+    "answer": "明",
+    "distractors": [
+      "晴",
+      "早",
+      "晚"
+    ],
+    "meaning_id": "terang / cerah (míng)",
+    "meaning_en": "bright (míng)",
+    "example": "明天天气很好，我们去爬山。",
+    "explanation": "日 dan 月 berdampingan membentuk aksara 明 (míng).",
+    "level": 2,
+    "section": "script",
+    "examTag": "HSK 2",
+    "speakText": "明天"
+  },
+  {
+    "id": "zh_x26",
+    "prompt": "你( ＿＿ )准备一下，会议快开始了",
+    "reading": "nǐ ... zhǔnbèi yíxià",
+    "question": "Pilih kata kerja bantu \"sebaiknya / harus cepat bersiap\":",
+    "answer": "快",
+    "distractors": [
+      "还",
+      "才",
+      "刚"
+    ],
+    "meaning_id": "segera / cepatlah",
+    "meaning_en": "hurry / soon",
+    "example": "快上车吧，火车要开了。",
+    "explanation": "快 + verba menyatakan ajakan bersegera.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "HSK 2",
+    "speakText": "你快准备一下。"
+  },
+  {
+    "id": "zh_x27",
+    "prompt": "服务员，( ＿＿ )！",
+    "reading": "fúwùyuán, ...!",
+    "question": "Ungkapan di restoran untuk meminta tagihan / membayar:",
+    "answer": "买单",
+    "distractors": [
+      "点菜",
+      "上班",
+      "退房"
+    ],
+    "meaning_id": "minta bon / bayar",
+    "meaning_en": "check please",
+    "example": "吃饱了，服务员，请买单。",
+    "explanation": "买单 (mǎidān) adalah istilah umum untuk meminta nota tagihan restoran.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "HSK 2",
+    "speakText": "服务员，买单！"
+  },
+  {
+    "id": "zh_x28",
+    "prompt": "这件衣服太贵了，能不能( ＿＿ )一点儿？",
+    "reading": "néng bu néng ... yìdiǎnr?",
+    "question": "Lengkapi kalimat menawar harga di pasar:",
+    "answer": "便宜",
+    "distractors": [
+      "高兴",
+      "认真",
+      "方便"
+    ],
+    "meaning_id": "lebih murah",
+    "meaning_en": "cheaper",
+    "example": "老顾客了，便宜一点儿吧！",
+    "explanation": "便宜 (piányi) berarti murah.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "HSK 2",
+    "speakText": "能不能便宜一点儿？"
+  },
+  {
+    "id": "zh_x29",
+    "prompt": "门外站( ＿＿ )一位老师",
+    "reading": "mén wài zhàn ... yí wèi lǎoshī",
+    "question": "Aspek kata kerja yang menyatakan keadaan sedang berlangsung/statis (\"sedang berdiri\"): ",
+    "answer": "着",
+    "distractors": [
+      "了",
+      "过",
+      "吗"
+    ],
+    "meaning_id": "aspek keadaan statis (zhe)",
+    "meaning_en": "continuous/static particle",
+    "example": "桌子上放着一杯咖啡。",
+    "explanation": "Verba + 着 menyatakan wujud/keadaan yang bertahan.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "HSK 2",
+    "speakText": "门外站着一位老师。"
+  },
+  {
+    "id": "zh_x30",
+    "prompt": "\"地铁站离公司很近，走路只要十分钟。\"",
+    "reading": "dìtiězhàn lí gōngsī hěn jìn...",
+    "question": "Berapa lama berjalan kaki dari stasiun ke kantor?",
+    "answer": "Sepuluh menit",
+    "distractors": [
+      "Setengah jam",
+      "Lima menit naik bus",
+      "Satu jam"
+    ],
+    "meaning_id": "sepuluh menit jalan kaki",
+    "meaning_en": "ten minutes on foot",
+    "example": "因为离得近，他每天走路上班。",
+    "explanation": "走路只要十分钟 = jalan kaki hanya butuh 10 menit.",
+    "level": 2,
+    "section": "reading",
+    "examTag": "HSK 2",
+    "speakText": "走路只要十分钟。"
+  },
+  {
+    "id": "zh_x31",
+    "prompt": "衤(衣字旁) vs 礻(示字旁)",
+    "reading": "yīzìpáng vs shìzìpáng",
+    "question": "Kelompok aksara dengan radikal pakaian \"衤\" (dua gores titik kanan) adalah:",
+    "answer": "衬衫、裤子、袜子",
+    "distractors": [
+      "祝贺、礼貌、社会",
+      "大海、河流、游泳",
+      "说话、语言、认识"
+    ],
+    "meaning_id": "radikal pakaian",
+    "meaning_en": "clothing radical",
+    "example": "这件蓝色的衬衫很合身。",
+    "explanation": "衤 berkaitan dengan sandang/pakaian, sedangkan 礻 dengan ritual/keberuntungan.",
+    "level": 3,
+    "section": "script",
+    "examTag": "HSK 3",
+    "speakText": "衬衫和裤子"
+  },
+  {
+    "id": "zh_x32",
+    "prompt": "除了中文以外，他( ＿＿ )会说日语",
+    "reading": "chúle Zhōngwén yǐwài, tā ...",
+    "question": "Pasangan konjungsi \"Selain bahasa Mandarin, ia JUGA bisa bahasa Jepang\":",
+    "answer": "还",
+    "distractors": [
+      "就",
+      "才",
+      "刚"
+    ],
+    "meaning_id": "juga / masih (tambahan)",
+    "meaning_en": "also / in addition",
+    "example": "除了学习，周末我还喜欢打羽毛球。",
+    "explanation": "除了……以外，……还…… menyatakan penambahan.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "HSK 3",
+    "speakText": "除了中文以外，他还会说日语。"
+  },
+  {
+    "id": "zh_x33",
+    "prompt": "绿色环保",
+    "reading": "lǜsè huánbǎo",
+    "question": "Apa arti frasa \"绿色环保\"?",
+    "answer": "Ramah lingkungan / pelestarian lingkungan",
+    "distractors": [
+      "Pertanian musim semi",
+      "Dekorasi taman kota",
+      "Pekerjaan konstruksi"
+    ],
+    "meaning_id": "ramah lingkungan",
+    "meaning_en": "eco-friendly / green protection",
+    "example": "使用可重复袋子有利于绿色环保。",
+    "explanation": "环保 adalah singkatan dari 环境保护 (perlindungan lingkungan).",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "HSK 3",
+    "speakText": "绿色环保"
+  },
+  {
+    "id": "zh_x34",
+    "prompt": "我把教室打扫得干干净净( ＿＿ )",
+    "reading": "dǎsǎo de gāngānjìngjìng ...",
+    "question": "Komplemen keadaan adjektiva ulang AA/AABB sering diikuti oleh:",
+    "answer": "的",
+    "distractors": [
+      "地",
+      "过",
+      "呢"
+    ],
+    "meaning_id": "pelengkap keadaan",
+    "meaning_en": "complement marker",
+    "example": "他把行李收拾得整整齐齐的。",
+    "explanation": "Verba + 得 + reduplikasi adjektiva + 的 menandai hasil rapi/tuntas.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "HSK 3",
+    "speakText": "我把教室打扫得干干净净的。"
+  },
+  {
+    "id": "zh_x35",
+    "prompt": "养成良好的习惯",
+    "reading": "yǎngchéng liánghǎo de xíguàn",
+    "question": "Apa arti ungkapan \"养成良好的习惯\"?",
+    "answer": "Membentuk kebiasaan yang baik",
+    "distractors": [
+      "Mengubah jadwal kerja",
+      "Memilih buku bacaan",
+      "Menjaga barang berharga"
+    ],
+    "meaning_id": "membentuk kebiasaan baik",
+    "meaning_en": "develop good habits",
+    "example": "早睡早起有助于养成良好的习惯。",
+    "explanation": "养成 = memupuk/membentuk, 习惯 = kebiasaan.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "HSK 3",
+    "speakText": "养成良好的习惯"
+  },
+  {
+    "id": "zh_x36",
+    "prompt": "不管天气怎么样，比赛( ＿＿ )照常进行",
+    "reading": "bùguǎn tiānqì zěnmeyàng...",
+    "question": "Lengkapi korelasi \"Tak peduli bagaimana cuacanya, pertandingan TETAP berlangsung\":",
+    "answer": "都",
+    "distractors": [
+      "才",
+      "也",
+      "却"
+    ],
+    "meaning_id": "tetap / semuanya",
+    "meaning_en": "will always / still",
+    "example": "不管路有多远，我都要去看看。",
+    "explanation": "不管……都/也…… (di sini dengan kata tanya 怎么样 paling baku pakai 都).",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "HSK 3",
+    "speakText": "不管天气怎么样，比赛都照常进行。"
+  },
+  {
+    "id": "zh_x37",
+    "prompt": "小心谨慎",
+    "reading": "xiǎoxīn jǐnshèn",
+    "question": "Apa arti sifat karakter \"谨慎\"?",
+    "answer": "Berhati-hati dan cermat",
+    "distractors": [
+      "Terburu-buru",
+      "Keras kepala",
+      "Pemalu"
+    ],
+    "meaning_id": "berhati-hati / waspada",
+    "meaning_en": "cautious / prudent",
+    "example": "签合同之前一定要谨慎阅读每一条内容。",
+    "explanation": "谨慎 berarti penuh pertimbangan dan kehati-hatian.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "HSK 3",
+    "speakText": "谨慎"
+  },
+  {
+    "id": "zh_x38",
+    "prompt": "\"阅读不仅能开阔眼界，还能提高我们的语言表达能力。\"",
+    "reading": "yuèdú bùjǐn néng kāikuò yǎnjiè...",
+    "question": "Manfaat membaca menurut kalimat ini adalah:",
+    "answer": "Memperluas wawasan dan meningkatkan kemampuan ekspresi bahasa",
+    "distractors": [
+      "Menambah kecepatan mengetik",
+      "Menghemat waktu tidur malam",
+      "Menggantikan diskusi kelas"
+    ],
+    "meaning_id": "memperluas wawasan & ekspresi bahasa",
+    "meaning_en": "broadens horizons & boosts language expression",
+    "example": "多读好书可以开阔眼界。",
+    "explanation": "开阔眼界 = memperluas wawasan/cakrawala.",
+    "level": 3,
+    "section": "reading",
+    "examTag": "HSK 3",
+    "speakText": "阅读能开阔眼界。"
+  },
+  {
+    "id": "zh_x39",
+    "prompt": "既然大家意见一致，那我们就( ＿＿ )执行计划吧",
+    "reading": "jìrán dàjiā yìjiàn yízhì...",
+    "question": "Kata bantu keterangan untuk \"berdasarkan hal itu / kalau begitu langsung jalankan\":",
+    "answer": "按照原定计划",
+    "distractors": [
+      "反而放弃",
+      "甚至拒绝",
+      "毕竟推迟"
+    ],
+    "meaning_id": "sesuai rencana semula",
+    "meaning_en": "according to the original plan",
+    "example": "既然条件成熟，我们就按计划推进。",
+    "explanation": "既然……就…… diikuti tindak lanjut rasional.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "HSK 4",
+    "speakText": "既然大家意见一致，我们就按原定计划执行吧。"
+  },
+  {
+    "id": "zh_x40",
+    "prompt": "克服困难",
+    "reading": "kèfú kùnnan",
+    "question": "Apa arti kolokasi \"克服困难\"?",
+    "answer": "Mengatasi kesulitan",
+    "distractors": [
+      "Menghindari tanggung jawab",
+      "Menimbulkan masalah baru",
+      "Mengeluhkan keadaan"
+    ],
+    "meaning_id": "mengatasi kesulitan",
+    "meaning_en": "overcome difficulties",
+    "example": "只要团队齐心协力，就能克服眼前的困难。",
+    "explanation": "克服 = menaklukkan/mengatasi.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "HSK 4",
+    "speakText": "克服困难"
+  },
+  {
+    "id": "zh_x41",
+    "prompt": "多音字：\"行\" (xíng / háng)",
+    "reading": "duōyīnzì xíng / háng",
+    "question": "Dalam kata \"银行\" dan \"行业\", aksara 行 dibaca:",
+    "answer": "háng",
+    "distractors": [
+      "xíng",
+      "hèng",
+      "xìng"
+    ],
+    "meaning_id": "háng (profesi / bank)",
+    "meaning_en": "háng (bank / industry)",
+    "example": "他在一家大型银行工作。",
+    "explanation": "行 dibaca háng untuk bank/baris/industri, dan xíng untuk berjalan/boleh.",
+    "level": 4,
+    "section": "script",
+    "examTag": "HSK 4",
+    "speakText": "银行和行业"
+  },
+  {
+    "id": "zh_x42",
+    "prompt": "他( ＿＿ )没有生气，( ＿＿ )耐心地向我们解释了一遍",
+    "reading": "tā ... méiyǒu shēngqì, ...",
+    "question": "Pasangan konjungsi \"Bukannya marah, ia MALAH menjelaskan dengan sabar\":",
+    "answer": "不但……反而……",
+    "distractors": [
+      "宁可……也不……",
+      "只有……才……",
+      "与其……不如……"
+    ],
+    "meaning_id": "bukannya ... malah sebaliknya",
+    "meaning_en": "not only did he not ... instead",
+    "example": "遇到误会时，他不但没有责怪同事，反而主动沟通。",
+    "explanation": "反而 menyatakan kebalikan dari ekspektasi.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "HSK 4",
+    "speakText": "他不但没有生气，反而耐心地解释了一遍。"
+  },
+  {
+    "id": "zh_x43",
+    "prompt": "脱颖而出",
+    "reading": "tuōyǐng ér chū",
+    "question": "Apa arti idiom \"脱颖而出\"?",
+    "answer": "Menonjolkan keunggulan di antara banyak orang",
+    "distractors": [
+      "Mundur dari kompetisi",
+      "Bersembunyi dari keramaian",
+      "Kehilangan arah tujuan"
+    ],
+    "meaning_id": "unggul menonjol di tengah persaingan",
+    "meaning_en": "stand out from the crowd",
+    "example": "她凭借扎实的专业能力在面试中脱颖而出。",
+    "explanation": "Ujung jarum menembus karung -> bakat unggul pasti terlihat.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "HSK 4",
+    "speakText": "脱颖而出"
+  },
+  {
+    "id": "zh_x44",
+    "prompt": "这件事远比我们想象的要复杂( ＿＿ )",
+    "reading": "yuǎn bǐ wǒmen xiǎngxiàng de...",
+    "question": "Penekanan tingkat perbandingan jauh lebih tinggi (\"jauh lebih rumit\"): ",
+    "answer": "得多",
+    "distractors": [
+      "一点儿",
+      "一下",
+      "一些"
+    ],
+    "meaning_id": "jauh lebih ...",
+    "meaning_en": "much more ...",
+    "example": "实际操作比书本上写的复杂得多。",
+    "explanation": "Adjektiva + 得多 menandakan selisih yang sangat besar.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "HSK 4",
+    "speakText": "比想象的要复杂得多。"
+  },
+  {
+    "id": "zh_x45",
+    "prompt": "名副其实",
+    "reading": "míngfùqíshí",
+    "question": "Makna ungkapan \"名副其实\" adalah:",
+    "answer": "Sesuai antara nama/reputasi dan kenyataan",
+    "distractors": [
+      "Hanya terkenal tanpa kualitas",
+      "Sulit dipercaya orang banyak",
+      "Sering berubah pendirian"
+    ],
+    "meaning_id": "sesuai reputasi dan kenyataannya",
+    "meaning_en": "worthy of the name / true to reputation",
+    "example": "这座古城是名副其实的文化宝库。",
+    "explanation": "名 (nama) 副 (cocok dengan) 其实 (kenyataannya).",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "HSK 4",
+    "speakText": "名副其实"
+  },
+  {
+    "id": "zh_x46",
+    "prompt": "\"远程办公虽然节省了通勤时间，但也对员工的自律与沟通效率提出了更高要求。\"",
+    "reading": "yuǎnchéng bàngōng...",
+    "question": "Dampak dua sisi kerja jarak jauh pada kutipan ini adalah:",
+    "answer": "Hemat waktu perjalanan, tetapi menuntut disiplin dan komunikasi lebih tinggi",
+    "distractors": [
+      "Meningkatkan biaya sewa kantor",
+      "Menghilangkan kebutuhan koordinasi tim",
+      "Memaksa semua pegawai lembur"
+    ],
+    "meaning_id": "hemat komuter namun menuntut disiplin tinggi",
+    "meaning_en": "saves commute time yet demands stronger self-discipline",
+    "example": "团队制定了清晰的远程协作规范。",
+    "explanation": "通勤时间 = waktu komuter/perjalanan kerja, 自律 = disiplin diri.",
+    "level": 4,
+    "section": "reading",
+    "examTag": "HSK 4",
+    "speakText": "远程办公对自律提出了更高要求。"
+  },
+  {
+    "id": "zh_x47",
+    "prompt": "精益求精",
+    "reading": "jīngyì qiújīng",
+    "question": "Apa makna idiom klasik \"精益求精\"?",
+    "answer": "Terus menyempurnakan hal yang sudah baik agar kian unggul",
+    "distractors": [
+      "Puas dengan hasil seadanya",
+      "Menyalin karya orang lain",
+      "Menghitung kerugian kecil"
+    ],
+    "meaning_id": "terus menyempurnakan keunggulan",
+    "meaning_en": "strive for ever greater perfection",
+    "example": "工匠们在每一道工序上都精益求精。",
+    "explanation": "精 (halus/baik) 益 (semakin) 求精 (mengejar kesempurnaan).",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "HSK 5",
+    "speakText": "精益求精"
+  },
+  {
+    "id": "zh_x48",
+    "prompt": "这项改革举措旨在简化流程，( ＿＿ )提升整体服务效率",
+    "reading": "zhǐzài jiǎnhuà liúchéng, ...",
+    "question": "Penghubung tujuan beruntun laras resmi (\"sehingga dengan demikian meningkatkan efisiensi\"): ",
+    "answer": "从而",
+    "distractors": [
+      "然而",
+      "反之",
+      "况且"
+    ],
+    "meaning_id": "sehingga dengan demikian",
+    "meaning_en": "thereby / thus",
+    "example": "我们优化了审批系统，从而缩短了等待时间。",
+    "explanation": "从而 menghubungkan cara/langkah dengan hasil lanjutannya.",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "HSK 5",
+    "speakText": "简化流程，从而提升服务效率。"
+  },
+  {
+    "id": "zh_x49",
+    "prompt": "形近字：辩 / 辨 / 瓣 / 辫",
+    "reading": "xíngjìnzì biàn",
+    "question": "Aksara manakah yang berarti \"membedakan\" (dengan komponen pisau 刂 di tengah)?",
+    "answer": "辨 (分辨)",
+    "distractors": [
+      "辩 (辩论)",
+      "瓣 (花瓣)",
+      "辫 (辫子)"
+    ],
+    "meaning_id": "membedakan (biàn)",
+    "meaning_en": "distinguish (biàn)",
+    "example": "真假消息需要仔细分辨。",
+    "explanation": "辨 memakai 刂 (pisau/pemisah); 辩 memakai 言 (bicara/debat); 瓣 memakai 瓜 (kelopak); 辫 memakai 纟 (kepang).",
+    "level": 5,
+    "section": "script",
+    "examTag": "HSK 5",
+    "speakText": "分辨真假"
+  },
+  {
+    "id": "zh_x50",
+    "prompt": "潜移默化",
+    "reading": "qiányí mòhuà",
+    "question": "Apa arti idiom \"潜移默化\"?",
+    "answer": "Memberi pengaruh halus secara perlahan tanpa disadari",
+    "distractors": [
+      "Menyampaikan kritik secara keras",
+      "Berubah drastis dalam semalam",
+      "Menolak kebiasaan baru"
+    ],
+    "meaning_id": "berpengaruh halus secara perlahan",
+    "meaning_en": "exert a subtle, imperceptible influence",
+    "example": "良好的家庭环境对孩子有着潜移默化的影响。",
+    "explanation": "潜 (tersembunyi) 默 (diam-diam) 化 (mengubah).",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "HSK 5",
+    "speakText": "潜移默化"
+  },
+  {
+    "id": "zh_x51",
+    "prompt": "倘若缺乏长期规划，哪怕短期收益可观，也( ＿＿ )陷入发展瓶颈",
+    "reading": "tǎngruò quēfá...",
+    "question": "Ekspresi formal \"niscaya sulit terhindar dari terjebak kebuntuan\": ",
+    "answer": "难免",
+    "distractors": [
+      "幸免",
+      "未免",
+      "以免"
+    ],
+    "meaning_id": "tak terelakkan / niscaya",
+    "meaning_en": "hard to avoid / bound to",
+    "example": "急功近利往往难免忽视长远风险。",
+    "explanation": "难免 berarti sulit dihindari atau hampir pasti terjadi.",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "HSK 5",
+    "speakText": "缺乏规划，难免陷入瓶颈。"
+  },
+  {
+    "id": "zh_x52",
+    "prompt": "相辅相成",
+    "reading": "xiāngfǔ xiāngchéng",
+    "question": "Arti \"相辅相成\" dalam esai analitis adalah:",
+    "answer": "Saling melengkapi dan saling menyempurnakan",
+    "distractors": [
+      "Saling bertentangan satu sama lain",
+      "Berdiri terpisah tanpa hubungan",
+      "Bergantung pada faktor keberuntungan"
+    ],
+    "meaning_id": "saling melengkapi",
+    "meaning_en": "complement and reinforce each other",
+    "example": "理论研究与实践应用应当相辅相成。",
+    "explanation": "Kedua unsur bekerja berdampingan menguatkan hasil.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "HSK 5",
+    "speakText": "相辅相成"
+  },
+  {
+    "id": "zh_x53",
+    "prompt": "\"科技伦理的探讨并非阻碍创新，而是为技术应用划定安全可控的边界。\"",
+    "reading": "kējì lúnlǐ de tàntǎo...",
+    "question": "Sikap penulis terhadap etika teknologi pada kalimat ini adalah:",
+    "answer": "Etika menetapkan batas aman bagi inovasi, bukan menghambatnya",
+    "distractors": [
+      "Etika membuat penelitian menjadi mustahil",
+      "Inovasi seharusnya bebas dari aturan apa pun",
+      "Teknologi lama lebih aman daripada teknologi baru"
+    ],
+    "meaning_id": "etika memberi batas aman, bukan menghalangi",
+    "meaning_en": "ethics sets safe boundaries rather than blocking innovation",
+    "example": "平衡发展与安全是治理的核心课题。",
+    "explanation": "并非……而是…… = bukanlah ..., melainkan ...",
+    "level": 5,
+    "section": "reading",
+    "examTag": "HSK 5",
+    "speakText": "科技伦理为技术应用划定安全边界。"
+  },
+  {
+    "id": "zh_x54",
+    "prompt": "纵观全局，方能做出更具前瞻性的决策",
+    "reading": "zòngguān quánjú, fāng néng...",
+    "question": "Kata klasik \"方\" pada kalimat sastra/formal di atas sepadan artinya dengan:",
+    "answer": "才 (baru dapat)",
+    "distractors": [
+      "但 (tetapi)",
+      "虽 (meskipun)",
+      "或 (atau)"
+    ],
+    "meaning_id": "barulah dapat (fāng)",
+    "meaning_en": "only then can",
+    "example": "深入调研之后，方能提出切实可行的方案。",
+    "explanation": "方 (fāng) dalam laras tulis resmi berarti \"barulah / baru bisa\".",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "HSK 5",
+    "speakText": "纵观全局，方能做出前瞻性决策。"
+  }
+]

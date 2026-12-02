@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#FF5C77">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Schatetsu — Polyglot Mecha Arena</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <style>
+    html, body, #screen-loading {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: #FFF9F2;
+      color: #2A2438;
+      font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', system-ui, sans-serif;
+    }
+    #screen-loading.active {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+    }
+  </style>
+  <link rel="stylesheet" href="schatetsu.css?v=34">
+</head>
+<body>
+
+  <!-- Top Navigation HUD Bar -->
+  <header class="global-quick-bar" id="global-quick-bar">
+    <div class="hud-top__inner">
+      <div class="hud-top__left">
+        <button type="button" class="hud-brand-btn" id="btn-hud-home" title="Schatetsu">
+          <div class="hud-hanko" aria-hidden="true">S</div>
+          <div class="hud-brand-text">
+            <div class="hud-brand-jp">Schatetsu</div>
+            <div class="hud-brand-sub">POLYGLOT ARENA</div>
+          </div>
+        </button>
+
+        <div class="hud-rank-pill" title="Pangkat & XP Belajar">
+          <span id="hud-rank-icon">🌱</span>
+          <div class="hud-rank-meta">
+            <span id="hud-rank-title">Pemula</span>
+            <span class="hud-rank-xp"><span id="hud-xp-text">0</span> XP</span>
+          </div>
+        </div>
+
+        <div class="hud-streak-pill" title="Streak Jawaban Benar">
+          <span>🔥</span>
+          <span id="hud-streak-val">0</span>
+        </div>
+
+        <div class="hud-campaign-pill" title="Progres Campaign">
+          <span>⭐</span>
+          <span id="hud-clear-count">0/60</span>
+        </div>
+
+        <button type="button" class="quick-pill-btn" id="btn-hud-account" title="Akun & Vault Privat (Progress Terisolasi)" style="background:var(--mint-soft);">
+          <span>🔒</span>
+          <span id="hud-account-label">Private Vault</span>
+        </button>
+      </div>
+
+      <div class="hud-top__right">
+        <button type="button" class="quick-pill-btn" id="btn-hud-study-lang" style="background:var(--gold-soft);" title="Kembali ke Pilih Bahasa yang Dipelajari">
+          <span data-i18n="lang.studyBtn">🎓 Belajar:</span> <strong id="hud-study-lang-label">日本語</strong>
+          <span class="hud-study-switch-tag" data-i18n="hud.switchLang">Ganti</span>
+        </button>
+
+        <select id="hud-lang-select" class="quick-pill-btn" aria-label="Language Switcher" title="Pilih Bahasa / Language">
+          <option value="id">Indonesia</option>
+          <option value="en">English</option>
+          <option value="nl">Nederlands</option>
+          <option value="zh">中文</option>
+          <option value="de">Deutsch</option>
+        </select>
+
+        <button type="button" class="quick-pill-btn quick-pill-btn--review" id="btn-review-mistakes" title="Catatan Kesalahan">
+          <span>📖</span>
+          <span class="hide-sm" data-i18n="hud.mistakes">Catatan Salah</span>
+          <span class="review-badge" id="review-badge" style="display:none;">0</span>
+        </button>
+
+        <button type="button" class="quick-pill-btn" id="btn-global-bgm" title="Backsound ON/OFF" aria-pressed="true">
+          <span class="eq-bars" id="bgm-eq">
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+          </span>
+          <span id="bgm-label" data-i18n="hud.bgmOn">BGM: ON</span>
+        </button>
+
+        <button type="button" class="quick-pill-btn quick-pill-btn--theme" id="btn-theme-toggle" title="Theme">
+          <span id="theme-icon">🌙</span>
+          <span id="theme-label" data-i18n="hud.themeNight">NIGHT</span>
+        </button>
+
+        <button type="button" class="quick-pill-btn quick-pill-btn--close" id="btn-global-close" data-i18n="hud.closeMenu" style="display:none;">✕ Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 1. LOADING SCREEN                                                     -->
+  <!-- ===================================================================== -->
+  <div id="screen-loading" class="screen active">
+    <div style="text-align:center;">
+      <div class="loading__logo">Schatetsu</div>
+      <div class="loading__logo-en">POLYGLOT ARENA</div>
+    </div>
+    <div class="loading__bar-container">
+      <div class="loading__bar-fill" id="loading-bar-fill"></div>
+    </div>
+    <div style="text-align:center;">
+      <div class="loading__status" id="loading-status">INITIALIZING...</div>
+      <div class="loading__percent" id="loading-percent">0%</div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 1B. FRONT GATE SCREEN (START / CONTINUE • OPTIONS • QUIT)             -->
+  <!-- ===================================================================== -->
+  <div id="screen-gate" class="screen">
+    <div class="gate-card pop-card">
+      <div class="gate-badge" data-i18n="gate.badge">SCHATETSU • CHIBI MECHA ARENA</div>
+      <div class="gate-mascot" id="gate-mascot-wrap">
+        <img id="gate-mascot-img" alt="Schatetsu Mascot">
+      </div>
+      <h1 class="gate-title-jp">Schatetsu</h1>
+      <div class="gate-title-en">POLYGLOT MECHA ARENA</div>
+      <p class="gate-subtitle" id="gate-status-sub" data-i18n="gate.sub" data-i18n-html="true">Siap berlatih Kana, Kosakata, Kanji &amp; JLPT bersama Chibi Mecha!</p>
+
+      <div class="gate-identity-box" id="gate-identity-box">
+        <div class="gate-signed-banner" id="gate-signed-banner" style="display:none;">
+          <span id="gate-signed-text">🔒 Masuk sebagai ...</span>
+          <button type="button" class="gate-switch-btn" id="btn-gate-switch-user" data-i18n="gate.switchUser">Ganti Pemain</button>
+        </div>
+        <div class="gate-form" id="gate-auth-form">
+          <div class="gate-field">
+            <label for="gate-player-name" class="gate-field__label" data-i18n="gate.nameLabel">Nama Pemain (Wajib)</label>
+            <input type="text" id="gate-player-name" class="gate-field__input" minlength="3" maxlength="24" autocomplete="username" data-i18n-ph="gate.namePh" placeholder="Tulis nama Anda (3–24 karakter)..." required>
+          </div>
+          <div class="gate-field">
+            <label for="gate-player-pass" class="gate-field__label" data-i18n="gate.passLabel">PIN / Password (Min. 4 karakter)</label>
+            <div class="gate-pass-wrap">
+              <input type="password" id="gate-player-pass" class="gate-field__input" minlength="4" maxlength="64" autocomplete="current-password" data-i18n-ph="gate.passPh" placeholder="PIN / Sandi akun Anda..." required>
+              <button type="button" class="gate-eye-btn" id="btn-gate-toggle-pass" aria-label="Toggle password">👁️</button>
+            </div>
+          </div>
+          <label class="gate-remember-row" for="gate-remember-me">
+            <input type="checkbox" id="gate-remember-me" checked>
+            <span data-i18n="gate.rememberMe">Ingat saya di perangkat ini</span>
+          </label>
+          <div class="gate-auth-note" id="gate-auth-note" data-i18n="gate.authNote">Akun baru otomatis terdaftar saat klik START. Tidak ada mode tamu (guest).</div>
+        </div>
+        <div class="gate-auth-error" id="gate-auth-error" role="alert" style="display:none;"></div>
+      </div>
+
+      <div class="gate-actions">
+        <button type="button" class="pop-btn gate-btn gate-btn--primary" id="btn-gate-start">
+          <span id="gate-start-label">▶ START</span>
+          <span class="gate-start-meta" id="gate-start-meta">Mulai Petualangan Baru</span>
+        </button>
+        <button type="button" class="pop-btn gate-btn gate-btn--secondary" id="btn-gate-options">
+          <span data-i18n="gate.options">⚙️ OPTIONS</span>
+        </button>
+        <button type="button" class="pop-btn gate-btn gate-btn--danger" id="btn-gate-quit">
+          <span data-i18n="gate.quit">🚪 QUIT</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 1C. TARGET STUDY LANGUAGE SELECTOR (9 Exam-Standard Languages)        -->
+  <!-- ===================================================================== -->
+  <div id="screen-langselect" class="screen">
+    <div class="langselect-shell">
+      <div class="pop-card langselect-card-wrap">
+        <div class="langselect-head">
+          <button type="button" class="btn-back" id="btn-langselect-back" data-i18n="hud.backMenu">MENU</button>
+          <div>
+            <h2 class="langselect-title" data-i18n="lang.title">Pilih Bahasa yang Ingin Dipelajari</h2>
+            <p class="langselect-sub" data-i18n="lang.sub">Semua soal mengikuti standar ujian resmi internasional (JLPT, TOPIK, HSK, Goethe, DELF, NT2, BIPA, TOEIC, APT)</p>
+          </div>
+          <div class="langselect-spacer"></div>
+        </div>
+        <div class="langselect-grid" id="langselect-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 2. TITLE / LOBBY SCREEN                                             -->
+  <!-- ===================================================================== -->
+  <div id="screen-title" class="screen">
+    <div class="lobby-shell">
+      <!-- Bar Bantuan Belajar (Schatetsu Tools) -->
+      <div class="aid-bar pop-card">
+        <div class="aid-bar__left">
+          <span class="aid-bar__label" data-i18n="aid.label">Bantuan Belajar:</span>
+          <label class="aid-switch" title="Furigana">
+            <input type="checkbox" id="toggle-furigana" checked>
+            <span class="aid-switch__track"></span>
+            <span class="aid-switch__text"><span data-i18n="aid.furigana">Furigana</span> <span class="font-jp">(ふりがな)</span></span>
+          </label>
+          <label class="aid-switch" title="Romaji">
+            <input type="checkbox" id="toggle-romaji" checked>
+            <span class="aid-switch__track"></span>
+            <span class="aid-switch__text"><span data-i18n="aid.romaji">Romaji</span> <span class="aid-switch__sub">(a-i-u)</span></span>
+          </label>
+        </div>
+        <div class="aid-bar__right">
+          <span class="daily-mission-pill" id="daily-mission-pill">🎯 Harian: 0/5 • 🔥 1 Hari</span>
+          <button type="button" class="aid-link-btn" id="btn-toggle-sfx">
+            <span id="sfx-icon">🔊</span>
+            <span id="sfx-label" data-i18n="aid.sfx">Efek Suara</span>
+          </button>
+          <span class="aid-sep">|</span>
+          <button type="button" class="aid-link-btn aid-link-btn--danger" id="btn-reset-progress" data-i18n="aid.reset">
+            Reset Progres
+          </button>
+        </div>
+      </div>
+
+      <!-- Hero Header & Level Difficulty Selector + Real-Time Clock Cycle -->
+      <section class="lobby-hero pop-card" id="lobby-hero-card">
+        <div class="lobby-hero__left">
+          <div class="lobby-hero__title-row">
+            <button type="button" class="btn-back lobby-lang-back-btn" id="btn-lobby-lang-back" data-i18n="lobby.backLang">Ganti Bahasa</button>
+            <h1 class="title__logo-jp">Schatetsu</h1>
+            <span class="lobby-title-badge">SCHATETSU ARENA</span>
+            <span class="sky-cycle-pill" id="lobby-sky-pill">🌅 Pagi Cerah</span>
+            <button type="button" class="sky-cycle-pill" id="btn-srs-due" style="background:var(--mint-soft);cursor:pointer;"><span data-i18n="hud.srsDue">🔔 SRS Due:</span> <span id="lobby-srs-count">0</span></button>
+          </div>
+          <p class="lobby-hero__subtitle" data-i18n="lobby.heroSub" data-i18n-html="true">
+            Kuasai 9 Bahasa Dunia dari <strong>Beginner</strong> hingga <strong>Native Level</strong> sambil bertarung bersama Mecha Chibi!
+          </p>
+        </div>
+
+        <div class="lobby-hero__right">
+          <div class="lobby-diff-label" data-i18n="lobby.diffLabel">Pilih Tingkat Kesulitan:</div>
+          <div class="level-pills lobby-diff-tabs" role="tablist" aria-label="Tingkat Kesulitan">
+            <button type="button" role="tab" class="level-pill diff-tab pop-btn active" data-course-level="1">
+              <span class="diff-tab__title">Beginner</span>
+              <span class="diff-tab__sub">Lv.1 • 15s</span>
+            </button>
+            <button type="button" role="tab" class="level-pill diff-tab pop-btn" data-course-level="2">
+              <span class="diff-tab__title">Intermediate</span>
+              <span class="diff-tab__sub">Lv.2 • 12s</span>
+            </button>
+            <button type="button" role="tab" class="level-pill diff-tab pop-btn" data-course-level="3">
+              <span class="diff-tab__title">Hard</span>
+              <span class="diff-tab__sub">Lv.3 • 9s</span>
+            </button>
+            <button type="button" role="tab" class="level-pill diff-tab pop-btn" data-course-level="4">
+              <span class="diff-tab__title">Ultra</span>
+              <span class="diff-tab__sub">Lv.4 • 7s</span>
+            </button>
+            <button type="button" role="tab" class="level-pill diff-tab pop-btn" data-course-level="5">
+              <span class="diff-tab__title">Native Level</span>
+              <span class="diff-tab__sub">Lv.5 • 5s</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Feature Bento Grid -->
+      <section class="lobby-grid">
+        <!-- Card 1: 45-Level Campaign -->
+        <button type="button" class="hero-campaign-card pop-card pop-card-interactive" id="btn-campaign">
+          <div class="hero-card__top">
+            <div class="hero-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2A2438" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="#FF5C77"/>
+                <line x1="4" y1="22" x2="4" y2="15"/>
+              </svg>
+            </div>
+            <div class="hero-card__pill">
+              <span id="title-campaign-count">0/60 Selesai • 60 Tersisa</span>
+            </div>
+          </div>
+
+          <div class="hero-card__body">
+            <h2 class="hero-card__title" data-i18n="lobby.camp.title">60-Level Campaign</h2>
+            <p class="hero-card__desc" data-i18n="lobby.camp.desc" data-i18n-html="true">
+              <strong class="font-jp">60段階キャンペーン</strong> — Petualangan 60 Stage dari huruf Kana dasar hingga Grandmaster N1.
+            </p>
+          </div>
+
+          <div class="hero-card__foot">
+            <div class="hero-card__prog-head">
+              <span data-i18n="lobby.camp.prog">Progres Peta</span>
+              <span id="title-campaign-pct">0%</span>
+            </div>
+            <div class="hero-card__segments" id="title-campaign-segments"></div>
+            <div class="hero-card__cta pop-btn">
+              <span id="title-campaign-cta-text">Mulai Stage 01</span>
+              <span class="card-arrow">▶</span>
+            </div>
+          </div>
+        </button>
+
+        <!-- Right Stack -->
+        <div class="lobby-right-stack">
+          <div class="lobby-row-2">
+            <!-- Card 2: JLPT Level Games -->
+            <button type="button" class="game-card lobby-card-lg pop-card pop-card-interactive" id="btn-jlpt">
+              <div class="lobby-card__head">
+                <div class="lobby-card__id">
+                  <div class="lobby-card__icon lobby-card__icon--sky">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2A2438" stroke-width="2.2" stroke-linecap="round">
+                      <circle cx="12" cy="12" r="9" fill="#5CA4FF"/>
+                      <circle cx="12" cy="12" r="4.5" fill="#FFF9F2"/>
+                      <circle cx="12" cy="12" r="1.8" fill="#FF5C77"/>
+                    </svg>
+                  </div>
+                  <h3 class="lobby-card__title" data-i18n="lobby.jlpt.title">JLPT Level Games (N5 → N1)</h3>
+                </div>
+                <span class="lobby-badge-gold" id="jlpt-sync-badge">Target: N5</span>
+              </div>
+              <p class="lobby-card__desc" data-i18n="lobby.jlpt.desc" data-i18n-html="true">
+                <strong class="font-jp">能力試験モード</strong> — Mode Gauntlet, Speed Blitz 60s &amp; Survival
+              </p>
+              <div class="lobby-card__footer-block">
+                <div class="jlpt-pips-row">
+                  <span class="jlpt-pip" data-jlpt-pip="N5">N5</span>
+                  <span class="jlpt-pip" data-jlpt-pip="N4">N4</span>
+                  <span class="jlpt-pip" data-jlpt-pip="N3">N3</span>
+                  <span class="jlpt-pip" data-jlpt-pip="N2">N2</span>
+                  <span class="jlpt-pip" data-jlpt-pip="N1">N1</span>
+                </div>
+              </div>
+            </button>
+
+            <!-- Card 3: Story Mode -->
+            <button type="button" class="game-card lobby-card-lg pop-card pop-card-interactive" id="btn-story">
+              <div class="lobby-card__head">
+                <div class="lobby-card__id">
+                  <div class="lobby-card__icon lobby-card__icon--gold">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2A2438" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#FFD166"/>
+                    </svg>
+                  </div>
+                  <h3 class="lobby-card__title" data-i18n="lobby.story.title">Story Mode</h3>
+                </div>
+                <span class="lobby-badge-subtle" id="story-boss-status" data-i18n="lobby.story.badge">5 Master</span>
+              </div>
+              <p class="lobby-card__desc" data-i18n="lobby.story.desc" data-i18n-html="true">
+                <strong class="font-jp">ストーリーモード</strong> — Tantang 5 Master Bahasa dalam duel seru!
+              </p>
+              <div class="lobby-card__footer-block">
+                <div class="story-nodes-row">
+                  <div class="story-node is-active"><span class="story-node__bar"></span><span>1</span></div>
+                  <div class="story-node"><span class="story-node__bar"></span><span>2</span></div>
+                  <div class="story-node"><span class="story-node__bar"></span><span>3</span></div>
+                  <div class="story-node"><span class="story-node__bar"></span><span>4</span></div>
+                  <div class="story-node"><span class="story-node__bar"></span><span>5</span></div>
+                </div>
+              </div>
+            </button>
+          </div>
+
+          <div class="lobby-row-3">
+            <!-- Card 4: Textbook Library -->
+            <button type="button" class="game-card lobby-card-sm pop-card pop-card-interactive" id="btn-library">
+              <div class="lobby-card__top-sm">
+                <div class="lobby-card__icon-sm lobby-card__icon--mint">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2A2438" stroke-width="2.2" stroke-linecap="round">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" fill="#38D9A9"/>
+                  </svg>
+                </div>
+                <span class="lobby-badge-mint" data-i18n="lobby.lib.badge">9 Buku</span>
+              </div>
+              <h3 class="lobby-card__title-sm" data-i18n="lobby.lib.title">Textbook Library</h3>
+              <p class="lobby-card__desc-sm" data-i18n="lobby.lib.desc" data-i18n-html="true"><strong class="font-jp">教科書</strong> — Minna, Genki, Marugoto, Tobira</p>
+            </button>
+
+            <!-- Card 5: Free Battle -->
+            <button type="button" class="game-card lobby-card-sm pop-card pop-card-interactive" id="btn-free-battle">
+              <div class="lobby-card__top-sm">
+                <div class="lobby-card__icon-sm lobby-card__icon--plum">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2A2438" stroke-width="2.2" stroke-linecap="round">
+                    <rect x="4" y="6" width="16" height="12" rx="4" fill="#8E6CEF"/>
+                    <circle cx="9" cy="12" r="1.5" fill="#FFD166"/>
+                    <circle cx="15" cy="12" r="1.5" fill="#FFD166"/>
+                    <line x1="12" y1="6" x2="12" y2="2"/>
+                  </svg>
+                </div>
+                <span class="lobby-badge-plum" data-i18n="lobby.free.badge">89 Mecha</span>
+              </div>
+              <h3 class="lobby-card__title-sm" data-i18n="lobby.free.title">Free Battle</h3>
+              <p class="lobby-card__desc-sm" data-i18n="lobby.free.desc" data-i18n-html="true"><strong class="font-jp">フリーバトル</strong> — Pilih 1 dari 89 Chibi Mecha</p>
+            </button>
+
+            <!-- Card 6: Dojo Practice -->
+            <button type="button" class="game-card lobby-card-sm pop-card pop-card-interactive" id="btn-dojo">
+              <div class="lobby-card__top-sm">
+                <div class="lobby-card__icon-sm lobby-card__icon--coral">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2A2438" stroke-width="2.2" stroke-linecap="round">
+                    <path d="M3 7h18" stroke="#FF5C77" stroke-width="3"/>
+                    <path d="M5 11h14"/>
+                    <path d="M7 7v14M17 7v14"/>
+                  </svg>
+                </div>
+                <span class="lobby-badge-gold" data-i18n="lobby.dojo.badge">Latihan</span>
+              </div>
+              <h3 class="lobby-card__title-sm" data-i18n="lobby.dojo.title">Dojo Practice</h3>
+              <p class="lobby-card__desc-sm" data-i18n="lobby.dojo.desc" data-i18n-html="true"><strong class="font-jp">道場</strong> — Kartu Hafalan &amp; Latihan Bebas</p>
+            </button>
+          </div>
+
+          <!-- Interactive Schatetsu Mini-Games & Study Tools Strip -->
+          <div class="lobby-utility-row">
+            <button type="button" class="game-card lobby-util-btn pop-card pop-card-interactive" id="btn-open-ssw">
+              <span class="lobby-util__icon">🗣️</span>
+              <span class="lobby-util__title" data-i18n="lobby.util.ssw">SSW Roleplay</span>
+              <span class="card-arrow">▶</span>
+            </button>
+            <button type="button" class="game-card lobby-util-btn pop-card pop-card-interactive" id="btn-open-builder">
+              <span class="lobby-util__icon">🧩</span>
+              <span class="lobby-util__title" data-i18n="lobby.util.builder">Susun Kalimat</span>
+              <span class="card-arrow">▶</span>
+            </button>
+            <button type="button" class="game-card lobby-util-btn pop-card pop-card-interactive" id="btn-open-match">
+              <span class="lobby-util__icon">⚡</span>
+              <span class="lobby-util__title" data-i18n="lobby.util.match">Cocok Cepat</span>
+              <span class="card-arrow">▶</span>
+            </button>
+            <button type="button" class="game-card lobby-util-btn pop-card pop-card-interactive" id="btn-open-pronounce">
+              <span class="lobby-util__icon">🎙️</span>
+              <span class="lobby-util__title">Studio Lafal</span>
+              <span class="card-arrow">▶</span>
+            </button>
+            <button type="button" class="game-card lobby-util-btn pop-card pop-card-interactive" id="btn-open-dictation">
+              <span class="lobby-util__icon">🎧</span>
+              <span class="lobby-util__title">Dikte Audio</span>
+              <span class="card-arrow">▶</span>
+            </button>
+            <button type="button" class="game-card lobby-util-btn pop-card pop-card-interactive" id="btn-glossary">
+              <span class="lobby-util__icon">📚</span>
+              <span class="lobby-util__title" data-i18n="lobby.util.glossary">Kamus</span>
+              <span class="card-arrow">→</span>
+            </button>
+            <button type="button" class="game-card lobby-util-btn pop-card pop-card-interactive" id="btn-progress">
+              <span class="lobby-util__icon">🏆</span>
+              <span class="lobby-util__title" data-i18n="lobby.util.progress">Statistik</span>
+              <span class="card-arrow">→</span>
+            </button>
+            <button type="button" class="game-card lobby-util-btn pop-card pop-card-interactive" id="btn-settings">
+              <span class="lobby-util__icon">⚙️</span>
+              <span class="lobby-util__title" data-i18n="lobby.util.settings">Pengaturan</span>
+              <span class="card-arrow">→</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Clean Footer -->
+    <footer class="lobby-footer">
+      <div class="lobby-footer__inner">
+        <span data-i18n="lobby.footerDesc" data-i18n-html="true"><strong>Schatetsu</strong> — Belajar 9 Bahasa Dunia standar ujian resmi dari Beginner hingga Native Level.</span>
+        <span id="lobby-footer-diff">Beginner (Lv.1 • 15s)</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 3. CHARACTER SELECT SCREEN (89 Mecha Roster)                          -->
+  <!-- ===================================================================== -->
+  <div id="screen-charselect" class="screen">
+    <div class="charselect">
+      <div class="charselect__header">
+        <button class="btn-back" data-nav-back data-i18n="hud.backMenu">MENU</button>
+        <div class="charselect__header-title" data-i18n="cs.title">PILIH PETARUNG</div>
+        <div class="charselect__header-subtitle" data-i18n="cs.subtitle">戦士を選べ (89 Unit)</div>
+      </div>
+
+      <div class="charselect__main">
+        <!-- P1 Preview -->
+        <div class="char-preview char-preview--p1">
+          <div class="char-preview__label" data-i18n="cs.p1">PEMAIN 1</div>
+          <div class="char-preview__portrait" id="p1-preview-portrait">
+            <div class="char-preview__portrait-img">
+              <div class="char-preview__portrait-initials" id="p1-preview-initials">ヒ</div>
+            </div>
+            <div class="char-preview__element-badge" id="p1-preview-element">LIGHT</div>
+          </div>
+          <div class="char-preview__info">
+            <div class="char-preview__name" id="p1-preview-name">ヒカル (Hikaru)</div>
+            <div class="char-preview__name-en" id="p1-preview-name-en">Light Warrior</div>
+            <div class="char-preview__specialty" id="p1-preview-specialty">HIRAGANA</div>
+            <div class="char-preview__zukan" id="p1-preview-zukan">MS-001 • 必殺: 光 (Hikari)</div>
+            <div class="char-preview__stats" id="p1-preview-stats"></div>
+          </div>
+        </div>
+
+        <!-- 89 Mecha Roster Grid + Element Filter -->
+        <div class="charselect__grid-container">
+          <div class="charselect__filters" id="charselect-filters"></div>
+          <div class="charselect__grid" id="charselect-grid"></div>
+        </div>
+
+        <!-- CPU Preview -->
+        <div class="char-preview char-preview--cpu">
+          <div class="char-preview__label" data-i18n="cs.cpu">LAWAN CPU</div>
+          <div class="char-preview__portrait" id="cpu-preview-portrait">
+            <div class="char-preview__portrait-img">
+              <div class="char-preview__portrait-initials" id="cpu-preview-initials">カ</div>
+            </div>
+            <div class="char-preview__element-badge" id="cpu-preview-element">FIRE</div>
+          </div>
+          <div class="char-preview__info">
+            <div class="char-preview__name" id="cpu-preview-name">カサイ (Kasai)</div>
+            <div class="char-preview__name-en" id="cpu-preview-name-en">Fire Fist</div>
+            <div class="char-preview__specialty" id="cpu-preview-specialty">HIRAGANA</div>
+            <div class="char-preview__zukan" id="cpu-preview-zukan">MS-005 • 必殺: 火炎 (Kaen)</div>
+            <div class="char-preview__stats" id="cpu-preview-stats"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="charselect__footer">
+        <div class="charselect__stage-select">
+          <span class="charselect__stage-label" data-i18n="cs.stage">ARENA:</span>
+          <div class="charselect__stage-arrows">
+            <button class="charselect__stage-arrow" id="btn-stage-prev">◀</button>
+            <button class="charselect__stage-arrow" id="btn-stage-next">▶</button>
+          </div>
+          <span class="charselect__stage-name" id="charselect-stage-name">桜神社 — Sakura Shrine</span>
+        </div>
+        <div class="charselect__partners" id="charselect-partners"></div>
+        <button type="button" class="partner-pill" id="btn-open-zukan" data-i18n="cs.zukanBtn">📖 Zukan (89)</button>
+        <button class="btn-ready" id="btn-ready-fight" data-i18n="cs.fightBtn">⚔️ MULAI DUEL / 戦闘開始</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 3B. TEXTBOOK LIBRARY SCREEN (9 Books • 3 Levels)                      -->
+  <!-- ===================================================================== -->
+  <div id="screen-library" class="screen">
+    <div class="dojo">
+      <div class="screen-header">
+        <button class="btn-back" data-nav-back data-i18n="hud.backMenu">MENU</button>
+        <div>
+          <span class="screen-header__title" data-i18n="lib.title">PERPUSTAKAAN BUKU JEPANG</span>
+          <span class="screen-header__subtitle" data-i18n="lib.subtitle" data-i18n-html="true">教科書ライブラリ — Pilih Buku &amp; Level lalu Lawan Boss Bab!</span>
+        </div>
+        <button class="btn-gold" id="btn-library-fight" data-i18n="lib.fightBoss">⚔️ LAWAN BOSS BUKU</button>
+      </div>
+
+      <div class="library__level-strip">
+        <div class="level-pills" style="margin:0;justify-content:flex-start;">
+          <button class="level-pill active" data-course-level="1">LEVEL 1: SHOKYŪ 初級 <span data-i18n="lobby.diff.1">Dasar • N5 (Minna I, Genki I, Marugoto, Basic Kanji I)</span></button>
+          <button class="level-pill" data-course-level="2">LEVEL 2: CHŪKYŪ 中級 <span data-i18n="lobby.diff.2">Menengah • N4 (Minna II, Genki II, Basic Kanji II)</span></button>
+          <button class="level-pill" data-course-level="3">LEVEL 3: JŌKYŪ 上級 <span data-i18n="lobby.diff.3">Mahir • N3–N2 (Tobira, Shin Kanzen Master)</span></button>
+        </div>
+      </div>
+
+      <div class="library__layout">
+        <div class="library__books" id="library-books-list"></div>
+        <div class="library__detail" id="library-book-detail"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 3E. GLOSARIUM / KAMUS BAHASA JEPANG                                   -->
+  <!-- ===================================================================== -->
+  <div id="screen-glossary" class="screen">
+    <div class="dojo">
+      <div class="screen-header">
+        <button class="btn-back" data-nav-back data-i18n="hud.backMenu">MENU</button>
+        <div class="screen-header__text">
+          <span class="screen-header__title" data-i18n="glo.title" data-i18n-html="true">GLOSARIUM &amp; KAMUS JEPANG</span>
+          <span class="screen-header__subtitle" data-i18n="glo.subtitle" data-i18n-html="true">用語集 — Referensi Lengkap Hiragana, Katakana, Kosakata, Kanji &amp; Tata Bahasa</span>
+        </div>
+        <span class="glossary__count-badge" id="glossary-count">0 ENTRI</span>
+      </div>
+
+      <div class="glossary__toolbar">
+        <div class="glossary__search-wrap">
+          <input
+            type="search"
+            id="glossary-search"
+            class="glossary__search-input"
+            data-i18n-ph="glo.searchPh"
+            placeholder="Cari Jepang (漢字 / かな), romaji, atau arti..."
+            autocomplete="off"
+          >
+        </div>
+        <div class="glossary__filters-row">
+          <div class="glossary__pill-group" role="group" aria-label="Kategori Glosarium">
+            <button class="level-pill active" data-glossary-cat="all" data-i18n="glo.all">SEMUA</button>
+            <button class="level-pill" data-glossary-cat="hiragana">HIRAGANA</button>
+            <button class="level-pill" data-glossary-cat="katakana">KATAKANA</button>
+            <button class="level-pill" data-glossary-cat="vocabulary" data-i18n="glo.vocab">KOSAKATA</button>
+            <button class="level-pill" data-glossary-cat="kanji">KANJI</button>
+            <button class="level-pill" data-glossary-cat="grammar" data-i18n="glo.grammar">TATA BAHASA</button>
+            <button class="level-pill" data-glossary-cat="it_tech">💻 IT &amp; TECH</button>
+            <button class="level-pill" data-glossary-cat="mensetsu">👔 MENSETSU &amp; KEIGO</button>
+            <button class="level-pill" data-glossary-cat="bookmarks">⭐ FAVORIT</button>
+          </div>
+          <div class="glossary__pill-group" role="group" aria-label="Level JLPT">
+            <button class="level-pill active" data-glossary-jlpt="ALL" data-i18n="glo.allJlpt">SEMUA JLPT</button>
+            <button class="level-pill" data-glossary-jlpt="N5">N5</button>
+            <button class="level-pill" data-glossary-jlpt="N4">N4</button>
+            <button class="level-pill" data-glossary-jlpt="N3">N3</button>
+            <button class="level-pill" data-glossary-jlpt="N2">N2</button>
+            <button class="level-pill" data-glossary-jlpt="N1">N1</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="glossary__grid-wrap">
+        <div class="glossary__grid" id="glossary-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 3C. JLPT LEVEL GAMES ARENA (N5 -> N1 • 3 Game Modes)                  -->
+  <!-- ===================================================================== -->
+  <div id="screen-jlpt" class="screen">
+    <div class="dojo">
+      <div class="screen-header">
+        <button class="btn-back" data-nav-back data-i18n="hud.backMenu">MENU</button>
+        <div>
+          <span class="screen-header__title" data-i18n="jlpt.title">ARENA UJIAN JLPT</span>
+          <span class="screen-header__subtitle" data-i18n="jlpt.subtitle" data-i18n-html="true">日本語能力試験バトル — Pilih Level N5 s/d N1 &amp; Mode Game!</span>
+        </div>
+        <div style="width:90px;"></div>
+      </div>
+
+      <div class="jlpt-arena__body">
+        <div class="jlpt-exam-bar pop-card" id="jlpt-exam-bar">
+          <label class="aid-switch">
+            <input type="checkbox" id="jlpt-exam-toggle">
+            <span class="aid-switch__track"></span>
+            <span class="aid-switch__text" data-i18n="jlpt.mockToggle">🎓 Mode Mock Test Resmi (Sembunyikan Furigana/Romaji • Skala 0–250, Lulus ≥ 200)</span>
+          </label>
+        </div>
+        <div class="jlpt-tiers-grid" id="jlpt-tiers-grid"></div>
+        <div class="jlpt-detail-panel glass-panel" id="jlpt-tier-detail"></div>
+
+        <div class="jlpt-modes-grid">
+          <button class="jlpt-mode-btn" data-jlpt-start="gauntlet">
+            <div class="jlpt-mode-btn__title" data-i18n="jlpt.gauntletTitle">⚔️ JLPT BOSS GAUNTLET</div>
+            <div class="jlpt-mode-btn__desc" data-i18n="jlpt.gauntletDesc" data-i18n-html="true">Lawan Boss Level ini: 1 Soal Benar = 1 Serangan / Gerakan (Q/E/R). Kalahkan untuk raih Lencana JLPT!</div>
+          </button>
+          <button class="jlpt-mode-btn" data-jlpt-start="blitz">
+            <div class="jlpt-mode-btn__title" data-i18n="jlpt.blitzTitle">⚡ JLPT SPEED BLITZ (60d)</div>
+            <div class="jlpt-mode-btn__desc" data-i18n="jlpt.blitzDesc" data-i18n-html="true">Time Attack 60 detik! Jawab soal JLPT beruntun tanpa jeda untuk combo multiplier &amp; rekor skor tertinggi!</div>
+          </button>
+          <button class="jlpt-mode-btn" data-jlpt-start="survival">
+            <div class="jlpt-mode-btn__title" data-i18n="jlpt.survivalTitle">💀 JLPT SURVIVAL (3 NYAWA)</div>
+            <div class="jlpt-mode-btn__desc" data-i18n="jlpt.survivalDesc" data-i18n-html="true">Ujian Ketahanan Nyawa Terbatas (❤️❤️❤️). Salah 3 kali berarti gugur! Bertahan sampai Boss tumbang!</div>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 3D. 60-LEVEL CAMPAIGN SCREEN ("60 LEVELS TO GO")                      -->
+  <!-- ===================================================================== -->
+  <div id="screen-campaign" class="screen">
+    <div class="dojo">
+      <div class="screen-header">
+        <button class="btn-back" data-nav-back data-i18n="hud.backMenu">MENU</button>
+        <div>
+          <span class="screen-header__title" data-i18n="camp.title">CAMPAIGN JEPANG 60-LEVEL</span>
+          <span class="screen-header__subtitle" data-i18n="camp.subtitle" data-i18n-html="true">60段階キャンペーン — Taklukkan 60 Stage (N5 → Grandmaster)!</span>
+        </div>
+        <button class="btn-gold" id="btn-campaign-next" data-i18n="camp.playNext">▶ MAIN STAGE BERIKUTNYA</button>
+      </div>
+
+      <div class="campaign__top-bar">
+        <div class="campaign__summary" id="campaign-summary">CLEARED: 0 / 60 LEVELS • 60 LEVELS TO GO!</div>
+        <div class="campaign__progress-track">
+          <div class="campaign__progress-fill" id="campaign-progress-fill" style="width:0%"></div>
+        </div>
+        <div class="level-pills" style="justify-content:flex-start;margin-top:10px;flex-wrap:wrap;gap:6px;">
+          <button class="level-pill active" data-campaign-arc="0" data-i18n="camp.arcAll">SEMUA (60)</button>
+          <button class="level-pill" data-campaign-arc="1" data-i18n="camp.arc1">ARC 1: KANA (1–9)</button>
+          <button class="level-pill" data-campaign-arc="2" data-i18n="camp.arc2">ARC 2: KOSAKATA (10–19)</button>
+          <button class="level-pill" data-campaign-arc="3" data-i18n="camp.arc3">ARC 3: KANJI N4 (20–29)</button>
+          <button class="level-pill" data-campaign-arc="4" data-i18n="camp.arc4">ARC 4: TATA BAHASA N3–N2 (30–38)</button>
+          <button class="level-pill" data-campaign-arc="5" data-i18n="camp.arc5">ARC 5: MASTER N1 (39–45)</button>
+          <button class="level-pill" data-campaign-arc="6" data-i18n="camp.arc6">ARC 6: GRANDMASTER (46–60)</button>
+        </div>
+      </div>
+
+      <div class="campaign__grid-wrap">
+        <div class="campaign__grid" id="campaign-levels-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 4. BATTLE SCREEN                                                      -->
+  <!-- ===================================================================== -->
+  <div id="screen-battle" class="screen">
+    <div class="battle">
+      <div class="battle__hud-top">
+        <!-- P1 Info -->
+        <div class="fighter-info">
+          <div class="fighter-info__avatar" id="battle-p1-avatar">ヒ</div>
+          <div class="fighter-info__details">
+            <div class="fighter-info__name-row">
+              <span class="fighter-info__name" id="battle-p1-name">P1</span>
+              <span class="fighter-info__element-icon" id="battle-p1-elem">✨</span>
+            </div>
+            <div class="hp-bar">
+              <div class="hp-bar__trail" id="battle-p1-hp-trail" style="width:100%"></div>
+              <div class="hp-bar__fill" id="battle-p1-hp-fill" style="width:100%"></div>
+              <div class="hp-bar__text" id="battle-p1-hp-text">1000 / 1000</div>
+            </div>
+            <div class="ki-bar">
+              <div class="ki-bar__fill" id="battle-p1-ki-fill" style="width:25%"></div>
+              <span class="ki-bar__text" id="battle-p1-ki-text">KI 25/100</span>
+            </div>
+            <div class="status-strip" id="battle-p1-statuses"></div>
+          </div>
+        </div>
+
+        <!-- Center Timer & Round -->
+        <div class="battle__center-hud">
+          <div class="battle__timer" id="battle-timer">99</div>
+          <div class="battle__round" id="battle-round">TURN 1 • ROUND 1</div>
+          <div id="battle-level-badge" style="font-size:0.65rem;color:var(--gold);letter-spacing:0.06em;">LV.1 SHOKYŪ (N5)</div>
+          <div id="battle-event-pill" class="battle-event-pill is-hidden">⚡ ARENA SURGE</div>
+          <div style="display:flex;align-items:center;gap:6px;margin-top:3px;">
+            <button class="btn-generic" id="btn-battle-bgm" style="padding:2px 9px;font-size:0.65rem;border-radius:999px;">🔊 BGM</button>
+            <button class="btn-generic" style="padding:2px 10px;font-size:0.65rem;border-radius:999px;" data-nav-back data-i18n="hud.closeMenu">✕ Menu</button>
+          </div>
+        </div>
+
+        <!-- CPU Info -->
+        <div class="fighter-info fighter-info--cpu">
+          <div class="fighter-info__avatar" id="battle-cpu-avatar">カ</div>
+          <div class="fighter-info__details">
+            <div class="fighter-info__name-row">
+              <span class="fighter-info__name" id="battle-cpu-name">CPU</span>
+              <span class="fighter-info__element-icon" id="battle-cpu-elem">🔥</span>
+            </div>
+            <div class="hp-bar hp-bar--cpu">
+              <div class="hp-bar__trail" id="battle-cpu-hp-trail" style="width:100%"></div>
+              <div class="hp-bar__fill" id="battle-cpu-hp-fill" style="width:100%"></div>
+              <div class="hp-bar__text" id="battle-cpu-hp-text">1000 / 1000</div>
+            </div>
+            <div class="ki-bar ki-bar--cpu">
+              <div class="ki-bar__fill" id="battle-cpu-ki-fill" style="width:25%"></div>
+              <span class="ki-bar__text" id="battle-cpu-ki-text">KI 25/100</span>
+            </div>
+            <div class="status-strip status-strip--cpu" id="battle-cpu-statuses"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Arena + Side Panels -->
+      <div class="battle__arena">
+        <div class="battle__side-panel">
+          <div class="battle__side-panel-title" data-i18n="battle.logTitle">CATATAN PERTARUNGAN 戦闘記録</div>
+          <div class="damage-log" id="damage-log"></div>
+        </div>
+
+        <div class="battle__canvas-wrap">
+          <canvas id="battle-webgl-canvas" aria-hidden="true"></canvas>
+          <canvas id="battle-canvas"></canvas>
+          <canvas id="battle-fx-canvas"></canvas>
+        </div>
+
+        <div class="battle__side-panel">
+          <div class="battle__side-panel-title" data-i18n="battle.studyTitle">KARTU BELAJAR 学習メモ</div>
+          <div class="quick-ref">
+            <div class="quick-ref__title" data-i18n="battle.lastMission">MISI TERAKHIR</div>
+            <div class="quick-ref__content" id="quick-ref-content" data-i18n="battle.quickGuide" data-i18n-html="true">
+              Pilih Serangan [1-4] atau Gerakan [Q/E/R]. Jawab cepat (&lt;2.5d) untuk Bonus Kecepatan &amp; kumpulkan KI hingga 75+ untuk jurus Ultimate [4]!
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Skill + Movement Missions + Direct Chibi Mecha HUD -->
+      <div class="battle__hud-bottom">
+        <div class="battle__hud-controls-row">
+          <div class="skill-buttons" id="skill-buttons"></div>
+          <div class="battle__direct-controls">
+            <button type="button" class="pop-btn direct-mecha-btn direct-mecha-btn--defend" id="btn-mecha-parry">
+              <span data-i18n="battle.parry">🛡️ Guard / Parry</span>
+              <kbd>D</kbd>
+            </button>
+            <button type="button" class="pop-btn direct-mecha-btn direct-mecha-btn--emote" id="btn-mecha-emote">
+              <span data-i18n="battle.emote">🤝 Partner Assist</span>
+              <kbd>P</kbd>
+            </button>
+          </div>
+        </div>
+        <div class="combo-meter">
+          <span class="combo-meter__label" data-i18n="battle.comboLabel">KOMBO KUIS</span>
+          <div class="combo-meter__bar"><div class="combo-meter__fill" id="combo-meter-fill"></div></div>
+          <span class="combo-meter__streak" id="combo-meter-streak">🔥 x0</span>
+          <span class="fever-pill" id="fever-meter-pill">⚡ FEVER 0%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 5. QUIZ OVERLAY                                                       -->
+  <!-- ===================================================================== -->
+  <div id="screen-quiz" class="screen">
+    <div class="quiz-panel">
+      <div class="quiz-panel__header">
+        <div class="quiz-panel__type" id="quiz-type-label">HIRAGANA MISSION</div>
+        <div class="quiz-panel__controls">
+          <button class="btn-generic" id="btn-quiz-speak" style="padding:5px 12px;font-size:0.8rem;" data-i18n="quiz.voice">🔊 Suara</button>
+          <button class="btn-generic" id="btn-quiz-speak-slow" style="padding:5px 10px;font-size:0.75rem;" title="Putar Pelan &amp; Jelas">🐢 0.65x</button>
+          <button class="btn-generic" id="btn-quiz-rate" style="padding:5px 10px;font-size:0.75rem;">🐇 1.0x</button>
+          <button class="btn-generic" id="btn-quiz-subs-toggle" style="padding:5px 10px;font-size:0.75rem;" title="Tampilkan / Sembunyikan Multi-Subtitles">💬 Multi-Subs</button>
+          <div class="quiz-panel__streak" id="quiz-streak">Combo x0</div>
+          <div class="quiz-timer">
+            <div class="quiz-timer__ring" id="quiz-timer-ring"></div>
+            <div class="quiz-timer__seconds" id="quiz-timer-seconds">10s</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="quiz-prompt-card">
+        <div class="quiz-timer__question" id="quiz-question-text">あ</div>
+        <div class="quiz-prompt-sub" id="quiz-question-sub"></div>
+        <div class="multi-subs-bar" id="quiz-multi-subs" style="display:none;"></div>
+      </div>
+
+      <div class="quiz-answers" id="quiz-answers"></div>
+
+      <!-- Slide-up Kartu Penjelasan Bunpou / Arti -->
+      <div class="quiz-explain-card" id="quiz-explain-card" style="display:none;">
+        <div class="quiz-explain-card__head">
+          <span id="quiz-explain-status">✅ Tepat!</span>
+          <span id="quiz-partner-callout" style="display:none;"></span>
+        </div>
+        <div class="quiz-explain-card__body" id="quiz-explain-body"></div>
+        <div class="quiz-explain-card__example" id="quiz-explain-example"></div>
+        <button type="button" class="pop-btn quiz-explain-card__btn" id="btn-quiz-continue" data-i18n="quiz.continue">Lanjut Pertarungan →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 5B. SCHATETSU INTERACTIVE MODES (Susun Kalimat / Cocok Cepat / Review) -->
+  <!-- ===================================================================== -->
+  <div id="screen-quest-game" class="screen">
+    <div class="quest-shell" id="quest-game-root"></div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 6. VICTORY / DEFEAT SCREEN (Compact 2-Column Arcade Result Board)     -->
+  <!-- ===================================================================== -->
+  <div id="screen-victory" class="screen">
+    <div class="victory">
+      <div class="victory__left">
+        <div class="victory__character-art" id="victory-char-art">ヒ</div>
+        <div class="victory__title">
+          <div class="victory__title-en" id="victory-title-en">VICTORY!</div>
+          <div class="victory__title-jp" id="victory-title-jp">勝利</div>
+        </div>
+        <div class="victory__winner-name" id="victory-winner-name">Hikaru</div>
+      </div>
+
+      <div class="victory__right">
+        <div class="victory__stats" id="victory-stats"></div>
+
+        <div class="victory__learned">
+          <div class="victory__learned-title" data-i18n="vic.yonkomaTitle" data-i18n-html="true">RINGKASAN KOMIK 4-PANEL (四コマ YONKOMA) &amp; KOSAKATA</div>
+          <div class="yonkoma-strip" id="victory-yonkoma"></div>
+          <div class="victory__learned-list" id="victory-learned-list" style="margin-top:8px;"></div>
+        </div>
+
+        <div class="victory__actions">
+          <button class="victory__btn victory__btn--primary" id="btn-rematch" data-i18n="vic.rematch">MAIN LAGI</button>
+          <button class="victory__btn" id="btn-victory-select" data-i18n="vic.chars">KARAKTER</button>
+          <button class="victory__btn" id="btn-victory-menu" data-i18n="vic.menu">MENU UTAMA</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 7. DOJO SCREEN                                                        -->
+  <!-- ===================================================================== -->
+  <div id="screen-dojo" class="screen">
+    <div class="dojo">
+      <div class="screen-header">
+        <button class="btn-back" data-nav-back data-i18n="hud.backMenu">MENU</button>
+        <div>
+          <span class="screen-header__title" data-i18n="dojo.title">DOJO LATIHAN</span>
+          <span class="screen-header__subtitle" data-i18n="dojo.subtitle" data-i18n-html="true">道場 — Kartu Hafalan, Kakitori &amp; Radikal</span>
+        </div>
+        <div style="width:80px;"></div>
+      </div>
+
+      <div class="dojo__tabs" id="dojo-tabs"></div>
+
+      <div class="dojo__content">
+        <div class="dojo__flashcard-area">
+          <div class="dojo-mode-pills" id="dojo-mode-pills">
+            <button type="button" class="dojo-mode-pill active" data-dmode="card" data-i18n="dojo.modeCard">🃏 Flashcard</button>
+            <button type="button" class="dojo-mode-pill" data-dmode="kakitori" data-i18n="dojo.modeKakitori">🖌️ Kakitori Tulis</button>
+            <button type="button" class="dojo-mode-pill" data-dmode="radical" data-i18n="dojo.modeRadical">🧩 Rakit Radikal</button>
+          </div>
+
+          <div id="dojo-card-panel" style="display:flex;flex-direction:column;align-items:center;gap:10px;">
+            <div class="flashcard" id="dojo-flashcard">
+              <div class="flashcard__inner">
+                <div class="flashcard__face">
+                  <div class="flashcard__char" id="dojo-card-char">あ</div>
+                  <div class="flashcard__hint" data-i18n="dojo.flipHint">KLIK KARTU UNTUK LIHAT ARTI</div>
+                </div>
+                <div class="flashcard__face flashcard__face--back">
+                  <div class="flashcard__reading" id="dojo-card-reading">VOWEL</div>
+                  <div class="flashcard__romaji" id="dojo-card-romaji">a</div>
+                  <div class="flashcard__meaning" id="dojo-card-meaning">Mnemonic</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="flashcard__nav">
+              <button class="flashcard__nav-btn" id="btn-dojo-prev" data-i18n="dojo.prev">← SEBELUM</button>
+              <button class="flashcard__nav-btn" id="btn-dojo-speak" data-i18n="dojo.voice">🔊 SUARA</button>
+              <button class="flashcard__nav-btn" id="btn-dojo-speak-slow" title="Dengar Pelafalan Pelan 0.65x">🐢 0.65x</button>
+              <button class="flashcard__nav-btn" id="btn-dojo-next" data-i18n="dojo.next">LANJUT →</button>
+            </div>
+            <div class="multi-subs-bar" id="dojo-multi-subs"></div>
+            <div style="font-size:0.85rem;color:var(--text-secondary);" id="dojo-card-counter">1 / 104</div>
+          </div>
+
+          <div id="dojo-kakitori-panel" class="kakitori-box" style="display:none;">
+            <div style="font-weight:800;font-size:0.85rem;"><span data-i18n="dojo.writeTitle">🖌️ Latihan Menulis</span> <span id="kakitori-label">あ (a)</span></div>
+            <div class="kakitori-pad-wrap">
+              <div class="kakitori-guide font-jp" id="kakitori-guide">あ</div>
+              <canvas id="kakitori-canvas" width="230" height="230" style="position:relative;z-index:2;cursor:crosshair;display:block;"></canvas>
+            </div>
+            <div style="display:flex;gap:6px;width:100%;justify-content:center;flex-wrap:wrap;">
+              <button type="button" class="flashcard__nav-btn" id="btn-kakitori-prev">←</button>
+              <button type="button" class="flashcard__nav-btn" id="btn-kakitori-clear" data-i18n="dojo.clear">Hapus</button>
+              <button type="button" class="flashcard__nav-btn" id="btn-kakitori-speak">🔊</button>
+              <button type="button" class="flashcard__nav-btn" id="btn-kakitori-next">→</button>
+            </div>
+            <div style="font-size:0.75rem;color:var(--ink-soft);" id="kakitori-hint" data-i18n="dojo.writeHint">Tulis mengikuti garis silang kotak</div>
+          </div>
+
+          <div id="dojo-radical-panel" class="radical-builder-box" style="display:none;"></div>
+        </div>
+
+        <div class="dojo__sidebar">
+          <div class="dojo__progress-card">
+            <div class="dojo__progress-title" data-i18n="dojo.mastery">PROGRES PENGUASAAN</div>
+            <div class="dojo__progress-bars" id="dojo-progress-bars"></div>
+          </div>
+
+          <div class="dojo__queue">
+            <div class="dojo__queue-title" data-i18n="dojo.weakQueue">ANTREAN ITEM LEMAH (SRS)</div>
+            <div class="dojo__queue-list" id="dojo-queue-list"></div>
+          </div>
+
+          <button class="dojo__practice-btn" id="btn-dojo-practice" data-i18n="dojo.practiceBtn">⚡ MULAI KUIS LATIHAN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 8. PROGRESS SCREEN                                                    -->
+  <!-- ===================================================================== -->
+  <div id="screen-progress" class="screen">
+    <div class="progress-screen">
+      <div class="screen-header">
+        <button class="btn-back" data-nav-back data-i18n="hud.backMenu">MENU</button>
+        <div>
+          <span class="screen-header__title" data-i18n="prog.title">PROGRES PELAJAR</span>
+          <span class="screen-header__subtitle" data-i18n="prog.subtitle">進捗と統計</span>
+        </div>
+        <div style="width:80px;"></div>
+      </div>
+
+      <div class="progress-screen__body">
+        <div class="progress__level-card">
+          <div class="progress__level-badge" id="progress-level-badge">1</div>
+          <div class="progress__level-info">
+            <div class="progress__level-title" id="progress-level-title">Pemula 忍者</div>
+            <div class="progress__xp-bar"><div class="progress__xp-fill" id="progress-xp-fill"></div></div>
+            <div class="progress__xp-text" id="progress-xp-text">0 / 100 XP</div>
+          </div>
+        </div>
+
+        <div class="progress__categories" id="progress-categories"></div>
+
+        <div class="progress__achievements">
+          <div class="progress__section-title"><span data-i18n="prog.goshuin">BUKU STEMPEL GOSHUIN (御朱印帳)</span> <span class="progress__section-title-jp" data-i18n="prog.goshuinSub">Koleksi Cap Jepang</span></div>
+          <div class="goshuin-grid" id="goshuin-grid"></div>
+        </div>
+
+        <div class="progress__achievements">
+          <div class="progress__section-title"><span data-i18n="prog.achievements">PENCAPAIAN</span> <span class="progress__section-title-jp">実績</span></div>
+          <div class="achievement-grid" id="achievement-grid"></div>
+        </div>
+
+        <div class="progress__activity">
+          <div class="progress__section-title"><span data-i18n="prog.recent">PERTARUNGAN TERBARU</span> <span class="progress__section-title-jp">最近の戦闘</span></div>
+          <div class="activity-log" id="progress-activity-log"></div>
+        </div>
+
+        <div class="progress__activity">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+            <div class="progress__section-title" style="margin:0;"><span data-i18n="prog.srsTitle">REVIEW SRS JATUH TEMPO (SM-2)</span> <span class="progress__section-title-jp">復習キュー</span></div>
+            <button type="button" class="quick-pill-btn" id="btn-progress-srs-practice" data-i18n="prog.srsBtn">⚡ Latih Sekarang</button>
+          </div>
+          <div class="activity-log" id="progress-srs-queue" style="margin-top:8px;"></div>
+        </div>
+
+        <div class="progress__activity">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+            <div class="progress__section-title" style="margin:0;"><span>📊 RADAR TITIK LEMAH &amp; FAVORIT</span> <span class="progress__section-title-jp">弱点分析</span></div>
+            <button type="button" class="quick-pill-btn" id="btn-drill-weakness" style="background:var(--coral-soft);">🔥 Latih Titik Lemah</button>
+          </div>
+          <div class="activity-log" id="progress-weakness-radar" style="margin-top:8px;"></div>
+        </div>
+
+        <div class="progress__activity">
+          <div class="progress__section-title"><span>STATUS VAULT PRIBADI (ISOLASI PENUH)</span> <span class="progress__section-title-jp">個人データ保護</span></div>
+          <div class="activity-log" id="progress-leaderboard"></div>
+        </div>
+
+        <div class="progress__record">
+          <div class="progress__section-title"><span data-i18n="prog.record" data-i18n-html="true">REKOR PERTARUNGAN &amp; KUIS</span> <span class="progress__section-title-jp">戦績</span></div>
+          <div class="record-stats">
+            <div class="record-stat">
+              <div class="record-stat__value record-stat__value--wins" id="record-wins">0</div>
+              <div class="record-stat__label" data-i18n="prog.wins">MENANG</div>
+            </div>
+            <div class="record-stat">
+              <div class="record-stat__value record-stat__value--losses" id="record-losses">0</div>
+              <div class="record-stat__label" data-i18n="prog.losses">KALAH</div>
+            </div>
+            <div class="record-stat">
+              <div class="record-stat__value" style="color:var(--gold)" id="record-acc">0%</div>
+              <div class="record-stat__label" data-i18n="prog.acc">AKURASI KUIS</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 9. SETTINGS SCREEN                                                    -->
+  <!-- ===================================================================== -->
+  <div id="screen-settings" class="screen">
+    <div class="settings">
+      <div class="screen-header">
+        <button class="btn-back" data-nav-back data-i18n="hud.backMenu">MENU</button>
+        <div>
+          <span class="screen-header__title" data-i18n="set.title">PENGATURAN</span>
+          <span class="screen-header__subtitle" data-i18n="set.subtitle">設定</span>
+        </div>
+        <div style="width:80px;"></div>
+      </div>
+
+      <div class="settings__body">
+        <div class="settings__section">
+          <div class="settings__section-title"><span data-i18n="set.audioSection">AUDIO</span> <span class="settings__section-title-jp">音声</span></div>
+          <div class="settings__row">
+            <div class="settings__row-label"><span data-i18n="set.bgmToggle">Backsound (BGM)</span> <span class="settings__row-label-jp">背景音楽 ON/OFF</span></div>
+            <label class="settings__toggle">
+              <input type="checkbox" id="set-bgm-mute-toggle" checked>
+              <span class="settings__toggle-track"></span>
+              <span class="settings__toggle-thumb"></span>
+            </label>
+          </div>
+          <div class="settings__row">
+            <div class="settings__row-label"><span data-i18n="set.bgmVol">Volume BGM</span> <span class="settings__row-label-jp">音量</span></div>
+            <div class="settings__slider-group">
+              <input type="range" min="0" max="100" value="45" class="settings__slider" id="set-bgm-slider">
+              <span class="settings__slider-value" id="set-bgm-val">45%</span>
+            </div>
+          </div>
+          <div class="settings__row">
+            <div class="settings__row-label"><span data-i18n="set.sfxVol">Volume SFX</span> <span class="settings__row-label-jp">効果音</span></div>
+            <div class="settings__slider-group">
+              <input type="range" min="0" max="100" value="75" class="settings__slider" id="set-sfx-slider">
+              <span class="settings__slider-value" id="set-sfx-val">75%</span>
+            </div>
+          </div>
+          <div class="settings__row" style="flex-wrap:wrap;gap:10px;">
+            <div class="settings__row-label">Kecepatan Pelafalan (TTS) &amp; Cek Voice OS <span class="settings__row-label-jp" id="set-voice-status">音声速度・確認</span></div>
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+              <select id="set-tts-rate" class="glossary__search-input" style="max-width:155px;padding:6px 9px;">
+                <option value="0.7">0.70x Lambat</option>
+                <option value="0.92" selected>0.92x Standar</option>
+                <option value="1.1">1.10x Native</option>
+              </select>
+              <button type="button" class="pop-btn" style="padding:6px 12px;background:var(--sky-soft);font-weight:700;" id="btn-test-voice">🔊 Uji Suara</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="settings__section">
+          <div class="settings__section-title"><span data-i18n="set.gameplaySection" data-i18n-html="true">GAMEPLAY &amp; BAHASA</span> <span class="settings__section-title-jp">難易度・言語</span></div>
+          <div class="settings__row">
+            <div class="settings__row-label"><span data-i18n="set.difficulty">Tingkat Kesulitan</span> <span class="settings__row-label-jp">難易度</span></div>
+            <div class="settings__btn-group">
+              <button class="settings__btn-option active" data-set-diff="beginner">BEGINNER</button>
+              <button class="settings__btn-option" data-set-diff="intermediate">INTERMEDIATE</button>
+              <button class="settings__btn-option" data-set-diff="hard">HARD</button>
+              <button class="settings__btn-option" data-set-diff="ultra">ULTRA</button>
+              <button class="settings__btn-option" data-set-diff="native">NATIVE LEVEL</button>
+            </div>
+          </div>
+          <div class="settings__row" style="flex-wrap:wrap;gap:10px;">
+            <div class="settings__row-label">Bahasa Interface ↔ Bahasa Target <span class="settings__row-label-jp">UI・学習言語</span></div>
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+              <select id="set-ui-lang-select" class="glossary__search-input" style="max-width:165px;padding:7px 10px;">
+                <option value="id">UI: Indonesia</option>
+                <option value="en">UI: English</option>
+                <option value="nl">UI: Nederlands</option>
+                <option value="zh">UI: 中文</option>
+                <option value="de">UI: Deutsch</option>
+              </select>
+              <span style="font-weight:900;">→</span>
+              <select id="set-study-lang-select" class="glossary__search-input" style="max-width:190px;padding:7px 10px;">
+                <option value="ja">日本語 (Jepang)</option>
+                <option value="id">Bahasa Indonesia</option>
+                <option value="en">English</option>
+                <option value="ko">한국어 (Korea)</option>
+                <option value="zh">中文 (Mandarin)</option>
+                <option value="de">Deutsch (Jerman)</option>
+                <option value="nl">Nederlands (Belanda)</option>
+                <option value="ar">العربية (Arab)</option>
+                <option value="fr">Français (Prancis)</option>
+              </select>
+            </div>
+          </div>
+          <div class="settings__row" style="flex-wrap:wrap;gap:10px;">
+            <div class="settings__row-label">💬 Multi-Subtitles (Teks Paralel + Fonetik) <span class="settings__row-label-jp">マルチ字幕</span></div>
+            <div style="display:flex;gap:10px;align-items:center;">
+              <select id="set-secondary-sub-lang" class="glossary__search-input" style="max-width:155px;padding:6px 9px;">
+                <option value="auto">Sub ke-2: Auto</option>
+                <option value="en">Sub ke-2: English</option>
+                <option value="id">Sub ke-2: Indonesia</option>
+                <option value="none">Sub ke-2: Off</option>
+              </select>
+              <label class="settings__toggle">
+                <input type="checkbox" id="set-multisubs-toggle" checked>
+                <span class="settings__toggle-track"></span>
+                <span class="settings__toggle-thumb"></span>
+              </label>
+            </div>
+          </div>
+          <div class="settings__row">
+            <div class="settings__row-label">🔊 Auto-Putar Audio Pelafalan Kuis <span class="settings__row-label-jp">自動発音</span></div>
+            <label class="settings__toggle">
+              <input type="checkbox" id="set-autopronounce-toggle">
+              <span class="settings__toggle-track"></span>
+              <span class="settings__toggle-thumb"></span>
+            </label>
+          </div>
+          <div class="settings__row" style="flex-wrap:wrap;gap:10px;">
+            <div class="settings__row-label">⏱️ Timer Kuis &amp; Auto-Lanjut Penjelasan <span class="settings__row-label-jp">タイマー・自動進行</span></div>
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+              <select id="set-quiz-timer" class="glossary__search-input" style="max-width:155px;padding:6px 9px;">
+                <option value="0" selected>Timer: Auto (Level)</option>
+                <option value="10">Timer: 10 Detik</option>
+                <option value="15">Timer: 15 Detik</option>
+                <option value="20">Timer: 20 Detik</option>
+                <option value="30">Timer: 30 Detik</option>
+              </select>
+              <select id="set-auto-advance" class="glossary__search-input" style="max-width:165px;padding:6px 9px;">
+                <option value="0" selected>Penjelasan: Manual</option>
+                <option value="1500">Auto-Lanjut: 1.5s</option>
+                <option value="3000">Auto-Lanjut: 3.0s</option>
+              </select>
+            </div>
+          </div>
+          <div class="settings__row" style="flex-wrap:wrap;gap:10px;">
+            <div class="settings__row-label">✨ Intensitas VFX &amp; Shortcut Tombol <span class="settings__row-label-jp">演出・キー表示</span></div>
+            <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+              <select id="set-vfx-level" class="glossary__search-input" style="max-width:155px;padding:6px 9px;">
+                <option value="low">VFX: Ringan</option>
+                <option value="normal" selected>VFX: Normal</option>
+                <option value="high">VFX: Maksimal</option>
+              </select>
+              <label class="settings__toggle" title="Tampilkan label shortcut keyboard [1-4/Q/E/R/D/P]">
+                <input type="checkbox" id="set-keyhints-toggle" checked>
+                <span class="settings__toggle-track"></span>
+                <span class="settings__toggle-thumb"></span>
+              </label>
+            </div>
+          </div>
+          <div class="settings__row">
+            <div class="settings__row-label"><span data-i18n="set.romaji">Tampilkan Petunjuk Romaji</span> <span class="settings__row-label-jp">ローマ字表示</span></div>
+            <label class="settings__toggle">
+              <input type="checkbox" id="set-romaji-toggle" checked>
+              <span class="settings__toggle-track"></span>
+              <span class="settings__toggle-thumb"></span>
+            </label>
+          </div>
+          <div class="settings__row">
+            <div class="settings__row-label"><span data-i18n="set.shake">Getaran Layar</span> <span class="settings__row-label-jp">画面振動</span></div>
+            <label class="settings__toggle">
+              <input type="checkbox" id="set-shake-toggle" checked>
+              <span class="settings__toggle-track"></span>
+              <span class="settings__toggle-thumb"></span>
+            </label>
+          </div>
+          <div class="settings__row">
+            <div class="settings__row-label"><span data-i18n="set.particles">Efek Partikel</span> <span class="settings__row-label-jp">エフェクト</span></div>
+            <label class="settings__toggle">
+              <input type="checkbox" id="set-particle-toggle" checked>
+              <span class="settings__toggle-track"></span>
+              <span class="settings__toggle-thumb"></span>
+            </label>
+          </div>
+          <div class="settings__row">
+            <div class="settings__row-label"><span data-i18n="set.bloom" data-i18n-html="true">Efek Cahaya &amp; Glow Arena</span> <span class="settings__row-label-jp">光彩効果</span></div>
+            <label class="settings__toggle">
+              <input type="checkbox" id="set-bloom-toggle" checked>
+              <span class="settings__toggle-track"></span>
+              <span class="settings__toggle-thumb"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="settings__section">
+          <div class="settings__section-title"><span>🔒 AKUN PRIVAT &amp; VAULT TERISOLASI</span> <span class="settings__section-title-jp">個人アカウント・隔離データ</span></div>
+          <div class="settings__row" style="flex-wrap:wrap;gap:10px;">
+            <div class="settings__row-label">Status Sesi Aktif <span class="settings__row-label-jp">現在のアカウント</span></div>
+            <div id="auth-status-badge" style="font-weight:800;font-size:0.85rem;color:var(--mint);">🔒 Memuat sesi privat...</div>
+          </div>
+          <div class="settings__row" style="flex-wrap:wrap;gap:10px;">
+            <div class="settings__row-label">Login / Daftar Akun Privat <span class="settings__row-label-jp">ログイン / 新規登録</span></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+              <input type="text" id="auth-username" class="glossary__search-input" style="max-width:140px;padding:7px 10px;" maxlength="24" placeholder="Username (min 3)">
+              <input type="password" id="auth-password" class="glossary__search-input" style="max-width:140px;padding:7px 10px;" maxlength="64" placeholder="Password (min 4)">
+              <button type="button" class="pop-btn" style="padding:7px 12px;background:var(--coral);color:#fff;font-weight:700;" id="btn-auth-login">Login</button>
+              <button type="button" class="pop-btn" style="padding:7px 12px;background:var(--gold-soft);font-weight:700;" id="btn-auth-register">Daftar Baru</button>
+            </div>
+          </div>
+          <div class="settings__row" style="flex-wrap:wrap;gap:10px;">
+            <div class="settings__row-label">Ganti PIN / Password <span class="settings__row-label-jp">暗証番号変更</span></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+              <input type="password" id="set-cur-pin" class="glossary__search-input" style="max-width:135px;padding:7px 10px;" maxlength="64" placeholder="PIN Lama">
+              <input type="password" id="set-new-pin" class="glossary__search-input" style="max-width:135px;padding:7px 10px;" maxlength="64" placeholder="PIN Baru (min 4)">
+              <button type="button" class="pop-btn" style="padding:7px 12px;background:var(--sky-soft);font-weight:700;" id="btn-change-pin">🔐 Ganti PIN</button>
+            </div>
+          </div>
+          <div class="settings__row" style="flex-wrap:wrap;gap:10px;">
+            <div class="settings__row-label">Kontrol Akun Privat <span class="settings__row-label-jp">アカウント管理</span></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="pop-btn" style="padding:7px 12px;background:var(--coral-soft);font-weight:700;" id="btn-auth-logout">🚪 Logout &amp; Ganti Pemain</button>
+              <button type="button" class="pop-btn" style="padding:7px 12px;background:var(--bg-subtle);font-weight:700;" id="btn-clear-cache">🧹 Bersihkan Cache Lokal</button>
+            </div>
+          </div>
+          <div class="settings__row" style="flex-wrap:wrap;gap:10px;">
+            <div class="settings__row-label"><span data-i18n="set.backupLabel">Backup Progres (.JSON)</span> <span class="settings__row-label-jp">エクスポート・インポート</span></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="pop-btn" style="padding:7px 14px;background:var(--mint-soft);font-weight:700;" id="btn-export-save" data-i18n="set.exportBtn">⬇️ Export Save</button>
+              <button type="button" class="pop-btn" style="padding:7px 14px;background:var(--sky-soft);font-weight:700;" id="btn-import-save" data-i18n="set.importBtn">⬆️ Import Save</button>
+              <input type="file" id="input-import-save" accept=".json,application/json" style="display:none;">
+            </div>
+          </div>
+        </div>
+
+        <div class="settings__section">
+          <div class="settings__section-title"><span data-i18n="set.controlsSection">KONTROL KEYBOARD</span> <span class="settings__section-title-jp">操作方法</span></div>
+          <div class="settings__controls">
+            <div class="settings__control-item"><span class="settings__control-key">1-4</span><span class="settings__control-action" data-i18n="set.ctrl1">Skill Serangan / Jawab Kuis</span></div>
+            <div class="settings__control-item"><span class="settings__control-key">Q/E/R</span><span class="settings__control-action" data-i18n="set.ctrl2">Misi Gerakan (Maju / Mundur / Fokus)</span></div>
+            <div class="settings__control-item"><span class="settings__control-key">Arrows</span><span class="settings__control-action" data-i18n="set.ctrl3">Navigasi Daftar Karakter</span></div>
+            <div class="settings__control-item"><span class="settings__control-key">ESC</span><span class="settings__control-action" data-i18n="set.ctrl4">Kembali ke Menu Utama</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VS Splash & Round Banner -->
+  <div class="vs-splash" id="vs-splash">
+    <div class="vs-splash__slash"></div>
+    <div class="vs-splash__card vs-splash__card--p1">
+      <img id="vs-splash-p1-img" class="vs-splash__img" alt="">
+      <div class="vs-splash__p1" id="vs-splash-p1">P1</div>
+    </div>
+    <div class="vs-splash__text">VS</div>
+    <div class="vs-splash__card vs-splash__card--cpu">
+      <img id="vs-splash-cpu-img" class="vs-splash__img" alt="">
+      <div class="vs-splash__cpu" id="vs-splash-cpu">CPU</div>
+    </div>
+  </div>
+  <div class="round-announce" id="round-announce">
+    <div class="round-announce__text" id="round-announce-text">FIGHT!</div>
+  </div>
+
+  <!-- Reset Confirmation Modal (Schatetsu) -->
+  <div id="reset-modal" class="quest-modal" style="display:none;" role="dialog" aria-modal="true">
+    <div class="pop-card quest-modal__card">
+      <div class="quest-modal__icon">⚠️</div>
+      <h3 class="quest-modal__title" data-i18n="modal.resetTitle">Reset Semua Progres?</h3>
+      <p class="quest-modal__desc" data-i18n="modal.resetDesc">
+        Tindakan ini akan menghapus seluruh XP, pangkat, bintang Campaign, dan catatan kesalahan Anda secara permanen.
+      </p>
+      <div class="quest-modal__actions">
+        <button type="button" class="pop-btn quest-modal__btn-cancel" id="btn-reset-cancel" data-i18n="modal.cancel">Batal</button>
+        <button type="button" class="pop-btn quest-modal__btn-confirm" id="btn-reset-confirm" data-i18n="modal.resetConfirm">Ya, Reset Sekarang</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="quest-toast" style="display:none;">
+    <span id="toast-icon">✨</span>
+    <span id="toast-msg">Notifikasi</span>
+  </div>
+
+  <!-- Finisher Kanji Tracing Overlay (Goresan Penutup) -->
+  <div id="finisher-modal" class="quest-modal" style="display:none;" role="dialog" aria-modal="true">
+    <div class="pop-card finisher-card">
+      <div class="finisher-badge" data-i18n="modal.finBadge">🖌️ FINISH! GORESAN PENUTUP</div>
+      <h3 class="finisher-title"><span data-i18n="modal.finTitle">Tarik Goresan Kanji</span> <span id="finisher-kanji-label" class="font-jp">勝</span> <span data-i18n="modal.finTitleEnd">untuk Eksekusi Final!</span></h3>
+      <div class="finisher-pad-wrap">
+        <div class="finisher-kanji-guide font-jp" id="finisher-kanji-guide">勝</div>
+        <canvas id="finisher-canvas" width="260" height="260"></canvas>
+      </div>
+      <div class="finisher-foot">
+        <span id="finisher-progress-label" data-i18n="modal.finHint">Gores dengan mouse/sentuhan (0/100%)</span>
+        <button type="button" class="pop-btn quest-modal__btn-cancel" id="btn-finisher-skip" data-i18n="modal.finSkip">Eksekusi Cepat ▶</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quit Confirmation Overlay -->
+  <div id="quit-modal" class="quest-modal" style="display:none;" role="dialog" aria-modal="true">
+    <div class="pop-card quest-modal__card" style="text-align:center;">
+      <div class="quest-modal__icon">👋</div>
+      <h3 class="quest-modal__title" data-i18n="modal.quitTitle">Keluar dari Permainan?</h3>
+      <p class="quest-modal__desc" data-i18n="modal.quitDesc">Progres Anda otomatis tersimpan! Terima kasih sudah berlatih bersama Schatetsu (お疲れ様でした!).</p>
+      <div class="quest-modal__actions" style="justify-content:center;">
+        <button type="button" class="pop-btn quest-modal__btn-cancel" id="btn-quit-stay" data-i18n="modal.quitStay">Kembali</button>
+        <button type="button" class="pop-btn quest-modal__btn-confirm" id="btn-quit-confirm" data-i18n="modal.quitConfirm">Keluar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mecha-Zukan 89-Fighter Encyclopedia Modal -->
+  <div id="zukan-modal" class="quest-modal" style="display:none;" role="dialog" aria-modal="true">
+    <div class="pop-card zukan-modal__card">
+      <div class="zukan-modal__head">
+        <div>
+          <h3 style="margin:0;font-size:1.15rem;font-weight:800;" data-i18n="modal.zukanTitle">📖 MECHA-ZUKAN (89 Chibi Mecha Plamo Catalog)</h3>
+          <div style="font-size:0.75rem;color:var(--ink-soft);" data-i18n="modal.zukanSub" data-i18n-html="true">Seri model, kepribadian mecha, &amp; jurus andalan</div>
+        </div>
+        <button type="button" class="pop-btn quest-modal__btn-cancel" id="btn-zukan-close" data-i18n="modal.close">✕ Tutup</button>
+      </div>
+      <div class="zukan-toolbar">
+        <input type="text" id="zukan-search" class="glossary__search-input" style="max-width:260px;padding:7px 12px;" data-i18n-ph="modal.zukanSearch" placeholder="Cari nama / elemen / spesialisasi...">
+        <div id="zukan-filters" style="display:flex;gap:5px;flex-wrap:wrap;"></div>
+      </div>
+      <div class="zukan-grid" id="zukan-grid"></div>
+    </div>
+  </div>
+
+  <script src="dist/schatetsu.bundle.js?v=34"></script>
+</body>
+</html>

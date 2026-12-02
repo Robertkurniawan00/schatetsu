@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "id_x1",
+    "prompt": "Saya ingin pergi ( ＿＿ ) bandara sekarang.",
+    "reading": "preposisi arah",
+    "question": "Preposisi penunjuk arah tujuan yang benar (BIPA 1):",
+    "answer": "ke",
+    "distractors": [
+      "di",
+      "dari",
+      "pada"
+    ],
+    "meaning_id": "pergi ke bandara",
+    "meaning_en": "go to the airport",
+    "example": "Mereka berangkat ke bandara pukul enam.",
+    "explanation": "'ke' untuk arah tujuan, 'di' untuk lokasi diam, 'dari' untuk asal.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "BIPA 1",
+    "speakText": "Saya ingin pergi ke bandara sekarang."
+  },
+  {
+    "id": "id_x2",
+    "prompt": "Ejaan huruf kapital yang benar sesuai EYD V:",
+    "reading": "EYD V",
+    "question": "Pilih penulisan nama gelar & geografi yang tepat:",
+    "answer": "Sungai Musi dan Gubernur Jawa Barat",
+    "distractors": [
+      "sungai Musi dan gubernur jawa barat",
+      "Sungai musi dan Gubernur jawa Barat",
+      "sungai musi dan Gubernur Jawa barat"
+    ],
+    "meaning_id": "kapitalisasi unsur geografi & jabatan diikuti nama wilayah",
+    "meaning_en": "Indonesian capitalization standard EYD V",
+    "example": "Kapal melintasi Selat Sunda menuju Pelabuhan Merak.",
+    "explanation": "Nama diri geografi (Sungai Musi, Selat Sunda) dan jabatan yang diikuti nama orang/daerah diawali huruf kapital.",
+    "level": 1,
+    "section": "script",
+    "examTag": "EYD V",
+    "speakText": "Sungai Musi"
+  },
+  {
+    "id": "id_x3",
+    "prompt": "Silakan duduk, ( ＿＿ ) diminum tehnya.",
+    "reading": "kesantunan BIPA",
+    "question": "Kata ajakan santun khas percakapan sopan Indonesia:",
+    "answer": "mari / silakan",
+    "distractors": [
+      "jangan",
+      "haruslah",
+      "cepatlah"
+    ],
+    "meaning_id": "persilakan minum dengan ramah",
+    "meaning_en": "please have a drink politely",
+    "example": "Mari silakan masuk, rumah kami terbuka.",
+    "explanation": "'Silakan' memberi izin/menjamu tamu dengan sopan.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "BIPA 1",
+    "speakText": "Silakan duduk, silakan diminum tehnya."
+  },
+  {
+    "id": "id_x4",
+    "prompt": "Penulisan Kata Depan vs Prefiks 'di'",
+    "reading": "EYD V",
+    "question": "Manakah pasangan penulisan 'di-' (awalan) dan 'di' (kata depan) yang tepat?",
+    "answer": "ditulis di buku",
+    "distractors": [
+      "di tulis dibuku",
+      "ditulis dibuku",
+      "di tulis di buku"
+    ],
+    "meaning_id": "awalan dirangkai, kata depan dipisah",
+    "meaning_en": "prefix attached, preposition spaced",
+    "example": "Data disimpan di server utama.",
+    "explanation": "Awalan pasif 'di-' dirangkai (ditulis, disimpan); penunjuk tempat 'di' dipisah (di buku, di kantor).",
+    "level": 2,
+    "section": "script",
+    "examTag": "UKBI Madya",
+    "speakText": "ditulis di buku"
+  },
+  {
+    "id": "id_x5",
+    "prompt": "Pelatihan ini ( ＿＿ ) meningkatkan keterampilan peserta.",
+    "reading": "kebermaknaan",
+    "question": "Kata kerja baku yang tepat untuk tujuan formal:",
+    "answer": "bertujuan untuk",
+    "distractors": [
+      "bermaksud karena",
+      "menuju sebab",
+      "tujuan agar supaya"
+    ],
+    "meaning_id": "bertujuan meningkatkan keterampilan",
+    "meaning_en": "aims to improve skills",
+    "example": "Lokakarya ini bertujuan melatih kemampuan negosiasi.",
+    "explanation": "Hindari pleonasme 'agar supaya' atau 'demi untuk'.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "BIPA 3",
+    "speakText": "Pelatihan ini bertujuan untuk meningkatkan keterampilan peserta."
+  },
+  {
+    "id": "id_x6",
+    "prompt": "Alternatif Baku: 'Merubah' vs '?'",
+    "reading": "morfofonemik me-",
+    "question": "Sesuai kaidah KPST peluluhan prefiks me-, bentuk baku dari kata dasar 'ubah' adalah:",
+    "answer": "Mengubah",
+    "distractors": [
+      "Merubah",
+      "Menrubah",
+      "Mengubahkan"
+    ],
+    "meaning_id": "mengubah (bukan merubah)",
+    "meaning_en": "modify / change (standard)",
+    "example": "Kita perlu mengubah strategi belajar agar lebih efektif.",
+    "explanation": "Kata dasarnya 'ubah' (meN- + ubah = mengubah), bukan 'rubah'.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "UKBI Madya",
+    "speakText": "Mengubah"
+  },
+  {
+    "id": "id_x7",
+    "prompt": "Antusiasme masyarakat terhadap pameran buku sangat tinggi.",
+    "reading": "BIPA 4",
+    "question": "Sinonim paling tepat untuk 'antusiasme':",
+    "answer": "Minat dan semangat yang besar",
+    "distractors": [
+      "Keengganan hadir",
+      "Kekecewaan berat",
+      "Keraguan mendalam"
+    ],
+    "meaning_id": "semangat / gairah tinggi",
+    "meaning_en": "high enthusiasm",
+    "example": "Antusiasme pelajar membaca sangat membanggakan.",
+    "explanation": "antusiasme (nomina) ≠ antusias (adjektiva).",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "BIPA 4",
+    "speakText": "Antusiasme"
+  },
+  {
+    "id": "id_x8",
+    "prompt": "\"Meskipun anggaran terbatas, tim tetap memprioritaskan kualitas.\"",
+    "reading": "membaca UKBI",
+    "question": "Gagasan utama kalimat tersebut adalah:",
+    "answer": "Kualitas tetap diutamakan walau dana terbatas",
+    "distractors": [
+      "Proyek dihentikan karena kekurangan dana",
+      "Kualitas dikorbankan demi menghemat waktu",
+      "Anggaran sangat berlebih untuk seluruh tim"
+    ],
+    "meaning_id": "mengutamakan mutu meski dana terbatas",
+    "meaning_en": "prioritizing quality despite tight budget",
+    "example": "Prioritas utama kami adalah kepuasan pengguna.",
+    "explanation": "Konjungsi konsesif 'meskipun' menekankan fokus klausa induk.",
+    "level": 3,
+    "section": "reading",
+    "examTag": "UKBI Unggul",
+    "speakText": "Meskipun anggaran terbatas, tim tetap memprioritaskan kualitas."
+  },
+  {
+    "id": "id_x9",
+    "prompt": "Konjungsi Antarkalimat yang Baku",
+    "reading": "sintaksis UKBI",
+    "question": "Manakah kalimat yang benar dalam penggunaan tanda koma setelah penghubung antarkalimat?",
+    "answer": "Oleh karena itu, rapat ditunda hingga Senin.",
+    "distractors": [
+      "Oleh karena itu rapat ditunda hingga Senin.",
+      "Sehingga, semua pegawai pulang lebih cepat.",
+      "Sedangkan, divisi lain masih bekerja."
+    ],
+    "meaning_id": "koma wajib setelah konjungsi antarkalimat",
+    "meaning_en": "comma after inter-sentence connectors",
+    "example": "Namun, keputusan akhir tetap berada di tangan dewan.",
+    "explanation": "Konjungsi antarkalimat (Oleh karena itu, Namun, Selain itu) diikuti tanda koma; 'sehingga'/'sedangkan' adalah konjungsi intrakalimat.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "UKBI Unggul",
+    "speakText": "Oleh karena itu, rapat ditunda hingga Senin."
+  },
+  {
+    "id": "id_x10",
+    "prompt": "Asas Praduga Tak Bersalah",
+    "reading": "laras hukum",
+    "question": "Makna prinsip hukum baku Indonesia ini:",
+    "answer": "Seseorang dianggap tidak bersalah sebelum ada putusan pengadilan yang sah",
+    "distractors": [
+      "Semua terduga langsung dijatuhi hukuman denda",
+      "Kesaksian tidak diperlukan di ruang sidang",
+      "Pengacara dilarang membela terdakwa"
+    ],
+    "meaning_id": "dianggap tak bersalah hingga terbukti sah",
+    "meaning_en": "presumption of innocence",
+    "example": "Media wajib menghormati asas praduga tak bersalah.",
+    "explanation": "Istilah baku wacana hukum & jurnalistik UKBI.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "UKBI Unggul",
+    "speakText": "Asas praduga tak bersalah"
+  },
+  {
+    "id": "id_x11",
+    "prompt": "Alih-alih memperbaiki akar masalah, kebijakan itu hanya meredam gejala sementara.",
+    "reading": "wacana kritis",
+    "question": "Apa arti kata hubung resmi 'Alih-alih'?",
+    "answer": "Bukannya / sebagai ganti dari sesuatu yang seharusnya dilakukan",
+    "distractors": [
+      "Seiring berjalannya waktu yang singkat",
+      "Sebagai bukti nyata keberhasilan penuh",
+      "Dikarenakan faktor alam yang mendesak"
+    ],
+    "meaning_id": "bukannya... melainkan...",
+    "meaning_en": "instead of...",
+    "example": "Alih-alih menyerah, ia justru menyusun rencana cadangan.",
+    "explanation": "Alih-alih = alih fungsi / bukannya melakukan A.",
+    "level": 4,
+    "section": "reading",
+    "examTag": "UKBI Istimewa",
+    "speakText": "Alih-alih memperbaiki akar masalah, kebijakan itu hanya meredam gejala sementara."
+  },
+  {
+    "id": "id_x12",
+    "prompt": "Bagai air di daun talas",
+    "reading": "idiom natif",
+    "question": "Makna peribahasa klasik Nusantara ini dalam percakapan:",
+    "answer": "Pendirian seseorang yang selalu berubah-ubah dan tidak tetap",
+    "distractors": [
+      "Persahabatan yang abadi sepanjang masa",
+      "Keberuntungan yang datang tanpa diduga",
+      "Kesunyian malam di pedesaan"
+    ],
+    "meaning_id": "tidak teguh pendirian / plin-plan",
+    "meaning_en": "fickle / constantly changing stance",
+    "example": "Jangan bersikap bagai air di daun talas saat mengambil keputusan tim.",
+    "explanation": "Tetesan air di daun talas selalu bergulir ke mana-mana.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "BIPA Native",
+    "speakText": "Bagai air di daun talas"
+  },
+  {
+    "id": "id_x13",
+    "prompt": "Tahu sama tahu",
+    "reading": "idiom natif",
+    "question": "Dalam percakapan alami penutur Indonesia, ungkapan 'sudah tahu sama tahu' menyiratkan:",
+    "answer": "Kedua belah pihak diam-diam sudah memahami situasi tanpa perlu dijelaskan gamblang",
+    "distractors": [
+      "Saling menuduh secara terbuka di forum",
+      "Belum pernah bertemu sebelumnya",
+      "Berdebat sengit untuk mencari pemenang"
+    ],
+    "meaning_id": "sama-sama sudah mengerti maksud tersirat",
+    "meaning_en": "mutual unspoken understanding",
+    "example": "Soal biaya lembur bulan lalu, kita sudah tahu sama tahu saja.",
+    "explanation": "Ungkapan pragmatik alami penutur asli Indonesia.",
+    "level": 5,
+    "section": "reading",
+    "examTag": "UKBI Native",
+    "speakText": "Tahu sama tahu"
+  },
+  {
+    "id": "id_x14",
+    "prompt": "Huruf Vokal & Konsonan: \"syarat / khusus\"",
+    "reading": "ejaan dasar",
+    "question": "Manakah ejaan kata baku yang benar untuk gabungan konsonan?",
+    "answer": "syarat dan khusus",
+    "distractors": [
+      "sarat dan kusus",
+      "syarat dan kusus",
+      "sharat dan khusus"
+    ],
+    "meaning_id": "ejaan konsonan baku",
+    "meaning_en": "standard consonant spelling",
+    "example": "Semua peserta wajib memenuhi syarat khusus.",
+    "explanation": "Gabungan konsonan sy- dan kh- dipertahankan dalam kata serapan baku KBBI.",
+    "level": 1,
+    "section": "script",
+    "examTag": "BIPA 1",
+    "speakText": "syarat dan khusus"
+  },
+  {
+    "id": "id_x15",
+    "prompt": "Terima kasih ( ＿＿ ) bantuan Anda.",
+    "reading": "ungkapan terima kasih",
+    "question": "Preposisi yang tepat dalam kalimat terima kasih baku:",
+    "answer": "atas",
+    "distractors": [
+      "untuk tentang",
+      "kepada oleh",
+      "pada dalam"
+    ],
+    "meaning_id": "terima kasih atas",
+    "meaning_en": "thank you for",
+    "example": "Terima kasih atas perhatian dan kerja sama Bapak/Ibu.",
+    "explanation": "\"Terima kasih atas + nomina\" merupakan kolokasi baku bahasa Indonesia.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "BIPA 1",
+    "speakText": "Terima kasih atas bantuan Anda."
+  },
+  {
+    "id": "id_x16",
+    "prompt": "Stasiun / Apotek",
+    "reading": "tempat umum",
+    "question": "Apa arti kata \"apotek\" dalam fasilitas umum?",
+    "answer": "Tempat membeli obat dengan atau tanpa resep",
+    "distractors": [
+      "Kantor layanan pajak daerah",
+      "Tempat menukar mata uang",
+      "Gedung pertemuan warga"
+    ],
+    "meaning_id": "toko obat resmi",
+    "meaning_en": "pharmacy",
+    "example": "Saya membeli vitamin di apotek dekat rumah sakit.",
+    "explanation": "Penulisan baku menurut KBBI adalah \"apotek\" (bukan \"apotik\").",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "BIPA 1",
+    "speakText": "apotek"
+  },
+  {
+    "id": "id_x17",
+    "prompt": "Pukul berapa rapatnya ( ＿＿ )?",
+    "reading": "kalimat tanya waktu",
+    "question": "Kata kerja yang tepat untuk menanyakan waktu mulainya acara:",
+    "answer": "dimulai",
+    "distractors": [
+      "membaca",
+      "menjual",
+      "membawa"
+    ],
+    "meaning_id": "dimulai",
+    "meaning_en": "starts / begins",
+    "example": "Pukul berapa acara pembukaan dimulai?",
+    "explanation": "Bentuk pasif \"dimulai\" lazim untuk menanyakan jadwal dimulainya kegiatan.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "BIPA 1",
+    "speakText": "Pukul berapa rapatnya dimulai?"
+  },
+  {
+    "id": "id_x18",
+    "prompt": "Pulang pergi (PP)",
+    "reading": "tiket perjalanan",
+    "question": "Jika memesan tiket \"pulang pergi\", artinya Anda memesan tiket untuk:",
+    "answer": "Berangkat dan kembali lagi",
+    "distractors": [
+      "Sekali jalan saja",
+      "Rombongan sepuluh orang",
+      "Bagasi tambahan"
+    ],
+    "meaning_id": "pergi dan kembali",
+    "meaning_en": "round-trip",
+    "example": "Harga tiket kereta pulang pergi lebih hemat.",
+    "explanation": "PP = Pulang Pergi (round-trip).",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "BIPA 1",
+    "speakText": "pulang pergi"
+  },
+  {
+    "id": "id_x19",
+    "prompt": "Kakak ( ＿＿ ) sepeda ke kampus setiap pagi.",
+    "reading": "imbuhan meN-",
+    "question": "Pilih kata kerja berimbuhan meN- yang tepat untuk mengendarai sepeda:",
+    "answer": "mengendarai",
+    "distractors": [
+      "berjalan",
+      "memasak",
+      "menonton"
+    ],
+    "meaning_id": "mengendarai",
+    "meaning_en": "rides",
+    "example": "Setiap pagi ia mengendarai sepeda melewati taman kota.",
+    "explanation": "\"mengendarai\" dipakai untuk kendaraan seperti sepeda atau motor.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "BIPA 1",
+    "speakText": "Kakak mengendarai sepeda ke kampus."
+  },
+  {
+    "id": "id_x20",
+    "prompt": "Makanan khas / Cita rasa",
+    "reading": "kuliner Nusantara",
+    "question": "Apa maksud \"cita rasa\" pada deskripsi kuliner?",
+    "answer": "Rasa khas yang membedakan suatu hidangan",
+    "distractors": [
+      "Daftar harga di buku menu",
+      "Ukuran porsi restoran",
+      "Cara membungkus pesanan"
+    ],
+    "meaning_id": "rasa khas hidangan",
+    "meaning_en": "distinctive flavor",
+    "example": "Rendang memiliki cita rasa rempah yang kuat.",
+    "explanation": "Cita rasa = selera atau karakter rasa makanan/minuman.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "BIPA 1",
+    "speakText": "cita rasa"
+  },
+  {
+    "id": "id_x21",
+    "prompt": "\"Museum Nasional buka Selasa sampai Minggu pukul 08.00–16.00 dan tutup setiap Senin.\"",
+    "reading": "jadwal museum",
+    "question": "Pada hari apa pengunjung TIDAK bisa masuk ke museum?",
+    "answer": "Hari Senin",
+    "distractors": [
+      "Hari Selasa pagi",
+      "Hari Sabtu siang",
+      "Hari Minggu sore"
+    ],
+    "meaning_id": "tutup setiap Senin",
+    "meaning_en": "closed every Monday",
+    "example": "Mari kita kunjungi museum pada hari Sabtu pagi.",
+    "explanation": "Teks menyebutkan dengan jelas \"tutup setiap Senin\".",
+    "level": 1,
+    "section": "reading",
+    "examTag": "BIPA 1",
+    "speakText": "Museum tutup setiap Senin."
+  },
+  {
+    "id": "id_x22",
+    "prompt": "Penulisan Partikel \"pun\" pada Konjungsi",
+    "reading": "EYD V partikel pun",
+    "question": "Manakah penulisan partikel \"-pun\" sebagai kata penghubung yang benar?",
+    "answer": "meskipun, walaupun, adapun",
+    "distractors": [
+      "meski pun, walau pun, ada pun",
+      "meski-pun, walau-pun",
+      "meskipunn, walaupunn"
+    ],
+    "meaning_id": "serangkai pada konjungsi",
+    "meaning_en": "written solid in conjunctions",
+    "example": "Meskipun hujan turun, perjalanan tetap dilanjutkan.",
+    "explanation": "Partikel \"pun\" ditulis serangkai pada kata penghubung baku (meskipun, walaupun, sekalipun).",
+    "level": 2,
+    "section": "script",
+    "examTag": "BIPA 2 / EYD V",
+    "speakText": "meskipun dan walaupun"
+  },
+  {
+    "id": "id_x23",
+    "prompt": "Surat ini ditulis ( ＿＿ ) kepala sekolah.",
+    "reading": "kalimat pasif",
+    "question": "Preposisi pelaku yang tepat pada kalimat pasif berimbuhan di-:",
+    "answer": "oleh",
+    "distractors": [
+      "untuk",
+      "seperti",
+      "tentang"
+    ],
+    "meaning_id": "oleh (pelaku pasif)",
+    "meaning_en": "by (passive agent)",
+    "example": "Pengumuman resmi ditandatangani oleh direktur.",
+    "explanation": "Pola pasif persona ketiga: di- + verba + oleh + pelaku.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "BIPA 2",
+    "speakText": "Surat ini ditulis oleh kepala sekolah."
+  },
+  {
+    "id": "id_x24",
+    "prompt": "Menabung / Berhemat",
+    "reading": "keuangan dasar",
+    "question": "Apa arti ungkapan \"menyisihkan sebagian penghasilan\"?",
+    "answer": "Menyimpan sebagian uang secara teratur untuk tabungan",
+    "distractors": [
+      "Menghabiskan seluruh gaji seketika",
+      "Meminjam uang dari rekan kerja",
+      "Mengembalikan barang ke toko"
+    ],
+    "meaning_id": "menabung sebagian pendapatan",
+    "meaning_en": "set aside part of income",
+    "example": "Sejak bekerja, ia rajin menyisihkan sebagian penghasilan.",
+    "explanation": "Menyisihkan = memisahkan/menyimpan untuk keperluan mendatang.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "BIPA 2",
+    "speakText": "menyisihkan sebagian penghasilan"
+  },
+  {
+    "id": "id_x25",
+    "prompt": "Jika cuaca besok cerah, kami ( ＿＿ ) mendaki bukit.",
+    "reading": "kalimat pengandaian",
+    "question": "Kata penanda masa depan/rencana dalam klausa utama:",
+    "answer": "akan",
+    "distractors": [
+      "pernah",
+      "sudah",
+      "telah"
+    ],
+    "meaning_id": "akan (rencana)",
+    "meaning_en": "will",
+    "example": "Jika waktu memungkinkan, kami akan mengunjungi galeri.",
+    "explanation": "\"Jika + syarat, maka + akan + rencana\".",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "BIPA 2",
+    "speakText": "Kami akan mendaki bukit."
+  },
+  {
+    "id": "id_x26",
+    "prompt": "Ramah lingkungan",
+    "reading": "kosakata BIPA 2",
+    "question": "Produk yang disebut \"ramah lingkungan\" adalah produk yang:",
+    "answer": "Tidak merusak alam dan mudah didaur ulang",
+    "distractors": [
+      "Berharga sangat mahal di kota",
+      "Hanya dijual pada malam hari",
+      "Berwarna hijau mencolok saja"
+    ],
+    "meaning_id": "aman bagi alam",
+    "meaning_en": "eco-friendly",
+    "example": "Banyak kafe mulai memakai sedotan kertas yang ramah lingkungan.",
+    "explanation": "Ramah lingkungan = minim polusi / berkelanjutan.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "BIPA 2",
+    "speakText": "ramah lingkungan"
+  },
+  {
+    "id": "id_x27",
+    "prompt": "Tolong matikan lampu ( ＿＿ ) meninggalkan ruangan.",
+    "reading": "konjungsi waktu",
+    "question": "Konjungsi urutan waktu yang tepat adalah:",
+    "answer": "sebelum",
+    "distractors": [
+      "selama",
+      "sehingga",
+      "padahal"
+    ],
+    "meaning_id": "sebelum",
+    "meaning_en": "before",
+    "example": "Pastikan jendela terkunci sebelum meninggalkan rumah.",
+    "explanation": "\"sebelum\" menandai tindakan yang dilakukan lebih dahulu.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "BIPA 2",
+    "speakText": "Matikan lampu sebelum meninggalkan ruangan."
+  },
+  {
+    "id": "id_x28",
+    "prompt": "Gotong royong",
+    "reading": "budaya Indonesia",
+    "question": "Makna utama tradisi \"gotong royong\" di Indonesia adalah:",
+    "answer": "Bekerja sama secara sukarela demi kepentingan bersama",
+    "distractors": [
+      "Berlomba untuk menang sendiri",
+      "Membeli barang secara daring",
+      "Bepergian ke luar negeri"
+    ],
+    "meaning_id": "kerja bakti bersama",
+    "meaning_en": "mutual cooperation",
+    "example": "Warga bekerja sama membersihkan selokan melalui kegiatan gotong royong.",
+    "explanation": "Gotong royong = kerja bersama penuh solidaritas.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "BIPA 2",
+    "speakText": "gotong royong"
+  },
+  {
+    "id": "id_x29",
+    "prompt": "\"Untuk mengurangi kemacetan, pemerintah menambah armada bus listrik pada jam sibuk.\"",
+    "reading": "teks berita singkat",
+    "question": "Mengapa jumlah bus listrik ditambah pada jam sibuk?",
+    "answer": "Untuk mengurangi kepadatan lalu lintas",
+    "distractors": [
+      "Karena harga bensin sedang gratis",
+      "Supaya penumpang menunggu lebih lama",
+      "Karena jalan raya ditutup total"
+    ],
+    "meaning_id": "mengurangi kemacetan",
+    "meaning_en": "reduce traffic congestion",
+    "example": "Transportasi umum massal membantu menekan kemacetan kota.",
+    "explanation": "Teks secara eksplisit menyebut \"Untuk mengurangi kemacetan\".",
+    "level": 2,
+    "section": "reading",
+    "examTag": "BIPA 2",
+    "speakText": "Menambah armada bus untuk mengurangi kemacetan."
+  },
+  {
+    "id": "id_x30",
+    "prompt": "Kata Baku KBBI: Praktek vs Praktik",
+    "reading": "KBBI baku",
+    "question": "Manakah pasangan kata serapan yang SEMUANYA baku menurut KBBI?",
+    "answer": "praktik, jadwal, nasihat, risiko",
+    "distractors": [
+      "praktek, jadual, nasehat, resiko",
+      "praktik, jadual, nasihat, resiko",
+      "praktek, jadwal, nasehat, risiko"
+    ],
+    "meaning_id": "empat kata baku KBBI",
+    "meaning_en": "four standard KBBI spellings",
+    "example": "Mahasiswa kedokteran menjalani praktik lapangan sesuai jadwal.",
+    "explanation": "Bentuk baku: praktik (bukan praktek), jadwal (bukan jadual), nasihat (bukan nasehat), risiko (bukan resiko).",
+    "level": 3,
+    "section": "script",
+    "examTag": "BIPA 3 / UKBI",
+    "speakText": "praktik, jadwal, nasihat, risiko"
+  },
+  {
+    "id": "id_x31",
+    "prompt": "Laporan keuangan tahunan harus ( ＿＿ ) paling lambat hari Jumat.",
+    "reading": "afiks di-kan",
+    "question": "Pilih kata kerja pasif transitif yang baku untuk \"menyerahkan\":",
+    "answer": "diserahkan",
+    "distractors": [
+      "menyerahkan",
+      "terserah",
+      "penyerahan"
+    ],
+    "meaning_id": "harus diserahkan",
+    "meaning_en": "must be submitted",
+    "example": "Formulir pendaftaran wajib diserahkan kepada panitia.",
+    "explanation": "Subjek pasif \"Laporan\" menuntut predikat pasif \"diserahkan\".",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "BIPA 3",
+    "speakText": "Laporan harus diserahkan paling lambat Jumat."
+  },
+  {
+    "id": "id_x32",
+    "prompt": "Efisien vs Efektif",
+    "reading": "beda makna kosakata",
+    "question": "Perbedaan mendasar kata \"efisien\" dibanding \"efektif\" adalah:",
+    "answer": "Hemat sumber daya (waktu, biaya, tenaga) dalam mencapai hasil",
+    "distractors": [
+      "Berbiaya tinggi namun lambat",
+      "Hanya berlaku di bidang seni",
+      "Membuat laporan lebih panjang"
+    ],
+    "meaning_id": "tepat guna / hemat sumber daya",
+    "meaning_en": "resource-efficient",
+    "example": "Sistem baru membuat proses administrasi jauh lebih efisien.",
+    "explanation": "Efektif = tepat sasaran; Efisien = hemat daya dan waktu.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "BIPA 3",
+    "speakText": "proses yang efisien"
+  },
+  {
+    "id": "id_x33",
+    "prompt": "Keberhasilan proyek itu tidak ( ＿＿ ) dari kerja keras seluruh tim.",
+    "reading": "kolokasi verba",
+    "question": "Lengkapi ungkapan idiomatis \"tidak terlepas dari\":",
+    "answer": "terlepas",
+    "distractors": [
+      "terjatuh",
+      "tertidur",
+      "terlupa"
+    ],
+    "meaning_id": "tidak terlepas dari",
+    "meaning_en": "inseparable from",
+    "example": "Prestasi olahraga ini tidak terlepas dari latihan disiplin.",
+    "explanation": "Kolokasi baku: \"tidak terlepas dari\" = berkaitan erat dengan.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "BIPA 3",
+    "speakText": "Tidak terlepas dari kerja keras tim."
+  },
+  {
+    "id": "id_x34",
+    "prompt": "Transparansi",
+    "reading": "kosakata tata kelola",
+    "question": "Apa arti \"transparansi anggaran\" dalam organisasi?",
+    "answer": "Keterbukaan informasi penggunaan dana yang dapat diaudit",
+    "distractors": [
+      "Pemotongan gaji karyawan secara sepihak",
+      "Penutupan akses laporan publik",
+      "Penggunaan kas tanpa catatan"
+    ],
+    "meaning_id": "keterbukaan informasi anggaran",
+    "meaning_en": "budget transparency",
+    "example": "Transparansi anggaran meningkatkan kepercayaan publik.",
+    "explanation": "Transparansi = sifat terbuka dan jelas.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "BIPA 3",
+    "speakText": "transparansi anggaran"
+  },
+  {
+    "id": "id_x35",
+    "prompt": "Ia tetap tenang ( ＿＿ ) situasi rapat semakin memanas.",
+    "reading": "konjungsi pertentangan",
+    "question": "Konjungsi intrakalimat untuk menyatakan pertentangan keadaan:",
+    "answer": "meskipun",
+    "distractors": [
+      "sehingga",
+      "karena",
+      "supaya"
+    ],
+    "meaning_id": "meskipun",
+    "meaning_en": "even though",
+    "example": "Ia tetap fokus meskipun kondisi ruangan sangat bising.",
+    "explanation": "\"meskipun\" menghubungkan dua kondisi yang bertolak belakang.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "BIPA 3",
+    "speakText": "Ia tetap tenang meskipun situasi memanas."
+  },
+  {
+    "id": "id_x36",
+    "prompt": "Daya saing",
+    "reading": "kosakata ekonomi",
+    "question": "Apa arti \"meningkatkan daya saing produk lokal\"?",
+    "answer": "Memperkuat kemampuan bersaing produk di pasar",
+    "distractors": [
+      "Mengurangi mutu kemasan produk",
+      "Melarang impor barang mentah",
+      "Menghapus merek dagang resmi"
+    ],
+    "meaning_id": "kemampuan bersaing di pasar",
+    "meaning_en": "competitiveness",
+    "example": "Inovasi desain kemasan meningkatkan daya saing UMKM.",
+    "explanation": "Daya saing = kapasitas bertahan dan unggul dalam kompetisi.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "BIPA 3",
+    "speakText": "daya saing produk lokal"
+  },
+  {
+    "id": "id_x37",
+    "prompt": "\"Kebiasaan memilah sampah organik sejak dari rumah tangga dapat menekan volume timbulan sampah di TPA secara signifikan.\"",
+    "reading": "bacaan BIPA 3",
+    "question": "Apa gagasan pokok paragraf singkat tersebut?",
+    "answer": "Pemilahan sampah di rumah mengurangi jumlah sampah yang menumpuk di TPA",
+    "distractors": [
+      "TPA harus dibangun di tengah permukiman",
+      "Sampah organik tidak dapat diolah kembali",
+      "Warga sebaiknya membakar sampah setiap sore"
+    ],
+    "meaning_id": "pilah sampah rumah tangga tekan beban TPA",
+    "meaning_en": "sorting organic waste at home cuts landfill volume",
+    "example": "Kompos rumah tangga mengolah sisa dapur menjadi pupuk.",
+    "explanation": "Menekan volume timbulan = mengurangi jumlah timbunan.",
+    "level": 3,
+    "section": "reading",
+    "examTag": "BIPA 3",
+    "speakText": "Memilah sampah di rumah menekan volume sampah di TPA."
+  },
+  {
+    "id": "id_x38",
+    "prompt": "Imbuhan ke-...-an bermakna \"keadaan menderita / terkena\"",
+    "reading": "semantik imbuhan",
+    "question": "Pada kalimat mana imbuhan ke-...-an bermakna \"mengalami hal yang tidak diinginkan\"?",
+    "answer": "Warga di dataran rendah kebanjiran tadi malam",
+    "distractors": [
+      "Kantor kedutaan terletak di pusat kota",
+      "Kejujuran merupakan modal utama pemimpin",
+      "Keadilan sosial harus dijaga bersama"
+    ],
+    "meaning_id": "kebanjiran = terkena banjir",
+    "meaning_en": "caught in a flood",
+    "example": "Karena lupa membawa jas hujan, ia kehujanan di jalan.",
+    "explanation": "ke- + kata benda + -an (kebanjiran, kehujanan, kecopetan) bermakna terkena/mengalami.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "UKBI Madya",
+    "speakText": "Warga kebanjiran tadi malam."
+  },
+  {
+    "id": "id_x39",
+    "prompt": "Kalimat Efektif: Menghindari Pleonasme",
+    "reading": "penyuntingan EYD",
+    "question": "Manakah kalimat berikut yang TIDAK mengandung pemborosan kata (pleonasme)?",
+    "answer": "Para hadirin dimohon berdiri sejenak.",
+    "distractors": [
+      "Para hadirin sekalian dimohon berdiri sejenak.",
+      "Seluruh semua peserta wajib mengisi daftar.",
+      "Mereka saling bersalam-salaman satu sama lain."
+    ],
+    "meaning_id": "kalimat efektif bebas pleonasme",
+    "meaning_en": "concise sentence without redundancy",
+    "example": "Hadirin dimohon menempati kursi masing-masing.",
+    "explanation": "\"Hadirin\" sudah bermakna jamak; \"para ... sekalian\" adalah pleonasme.",
+    "level": 4,
+    "section": "script",
+    "examTag": "UKBI Unggul",
+    "speakText": "Para hadirin dimohon berdiri sejenak."
+  },
+  {
+    "id": "id_x40",
+    "prompt": "Kebijakan baru tersebut bertujuan untuk ( ＿＿ ) kesenjangan layanan antarwilayah.",
+    "reading": "diksi formal",
+    "question": "Pilih verba tepat bermakna \"mempersempit / mengurangi jurang perbedaan\":",
+    "answer": "menjembatani",
+    "distractors": [
+      "memperlebar",
+      "mengabaikan",
+      "mengulangi"
+    ],
+    "meaning_id": "menjembatani (kesenjangan)",
+    "meaning_en": "bridge (the gap)",
+    "example": "Infrastruktur digital dibangun untuk menjembatani kesenjangan akses pendidikan.",
+    "explanation": "Kolokasi formal: menjembatani / mempersempit kesenjangan.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "BIPA 4 / UKBI",
+    "speakText": "menjembatani kesenjangan"
+  },
+  {
+    "id": "id_x41",
+    "prompt": "Alih-alih menyalahkan pihak luar, tim memilih untuk mengevaluasi ( ＿＿ ) kerja internal.",
+    "reading": "kohesi kalimat",
+    "question": "Kata benda tepat untuk melengkapi frasa prosedur kerja:",
+    "answer": "mekanisme",
+    "distractors": [
+      "halusinasi",
+      "anomali",
+      "ilusi"
+    ],
+    "meaning_id": "mekanisme kerja",
+    "meaning_en": "working mechanism",
+    "example": "Kami memperbarui mekanisme kerja agar peninjauan lebih cepat.",
+    "explanation": "Mekanisme = tata cara atau alur kerja terstruktur.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "BIPA 4",
+    "speakText": "mekanisme kerja internal"
+  },
+  {
+    "id": "id_x42",
+    "prompt": "( ＿＿ ) data lapangan masih terbatas, peneliti tetap menganalisis tren awal secara hati-hati.",
+    "reading": "konjungsi konsesif",
+    "question": "Konjungsi baku pembuka kalimat bermakna konsesif (\"Sekalipun / Kendatipun\"):",
+    "answer": "Kendatipun",
+    "distractors": [
+      "Sedangkan",
+      "Melainkan",
+      "Lagipula"
+    ],
+    "meaning_id": "kendatipun / meskipun",
+    "meaning_en": "even though / albeit",
+    "example": "Kendatipun waktunya singkat, presentasi berlangsung sangat terstruktur.",
+    "explanation": "Kendatipun adalah konjungsi konsesif laras formal.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "UKBI Unggul",
+    "speakText": "Kendatipun data lapangan masih terbatas."
+  },
+  {
+    "id": "id_x43",
+    "prompt": "Implementasi kebijakan membutuhkan pengawasan yang ( ＿＿ ) agar tidak menyimpang.",
+    "reading": "diksi adjektiva baku",
+    "question": "Adjektiva yang bermakna \"terus-menerus dan berkelanjutan\":",
+    "answer": "berkesinambungan",
+    "distractors": [
+      "sementara",
+      "serampangan",
+      "terputus"
+    ],
+    "meaning_id": "berkesinambungan",
+    "meaning_en": "continuous / sustained",
+    "example": "Evaluasi berkala menjaga mutu layanan tetap berkesinambungan.",
+    "explanation": "Berkesinambungan = berlanjut tanpa terputus.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "BIPA 4",
+    "speakText": "pengawasan yang berkesinambungan"
+  },
+  {
+    "id": "id_x44",
+    "prompt": "Tidak hanya memperluas jaringan distribusi, perusahaan itu ( ＿＿ ) memperketat standar mutu.",
+    "reading": "konjungsi korelatif",
+    "question": "Pasangan korelatif baku untuk \"Tidak hanya ...\":",
+    "answer": "melainkan juga",
+    "distractors": [
+      "sedangkan pula",
+      "atau pun",
+      "sehingga lalu"
+    ],
+    "meaning_id": "melainkan juga",
+    "meaning_en": "but also",
+    "example": "Program ini tidak hanya hemat energi, melainkan juga menekan emisi.",
+    "explanation": "Pasangan baku: \"tidak hanya ..., tetapi/melainkan juga ...\".",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "UKBI Unggul",
+    "speakText": "melainkan juga memperketat standar mutu."
+  },
+  {
+    "id": "id_x45",
+    "prompt": "\"Digitalisasi arsip mempercepat penelusuran dokumen, namun menuntut tata kelola keamanan siber yang ketat.\"",
+    "reading": "bacaan analitis BIPA 4",
+    "question": "Pernyataan yang sesuai dengan isi teks di atas adalah:",
+    "answer": "Kecepatan akses dokumen digital harus diimbangi keamanan siber yang disiplin",
+    "distractors": [
+      "Arsip kertas sepenuhnya lebih cepat daripada arsip digital",
+      "Keamanan siber tidak diperlukan bagi arsip internal",
+      "Digitalisasi membuat dokumen hilang secara permanen"
+    ],
+    "meaning_id": "akses cepat perlu diimbangi tata kelola keamanan siber",
+    "meaning_en": "fast retrieval must pair with strict cybersecurity governance",
+    "example": "Cadangan data terenkripsi melindungi arsip strategis.",
+    "explanation": "Kata \"namun\" menandai syarat pengimbang berupa tata kelola ketat.",
+    "level": 4,
+    "section": "reading",
+    "examTag": "BIPA 4",
+    "speakText": "Digitalisasi menuntut tata kelola keamanan siber."
+  },
+  {
+    "id": "id_x46",
+    "prompt": "Sinonim kata \"komitmen\" dalam konteks organisasi:",
+    "reading": "sinonim baku",
+    "question": "Makna padanan paling dekat dengan \"komitmen\" adalah:",
+    "answer": "Keterikatan dan tanggung jawab teguh pada janji atau tujuan",
+    "distractors": [
+      "Keraguan dalam mengambil keputusan",
+      "Kebiasaan menunda rapat rutin",
+      "Penolakan terhadap kritik"
+    ],
+    "meaning_id": "janji teguh melaksanakan tanggung jawab",
+    "meaning_en": "firm dedication and obligation",
+    "example": "Komitmen tim menjadi fondasi keberhasilan proyek jangka panjang.",
+    "explanation": "Komitmen = perjanjian/keterikatan penuh tanggung jawab.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "BIPA 4",
+    "speakText": "komitmen organisasi"
+  },
+  {
+    "id": "id_x47",
+    "prompt": "Penulisan Judul Karya Ilmiah (EYD V)",
+    "reading": "kapitalisasi judul EYD V",
+    "question": "Manakah penulisan judul karangan yang tepat sesuai kaidah EYD V?",
+    "answer": "Peran Bahasa Daerah dalam Pembentukan Identitas Budaya",
+    "distractors": [
+      "Peran bahasa daerah Dalam pembentukan identitas Budaya",
+      "Peran Bahasa Daerah Dalam Pembentukan Identitas Budaya",
+      "PERAN bahasa daerah dalam pembentukan identitas budaya"
+    ],
+    "meaning_id": "kapital kecuali preposisi/konjungsi pendek",
+    "meaning_en": "title case excluding short prepositions",
+    "example": "Preposisi seperti \"dalam\", \"di\", \"ke\", \"dan\" ditulis kecil di tengah judul.",
+    "explanation": "Kata tugas (dalam, pada, yang, dan) di tengah judul tidak diawali huruf kapital.",
+    "level": 5,
+    "section": "script",
+    "examTag": "UKBI Istimewa",
+    "speakText": "Peran Bahasa Daerah dalam Pembentukan Identitas Budaya"
+  },
+  {
+    "id": "id_x48",
+    "prompt": "Besar pasak daripada tiang",
+    "reading": "peribahasa Nusantara",
+    "question": "Apa arti peribahasa \"Besar pasak daripada tiang\"?",
+    "answer": "Pengeluaran jauh lebih besar daripada pendapatan",
+    "distractors": [
+      "Rumah dibangun tanpa pondasi kuat",
+      "Pekerjaan cepat selesai berkat bantuan",
+      "Pemimpin bijaksana disegani rakyat"
+    ],
+    "meaning_id": "lebih besar belanja daripada pemasukan",
+    "meaning_en": "living beyond one’s means",
+    "example": "Gaya hidup konsumtif sering membuat seseorang besar pasak daripada tiang.",
+    "explanation": "Pasak seharusnya lebih kecil dari tiang; maknanya defisit belanja.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "BIPA 5 / UKBI",
+    "speakText": "Besar pasak daripada tiang"
+  },
+  {
+    "id": "id_x49",
+    "prompt": "Meskipun premis argumennya terdengar memikat, kesimpulannya ( ＿＿ ) bukti empiris yang memadai.",
+    "reading": "diksi esai ilmiah",
+    "question": "Frasa verbal akademis yang berarti \"tidak didukung / hampa dari\":",
+    "answer": "luput dari",
+    "distractors": [
+      "sarana bagi",
+      "tunduk pada",
+      "bergantung ke"
+    ],
+    "meaning_id": "luput dari / tidak didukung",
+    "meaning_en": "devoid of / escapes",
+    "example": "Analisis tajam tidak boleh luput dari verifikasi sumber primer.",
+    "explanation": "Luput dari = tidak terjangkau / terlepas dari.",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "UKBI Istimewa",
+    "speakText": "kesimpulannya luput dari bukti empiris"
+  },
+  {
+    "id": "id_x50",
+    "prompt": "Paradigma",
+    "reading": "kosakata filsafat/akademik",
+    "question": "Apa arti istilah \"pergeseran paradigma\"?",
+    "answer": "Perubahan mendasar dalam kerangka berpikir dan cara memandang persoalan",
+    "distractors": [
+      "Pemindahan lokasi kantor pusat",
+      "Penambahan jam kerja mingguan",
+      "Pengulangan metode lama tanpa koreksi"
+    ],
+    "meaning_id": "perubahan kerangka berpikir mendasar",
+    "meaning_en": "paradigm shift",
+    "example": "Pendekatan berbasis data memicu pergeseran paradigma dalam perencanaan kota.",
+    "explanation": "Paradigma = kerangka berpikir atau model teori dasar.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "UKBI Istimewa",
+    "speakText": "pergeseran paradigma"
+  },
+  {
+    "id": "id_x51",
+    "prompt": "Laras Bahasa Resmi: Penghindaran Unsur Asing Mentah",
+    "reading": "padanan istilah",
+    "question": "Padanan baku bahasa Indonesia yang diresmikan untuk istilah \"download\" dan \"upload\" adalah:",
+    "answer": "unduh dan unggah",
+    "distractors": [
+      "turun-muat dan naik-muat",
+      "ambil-berkas dan kirim-berkas",
+      "salin dan tempel"
+    ],
+    "meaning_id": "unduh dan unggah",
+    "meaning_en": "download and upload",
+    "example": "Silakan unduh formulir lalu unggah kembali setelah ditandatangani.",
+    "explanation": "KBBI menetapkan \"unduh\" (download) dan \"unggah\" (upload).",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "UKBI Istimewa",
+    "speakText": "unduh dan unggah"
+  },
+  {
+    "id": "id_x52",
+    "prompt": "\"Keseimbangan antara pelestarian kearifan lokal dan adaptasi teknologi mutakhir bukanlah dikotomi yang saling meniadakan.\"",
+    "reading": "wacana UKBI Istimewa",
+    "question": "Simpulan gagasan penulis dari kalimat esai di atas adalah:",
+    "answer": "Tradisi lokal dan teknologi modern dapat berjalan beriringan tanpa saling menghapus",
+    "distractors": [
+      "Teknologi modern wajib menggantikan seluruh tradisi lokal",
+      "Kearifan lokal hanya bertahan jika menolak teknologi",
+      "Pelestarian budaya tidak relevan bagi generasi masa kini"
+    ],
+    "meaning_id": "tradisi lokal dan teknologi dapat bersinergi",
+    "meaning_en": "local wisdom and modern tech are not mutually exclusive",
+    "example": "Inovasi digital justru membantu mendokumentasikan aksara daerah.",
+    "explanation": "Dikotomi saling meniadakan = pertentangan mutlak dua kutub.",
+    "level": 5,
+    "section": "reading",
+    "examTag": "UKBI Istimewa",
+    "speakText": "Kearifan lokal dan teknologi bukanlah dikotomi."
+  },
+  {
+    "id": "id_x53",
+    "prompt": "Penggunaan \"di mana\" yang Tidak Baku sebagai Kata Sambung",
+    "reading": "sintaksis tingkat tinggi",
+    "question": "Manakah perbaikan kalimat paling baku dari \"Kota di mana saya dilahirkan sangat sejuk\"?",
+    "answer": "Kota tempat saya dilahirkan sangat sejuk.",
+    "distractors": [
+      "Kota yang mana saya dilahirkan sangat sejuk.",
+      "Kota di manakah saya dilahirkan sangat sejuk.",
+      "Kota siapa saya dilahirkan sangat sejuk."
+    ],
+    "meaning_id": "penggunaan \"tempat\" pengganti \"di mana\"",
+    "meaning_en": "using \"tempat\" instead of calqued \"di mana\"",
+    "example": "Gedung tempat seminar berlangsung dilengkapi sistem suara jernih.",
+    "explanation": "Kata tanya \"di mana\" bukanlah kata penghubung tempat dalam bahasa Indonesia baku; gunakan \"tempat\".",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "UKBI Istimewa",
+    "speakText": "Kota tempat saya dilahirkan sangat sejuk."
+  },
+  {
+    "id": "id_x54",
+    "prompt": "Anomali",
+    "reading": "kosakata ilmiah",
+    "question": "Dalam laporan riset, \"anomali data\" merujuk pada:",
+    "answer": "Penyimpangan atau kejanggalan dari pola normal yang diharapkan",
+    "distractors": [
+      "Rata-rata hitung paling stabil",
+      "Grafik distribusi yang seragam",
+      "Ringkasan bab penutup"
+    ],
+    "meaning_id": "penyimpangan dari pola lazim",
+    "meaning_en": "deviation from the norm",
+    "example": "Peneliti menelusuri anomali suhu laut yang tercatat sepanjang Januari.",
+    "explanation": "Anomali = ketidaksesuaian dengan kaidah atau pola biasa.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "UKBI Istimewa",
+    "speakText": "anomali data"
+  }
+]

@@ -1,0 +1,284 @@
+[
+  {
+    "id": "minna_1",
+    "title": "Minna no Nihongo I",
+    "title_jp": "みんなの日本語 初級I",
+    "level": 1,
+    "level_label": "Level 1 • Shokyū (N5)",
+    "jlpt": "N5",
+    "color": "#22c55e",
+    "description_id": "Buku pelajaran bahasa Jepang paling populer untuk tingkat dasar (Bab 1–25): pola sopan ます, partikel dasar, bentuk て/た/ない, dan percakapan harian.",
+    "chapters": [
+      {
+        "chapter": 1,
+        "title": "Bab 1–4: Perkenalan, Benda, Tempat & Jam",
+        "title_jp": "第1〜4課：自己紹介・指示語・時間",
+        "summary_id": "Memperkenalkan diri (〜は〜です), kata tunjuk (これ/それ/あれ), lokasi (ここ/そこ/あそこ), dan kata kerja bentuk ます.",
+        "items": [
+          {"prompt":"私は会社員です","reading":"わたしはかいしゃいんです","question":"Apa arti 「会社員 (かいしゃいん)」 (Minna Bab 1)?","answer":"Karyawan perusahaan","distractors":["Pegawai bank","Mahasiswa","Dokter"],"type":"vocab","note":"会社 (perusahaan) + 員 (anggota/staf)."},
+          {"prompt":"これは日本の本です","reading":"これはにほんのほんです","question":"Fungsi partikel 「の」 pada 「日本の本」 (Minna Bab 2)?","answer":"Menyatakan kepemilikan / asal (buku buatan Jepang)","distractors":["Menandai objek langsung","Menandai tujuan arah","Menandai waktu"],"type":"grammar","note":"N1 の N2 menghubungkan dua kata benda (N2 milik/tentang N1)."},
+          {"prompt":"デパートはあそこです","reading":"デパートはあそこです","question":"Apa arti 「あそこ」 (Minna Bab 3)?","answer":"Di sana (jauh dari pembicara & lawan)","distractors":["Di sini (dekat pembicara)","Di situ (dekat lawan)","Di mana?"],"type":"vocab","note":"ここ (sini), そこ (situ), あそこ (sana), どこ (mana)."},
+          {"prompt":"毎朝六時に起きます","reading":"まいあさろくじにおきます","question":"Apa arti kata kerja 「起きます (おきます)」 (Minna Bab 4)?","answer":"Bangun tidur","distractors":["Tidur","Bekerja","Istirahat"],"type":"vocab","note":"Partikel に digunakan pada waktu spesifik seperti 六時に (pada jam 6)."},
+          {"prompt":"銀行は九時から三時までです","reading":"ぎんこうはくじからさんじまでです","question":"Pasangan partikel 「〜から〜まで」 berarti?","answer":"Dari ... sampai ...","distractors":["Di ... dan ...","Ke ... dengan ...","Sebelum ... sesudah ..."],"type":"grammar","note":"から = mulai/dari, まで = sampai/hingga."}
+        ]
+      },
+      {
+        "chapter": 2,
+        "title": "Bab 5–10: Arah, Objek, Memberi & Kata Sifat",
+        "title_jp": "第5〜10課：移動・授受・形容詞・存在",
+        "summary_id": "Partikel へ (arah), で (alat/tempat aksi), を (objek), あげます/もらいます, kata sifat い/な, dan あります/います.",
+        "items": [
+          {"prompt":"電車で東京へ行きます","reading":"でんしゃでとうきょうへいきます","question":"Mengapa memakai 「で」 setelah 「電車」 (Minna Bab 5)?","answer":"Menunjukkan alat transportasi (naik kereta)","distractors":["Menunjukkan arah tujuan","Menunjukkan tempat tinggal","Menunjukkan subjek"],"type":"grammar","note":"[Alat/Kendaraan] + で + pergi/datang/pulang."},
+          {"prompt":"駅で新聞を買います","reading":"えきでしんぶんをかいます","question":"Apa arti 「新聞 (しんぶん)」 (Minna Bab 6)?","answer":"Koran / surat kabar","distractors":["Majalah","Surat","Kamus"],"type":"vocab","note":"Partikel で di sini menandai tempat terjadinya suatu aktivitas (membeli)."},
+          {"prompt":"母に花をあげます","reading":"ははにはなをあげます","question":"Apa arti 「あげます」 pada kalimat di atas (Minna Bab 7)?","answer":"Memberikan (kepada ibu)","distractors":["Menerima (dari ibu)","Meminjam","Mengirim"],"type":"vocab","note":"Pemberi は Penerima に Benda を あげます."},
+          {"prompt":"富士山の桜はきれいです","reading":"ふじさんのさくらはきれいです","question":"Termasuk jenis apakah kata sifat 「きれい」 (Minna Bab 8)?","answer":"Kata sifat-な (na-adjective)","distractors":["Kata sifat-い (i-adjective)","Kata kerja golongan 1","Kata keterangan"],"type":"grammar","note":"Meski berakhiran huruf い, きれい dan ゆうめい adalah na-adjective."},
+          {"prompt":"庭に猫がいます","reading":"にわにねこがいます","question":"Kapan memakai 「います」 dibanding 「あります」 (Minna Bab 10)?","answer":"Untuk makhluk hidup (orang & hewan)","distractors":["Untuk benda mati saja","Untuk tumbuhan dan bangunan","Untuk menyatakan masa lampau"],"type":"grammar","note":"います = makhluk hidup (orang/hewan); あります = benda mati/tanaman."}
+        ]
+      },
+      {
+        "chapter": 3,
+        "title": "Bab 11–18: Angka, Keinginan, Bentuk て & Bentuk Kamus",
+        "title_jp": "第11〜18課：助数詞・たい・て形・辞書形",
+        "summary_id": "Kata bantu bilangan, ingin melakukan (〜たい), bentuk て (〜てください / 〜ています / 〜てもいいです), dan bentuk kamus (〜ことができます).",
+        "items": [
+          {"prompt":"日本へ旅行したいです","reading":"にほんへりょこうしたいです","question":"Arti pola 「V-ます stem + たいです」 (Minna Bab 13)?","answer":"Ingin (melakukan perjalanan)","distractors":["Sudah pernah melakukan","Harus melakukan","Sedang melakukan"],"type":"grammar","note":"Contoh: 食べたい (ingin makan), 行きたい (ingin pergi)."},
+          {"prompt":"ここに名前を書いてください","reading":"ここになまえをかいてください","question":"Arti kalimat 「書いてください」 (Minna Bab 14)?","answer":"Tolong tuliskan","distractors":["Tidak boleh menulis","Sedang menulis","Boleh menulis"],"type":"grammar","note":"Bentuk て + ください = permintaan sopan 'Tolong ...'."},
+          {"prompt":"ここで写真を撮ってもいいですか","reading":"ここでしゃしんをとってもいいですか","question":"Pola 「〜てもいいですか」 digunakan untuk? (Minna Bab 15)","answer":"Meminta izin ('Bolehkah ...?')","distractors":["Melarang keras ('Dilarang ...')","Memerintah ('Harus ...')","Menawarkan bantuan"],"type":"grammar","note":"Lawan katanya adalah 〜てはいけません (tidak boleh / dilarang)."},
+          {"prompt":"漢字を読むことができます","reading":"かんじをよむことができます","question":"Arti pola 「V-辞書形 + ことができます」 (Minna Bab 18)?","answer":"Bisa / mampu (membaca kanji)","distractors":["Sedang membaca kanji","Ingin membaca kanji","Lupa membaca kanji"],"type":"grammar","note":"Bentuk kamus (辞書形) + ことができます menyatakan kemampuan."}
+        ]
+      },
+      {
+        "chapter": 4,
+        "title": "Bab 19–25: Bentuk た, Bentuk Biasa & Pengandaian",
+        "title_jp": "第19〜25課：た形・普通形・〜たら",
+        "summary_id": "Pengalaman (〜たことがある), perubahan kondisi, kalimat kasual (普通形), kutipan (〜と思います), dan pengandaian (〜たら).",
+        "items": [
+          {"prompt":"日本料理を食べたことがあります","reading":"にほんりょうりをたべたことがあります","question":"Arti pola 「V-た + ことがあります」 (Minna Bab 19)?","answer":"Pernah (makan masakan Jepang)","distractors":["Belum pernah","Sering makan","Sedang memasak"],"type":"grammar","note":"Untuk pengalaman masa lalu gunakan bentuk た + ことがある."},
+          {"prompt":"明日雨が降ると思います","reading":"あしたあめがふるとおもいます","question":"Fungsi 「〜と思います」 (Minna Bab 21)?","answer":"Menyatakan pendapat / dugaan ('Saya rasa besok turun hujan')","distractors":["Menyatakan kewajiban","Menyatakan larangan","Menanyakan jadwal"],"type":"grammar","note":"Bentuk biasa (普通形) + と思います."},
+          {"prompt":"時間がなかったら、行きません","reading":"じかんがなかったら、いきません","question":"Arti pola 「〜たら」 pada kalimat di atas (Minna Bab 25)?","answer":"Kalau / jika (tidak ada waktu, saya tidak pergi)","distractors":["Meskipun tidak ada waktu","Karena sudah pergi","Sambil menunggu waktu"],"type":"grammar","note":"Bentuk lampau kasual (た/なかった) + ら membentuk pengandaian."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "genki_1",
+    "title": "Genki I (3rd Ed.)",
+    "title_jp": "初級日本語 げんき I",
+    "level": 1,
+    "level_label": "Level 1 • Shokyū (N5)",
+    "jlpt": "N5",
+    "color": "#10b981",
+    "description_id": "Buku teks populer gaya universitas (Bab 1–12) dengan fokus komunikasi alami antara mahasiswa internasional, konjugasi kata kerja, dan pola kasual.",
+    "chapters": [
+      {
+        "chapter": 1,
+        "title": "Bab 1–6: Kehidupan Kampus & Aktivitas Harian",
+        "title_jp": "第1〜6課：大学生活と毎日のこと",
+        "summary_id": "Salam, jurusan kuliah, belanja, janji kencan, partikel frekuensi, dan kata kerja bentuk て.",
+        "items": [
+          {"prompt":"日本語の専攻は何ですか","reading":"にほんごのせんこうはなんですか","question":"Apa arti kata 「専攻 (せんこう)」 (Genki Bab 1)?","answer":"Jurusan kuliah / spesialisasi","distractors":["Kamar asrama","Ujian semester","Perpustakaan"],"type":"vocab","note":"Dipakai saat perkenalan mahasiswa: 私の専攻は工学です."},
+          {"prompt":"すみません、時計はいくらですか","reading":"すみません、とけいはいくらですか","question":"Kapan kata tanya 「いくら」 dipakai (Genki Bab 2)?","answer":"Menanyakan harga ('Berapa harganya?')","distractors":["Menanyakan jam berapa","Menanyakan usia seseorang","Menanyakan jarak"],"type":"vocab","note":"いくつの = berapa buah/usia; いくら = berapa harga."},
+          {"prompt":"週末に映画を見ませんか","reading":"しゅうまつにえいがをみませんか","question":"Nuansa ajakan 「V-ませんか」 (Genki Bab 3)?","answer":"Mengajak dengan sopan ('Maukah menonton film?')","distractors":["Memerintah dengan keras","Menolak ajakan","Melaporkan kejadian"],"type":"grammar","note":"V-ませんか lebih sopan dan memberi ruang penolakan daripada V-ましょう."},
+          {"prompt":"昨日の夜、たくさん勉強しました","reading":"きのうのよる、たくさんべんきょうしました","question":"Apa arti 「たくさん」 (Genki Bab 4)?","answer":"Banyak","distractors":["Sedikit","Kadang-kadang","Sama sekali tidak"],"type":"vocab","note":"Untuk kalimat negatif gunakan あまり〜ません (tidak terlalu)."}
+        ]
+      },
+      {
+        "chapter": 2,
+        "title": "Bab 7–12: Keluarga, Rencana Liburan & Kesehatan",
+        "title_jp": "第7〜12課：家族・冬休み・病気",
+        "summary_id": "Deskripsi fisik (〜ている), kalimat pendek, perbandingan, rencana (〜つもり), dan alasan (〜んです).",
+        "items": [
+          {"prompt":"メアリーさんは髪が長いです","reading":"メアリーさんはかみがながいです","question":"Apa arti kalimat deskripsi ini (Genki Bab 7)?","answer":"Mary berambut panjang","distractors":["Mary memakai topi","Mary memiliki mata biru","Mary tinggi badannya"],"type":"vocab","note":"Struktur: [Orang] は [Bagian tubuh] が [Kata sifat]."},
+          {"prompt":"夏より冬のほうが好きです","reading":"なつよりふゆのほうがすきです","question":"Apa arti perbandingan ini (Genki Bab 10)?","answer":"Saya lebih suka musim dingin daripada musim panas","distractors":["Musim panas lebih dingin dari musim dingin","Saya tidak suka keduanya","Musim dingin dan panas sama saja"],"type":"grammar","note":"A より B のほうが〜 = B lebih ... daripada A."},
+          {"prompt":"頭が痛いんです","reading":"あたまがいたいんです","question":"Fungsi 「〜んです」 pada 「痛いんです」 (Genki Bab 12)?","answer":"Menjelaskan alasan / situasi ('Soalnya kepala saya sakit')","distractors":["Mengucapkan selamat","Mengajak makan","Memuji seseorang"],"type":"grammar","note":"Bentuk kasual + んです sering digunakan saat konsultasi ke dokter."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "marugoto_a1",
+    "title": "Marugoto A1 (Katsudō & Rikai)",
+    "title_jp": "まるごと 日本のことばと文化 入門 A1",
+    "level": 1,
+    "level_label": "Level 1 • Shokyū (A1 / N5)",
+    "jlpt": "N5",
+    "color": "#38bdf8",
+    "description_id": "Kurikulum resmi The Japan Foundation berbasis JF Standard: mengutamakan situasi nyata budaya Jepang, makanan, hobi, dan wisata.",
+    "chapters": [
+      {
+        "chapter": 1,
+        "title": "Topik 1–9: Bahasa, Makanan, Rumah & Liburan",
+        "title_jp": "トピック1〜9：ことば・たべもの・うち・やすみ",
+        "summary_id": "Ungkapan kelas, memesan makanan, hobi, menanyakan jadwal, dan pengalaman liburan.",
+        "items": [
+          {"prompt":"もう一度おねがいします","reading":"もういちどおねがいします","question":"Kapan ungkapan ini diucapkan di kelas (Marugoto)?","answer":"Saat meminta lawan bicara mengulang kalimat sekali lagi","distractors":["Saat meminta izin ke toilet","Saat selesai makan","Saat berpamitan pulang"],"type":"vocab","note":"もういちど = sekali lagi."},
+          {"prompt":"辛いものはちょっと苦手です","reading":"からいものはちょっとにがてです","question":"Apa arti 「苦手 (にがて)」 dalam percakapan sopan?","answer":"Kurang pandai / kurang suka (penolakan halus)","distractors":["Sangat menyukai","Sangat ahli","Sangat murah"],"type":"vocab","note":"Orang Jepang memakai 苦手 agar tidak terdengar kasar seperti 嫌い."},
+          {"prompt":"誕生日にケーキを作りました","reading":"たんじょうびにケーキをつくりました","question":"Apa arti 「誕生日 (たんじょうび)」?","answer":"Hari ulang tahun","distractors":["Hari libur nasional","Akhir pekan","Hari kelulusan"],"type":"vocab","note":"誕生 = kelahiran, 日 = hari."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "basic_kanji_1",
+    "title": "Basic Kanji Book Vol. 1",
+    "title_jp": "基本漢字500 Vol.1",
+    "level": 1,
+    "level_label": "Level 1 • Shokyū (N5 Kanji)",
+    "jlpt": "N5",
+    "color": "#eab308",
+    "description_id": "Buku kanji klasik dengan metode piktograf & komponen radikal (250 kanji pertama): angka, alam, tubuh, arah, sekolah, dan keluarga.",
+    "chapters": [
+      {
+        "chapter": 1,
+        "title": "Piktograf Alam, Angka & Bagian Tubuh",
+        "title_jp": "象形文字：自然・数字・体",
+        "summary_id": "Memahami asal-usul bentuk gambar kanji alam dan bacaan Onyomi vs Kunyomi.",
+        "items": [
+          {"prompt":"火山","reading":"かざん","question":"Bacaan dan arti gabungan kanji 「火 + 山」?","answer":"かざん (Gunung berapi)","distractors":["ひやま (Api hutan)","かわやま (Sungai gunung)","みずやま (Air terjun)"],"type":"kanji","note":"Kombinasi dua kanji memakai bacaan Onyomi: 火(カ) + 山(ザン)."},
+          {"prompt":"人口","reading":"じんこう","question":"Apa arti kata kanji 「人口」?","answer":"Jumlah penduduk / populasi","distractors":["Pintu masuk orang","Mulut manusia","Daftar tamu"],"type":"kanji","note":"Bacaan: じんこう (Onyomi 人 + 口)."},
+          {"prompt":"休む","reading":"やすむ","question":"Apa arti radikal kiri 「亻」 pada kanji 「休」?","answer":"Orang (orang bersandar di pohon 木 = beristirahat)","distractors":["Api","Air","Logam"],"type":"kanji","note":"亻 (ninben) selalu berkaitan dengan aktivitas manusia."},
+          {"prompt":"水曜日","reading":"すいようび","question":"Hari apakah 「水曜日」?","answer":"Hari Rabu","distractors":["Hari Selasa","Hari Kamis","Hari Jumat"],"type":"kanji","note":"日(Minggu) 月(Senin) 火(Selasa) 水(Rabu) 木(Kamis) 金(Jumat) 土(Sabtu)."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "minna_2",
+    "title": "Minna no Nihongo II",
+    "title_jp": "みんなの日本語 初級II",
+    "level": 2,
+    "level_label": "Level 2 • Chūkyū (N4)",
+    "jlpt": "N4",
+    "color": "#3b82f6",
+    "description_id": "Lanjutan Minna no Nihongo (Bab 26–50): bentuk potensial, pasif, kausatif, memberi-menerima lanjutan, pengandaian ば/なら, hingga Keigo dasar.",
+    "chapters": [
+      {
+        "chapter": 1,
+        "title": "Bab 26–33: Bentuk Potensial, Tekad & Perintah",
+        "title_jp": "第26〜33課：可能形・意志形・命令形",
+        "summary_id": "Pola penjelasan 〜んです, kata kerja potensial (話せます), sambil (〜ながら), selesai/menyesal (〜てしまう), dan persiapan (〜ておく).",
+        "items": [
+          {"prompt":"駅まで走って行って、電車に間に合いました","reading":"えきまではしっていって、でんしゃにまにあいました","question":"Apa arti 「間に合う (まにあう)」 (Minna Bab 26)?","answer":"Tepat waktu / sempat (mengejar kereta)","distractors":["Terlambat datang","Salah naik kereta","Tersesat di stasiun"],"type":"vocab","note":"Pasangan umum: 電車に間に合う / 約束に間に合う."},
+          {"prompt":"パスポートをなくしてしまいました","reading":"パスポートをなくしてしまいました","question":"Nuansa pola 「〜てしまいました」 di sini (Minna Bab 29)?","answer":"Penyesalan karena hal buruk terlanjur terjadi (kehilangan paspor)","distractors":["Berhasil menemukan kembali","Sengaja membuang","Akan membeli baru"],"type":"grammar","note":"〜てしまう menyatakan selesai tuntas atau rasa penyesalan."},
+          {"prompt":"会議の前に資料をコピーしておきます","reading":"かいぎのまえにしりょうをコピーしておきます","question":"Arti pola 「〜ておきます」 (Minna Bab 30)?","answer":"Melakukan sesuatu sebagai persiapan terlebih dahulu","distractors":["Lupa melakukan","Menyuruh orang lain melakukan","Mencoba melakukan"],"type":"grammar","note":"ておく dipakai untuk persiapan (準備) atau membiarkan kondisi tetap terjaga."}
+        ]
+      },
+      {
+        "chapter": 2,
+        "title": "Bab 34–42: Pengandaian, Pemberian & Tujuan",
+        "title_jp": "第34〜42課：条件・授受・目的",
+        "summary_id": "Pola perubahan 〜ようになる, pengandaian 〜ば/〜なら, ungkapan terima kasih 〜てあげる/もらう/くれる, dan tujuan 〜ために.",
+        "items": [
+          {"prompt":"毎日練習したので、日本語が話せるようになりました","reading":"まいにちれんしゅうしたので、にほんごがはなせるようになりました","question":"Arti pola 「〜ようになりました」 (Minna Bab 36)?","answer":"Berubah keadaan menjadi bisa (berbicara bahasa Jepang)","distractors":["Berhenti belajar","Terpaksa berbicara","Berpura-pura bisa"],"type":"grammar","note":"〜ようになる menggambarkan perubahan kemampuan atau kebiasaan dari tidak menjadi bisa."},
+          {"prompt":"先生に間違いを直していただきました","reading":"せんせいにまちがいをなおしていただきました","question":"Mengapa memakai 「〜ていただきました」 bukan 「もらいました」 (Minna Bab 41)?","answer":"Bentuk merendah sopan karena menerima kebaikan dari atasan/guru","distractors":["Karena memberi sesuatu kepada murid","Karena berbicara dengan adik","Karena menolak bantuan"],"type":"grammar","note":"いただく adalah bentuk hormat (謙譲語) dari もらう."},
+          {"prompt":"自分の店を持つために貯金しています","reading":"じぶんのみせをもつためにちょきんしています","question":"Arti 「〜ために」 pada kalimat di atas (Minna Bab 42)?","answer":"Demi / untuk tujuan (memiliki toko sendiri)","distractors":["Karena kesalahan sendiri","Setelah toko tutup","Meskipun tidak punya uang"],"type":"grammar","note":"V-辞書形 + ために = demi mencapai tujuan."}
+        ]
+      },
+      {
+        "chapter": 3,
+        "title": "Bab 43–50: Pasif, Kausatif & Keigo (Bahasa Hormat)",
+        "title_jp": "第43〜50課：受身・使役・敬語",
+        "summary_id": "Kalimat pasif (〜られる), menyuruh/mengizinkan (〜させる), dugaan 〜はずです, serta Sonkeigo & Kenjōgo.",
+        "items": [
+          {"prompt":"部長にレポートを褒められました","reading":"ぶちょうにレポートをほめられました","question":"Pola kalimat apakah 「褒められました」 (Minna Bab 37)?","answer":"Kalimat Pasif ('Dipuji oleh kepala bagian')","distractors":["Kalimat Kausatif ('Menyuruh')","Kalimat Potensial ('Bisa memuji')","Kalimat Larangan"],"type":"grammar","note":"Kelompok 2: 褒める → 褒められる (dipuji)."},
+          {"prompt":"社長はもうお帰りになりました","reading":"しゃちょうはもうおかえりになりました","question":"Jenis Keigo apakah 「お + V-ます stem + になる」 (Minna Bab 49)?","answer":"Sonkeigo (meninggikan tindakan atasan/tamu)","distractors":["Kenjōgo (merendahkan diri sendiri)","Bahasa kasual antar teman","Bahasa perintah kasar"],"type":"grammar","note":"お帰りになりました = sudah pulang (hormat untuk subjek lain)."},
+          {"prompt":"私が荷物をお持ちしましょうか","reading":"わたしがにもつをおもちしましょうか","question":"Jenis Keigo apakah 「お + V-ます stem + する」 (Minna Bab 50)?","answer":"Kenjōgo (merendahkan tindakan sendiri untuk melayani lawan)","distractors":["Sonkeigo (memerintah lawan)","Kalimat pasif","Kalimat pengandaian"],"type":"grammar","note":"お持ちします = saya bantu bawakan (tindakan pembicara)."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "genki_2",
+    "title": "Genki II (3rd Ed.)",
+    "title_jp": "初級日本語 げんき II",
+    "level": 2,
+    "level_label": "Level 2 • Chūkyū (N4)",
+    "jlpt": "N4",
+    "color": "#6366f1",
+    "description_id": "Lanjutan seri Genki (Bab 13–23): percakapan kerja paruh waktu, kata kerja transitif-intransitif, kata sifat kejelasan, hingga Keigo profesional.",
+    "chapters": [
+      {
+        "chapter": 1,
+        "title": "Bab 13–23: Kerja, Kemungkinan, Pasif & Keigo",
+        "title_jp": "第13〜23課：アルバイト・敬語・受身使役",
+        "summary_id": "Mencoba (〜てみる), mudah/sulit (〜やすい/にくい), gosip (〜そうです), dan penyesalan (〜ばよかった).",
+        "items": [
+          {"prompt":"このパソコンは使いやすいです","reading":"このパソコンはつかいやすいです","question":"Arti akhiran 「V-ます stem + やすい」 (Genki Bab 20)?","answer":"Mudah untuk (digunakan)","distractors":["Sulit untuk digunakan","Terlalu sering digunakan","Ingin digunakan"],"type":"grammar","note":"Lawan katanya: V-にくい (sulit untuk dilakukan)."},
+          {"prompt":"もっと勉強すればよかったと思います","reading":"もっとべんきょうすればよかったとおもいます","question":"Perasaan apa yang diungkapkan 「〜ばよかった」 (Genki Bab 18)?","answer":"Penyesalan ('Seharusnya dulu saya belajar lebih giat')","distractors":["Rasa lega karena berhasil","Rencana masa depan","Ajakan bersama"],"type":"grammar","note":"〜ばよかった = andai saja / seharusnya dulu..."},
+          {"prompt":"課長に新しい仕事を任されました","reading":"かちょうにあたらしいしごとをまかされました","question":"Apa arti kata kerja 「任せる (まかせる)」?","answer":"Mempercayakan / menyerahkan tugas","distractors":["Menolak tugas","Membatalkan kontrak","Mengundurkan diri"],"type":"vocab","note":"任されました (pasif) = dipercayakan tugas."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "basic_kanji_2",
+    "title": "Basic Kanji Book Vol. 2",
+    "title_jp": "基本漢字500 Vol.2",
+    "level": 2,
+    "level_label": "Level 2 • Chūkyū (N4 Kanji)",
+    "jlpt": "N4",
+    "color": "#06b6d4",
+    "description_id": "250 kanji berikutnya untuk tingkat menengah awal: transportasi, industri, emosi, berita, dan kehidupan masyarakat Jepang.",
+    "chapters": [
+      {
+        "chapter": 1,
+        "title": "Kanji Transportasi, Masyarakat & Pekerjaan",
+        "title_jp": "交通・社会・仕事の漢字",
+        "summary_id": "Kombinasi kanji Jukugo level N4 yang paling sering muncul di papan petunjuk Jepang.",
+        "items": [
+          {"prompt":"運転手","reading":"うんてんしゅ","question":"Siapakah 「運転手」?","answer":"Sopir / pengemudi","distractors":["Pramugari","Masinis saja","Penumpang"],"type":"kanji","note":"運転 = mengemudi, 手 = orang yang ahli melakukan."},
+          {"prompt":"経験","reading":"けいけん","question":"Apa arti kata kanji 「経験」?","answer":"Pengalaman","distractors":["Percobaan kimia","Peringatan","Rencana kerja"],"type":"kanji","note":"Contoh: 日本で働いた経験があります."},
+          {"prompt":"図書館","reading":"としょかん","question":"Tempat apakah 「図書館」?","answer":"Perpustakaan","distractors":["Museum seni","Gedung olahraga","Stasiun utama"],"type":"kanji","note":"Akiran 館 (かん) dipakai untuk gedung fasilitas publik/budaya."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tobira",
+    "title": "Tobira: Gateway to Advanced Japanese",
+    "title_jp": "上級へのとびら",
+    "level": 3,
+    "level_label": "Level 3 • Jōkyū (N3–N2)",
+    "jlpt": "N3",
+    "color": "#ef4444",
+    "description_id": "Jembatan utama menuju bahasa Jepang tingkat lanjut: membaca artikel budaya, geografi, teknologi, dan menguasai tata bahasa tulisan akademis.",
+    "chapters": [
+      {
+        "chapter": 1,
+        "title": "Struktur Esai, Berita & Argumen Lanjutan",
+        "title_jp": "読解・表現・上級文法",
+        "summary_id": "Pola kalimat penghubung logis, definisi (〜という), pengecualian (〜わけではない), dan sebab-akibat formal (〜によって / 〜ことから).",
+        "items": [
+          {"prompt":"高いからといって、必ずしも良いとは限らない","reading":"たかいからといって、かならずしもよいとはかぎらない","question":"Arti pola 「〜とは限らない」 (Tobira)?","answer":"Belum tentu / tidak selalu begitu","distractors":["Sudah pasti demikian","Sama sekali dilarang","Karena sangat mahal"],"type":"grammar","note":"Sering dipasangkan dengan kata 必ずしも (tidak selalu)."},
+          {"prompt":"インターネットによって生活が大きく変わった","reading":"インターネットによってせいかつがおおきくかわった","question":"Fungsi 「〜によって」 pada kalimat di atas?","answer":"Menyatakan penyebab / sarana ('Berkat/oleh internet...')","distractors":["Menyatakan perbandingan waktu","Menyatakan ketakutan","Menyatakan larangan"],"type":"grammar","note":"〜によって memiliki 3 makna: penyebab, sarana/cara, dan 'tergantung pada'."},
+          {"prompt":"日本は伝統と最新技術が共存している","reading":"にほんはでんとうとさいしんぎじゅつがきょうぞんしている","question":"Apa arti kata kanji 「共存 (きょうぞん)」?","answer":"Hidup berdampingan / koeksistensi","distractors":["Saling bersaing keras","Punah bersama","Terpisah jauh"],"type":"vocab","note":"共 (bersama) + 存 (ada/bertahan)."},
+          {"prompt":"忙しいとはいえ、健康には気をつけるべきだ","reading":"いそがしいとはいえ、けんこうにはきをつけるべきだ","question":"Arti pola 「〜とはいえ」 (Level 3)?","answer":"Meskipun diakui demikian ('Meskipun sibuk...')","distractors":["Karena tidak sibuk","Setelah selesai bekerja","Agar menjadi sibuk"],"type":"grammar","note":"Pola formal setara dengan 〜と言っても / 〜けれども."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shinkanzen_n3n2",
+    "title": "Shin Kanzen Master N3–N2",
+    "title_jp": "新完全マスター 文法・語彙 N3〜N2",
+    "level": 3,
+    "level_label": "Level 3 • Jōkyū (JLPT N3–N2)",
+    "jlpt": "N3",
+    "color": "#a855f7",
+    "description_id": "Latihan intensif tingkat mahir bergaya persiapan JLPT N3–N2: membedakan nuansa sinonim tata bahasa formal, idiom, dan kata kerja majemuk.",
+    "chapters": [
+      {
+        "chapter": 1,
+        "title": "Nuansa Tata Bahasa Formal & Sinonim JLPT",
+        "title_jp": "類義表現・重要文型マスター",
+        "summary_id": "Pola krusial ujian JLPT: 〜おかげで vs 〜せいで, 〜うちに, 〜につれて, 〜に違いない, dan 〜ざるを得ない.",
+        "items": [
+          {"prompt":"先生のおかげで、試験に合格できました","reading":"せんせいのおかげで、しけんにごうかくできました","question":"Perbedaan 「〜おかげで」 dengan 「〜せいで」?","answer":"おかげで untuk hasil positif ('berkat'); せいで untuk hasil negatif ('gara-gara')","distractors":["Keduanya hanya untuk hal buruk","おかげで lebih kasar","せいで hanya untuk cuaca"],"type":"grammar","note":"Kesalahan klasik JLPT: jangan pakai おかげで untuk bencana/keterlambatan."},
+          {"prompt":"冷めないうちに、どうぞ召し上がってください","reading":"さめないうちに、どうぞめしあがってください","question":"Arti pola 「〜うちに」 di sini?","answer":"Selagi (belum dingin — sebelum kondisi berubah)","distractors":["Setelah benar-benar dingin","Karena sudah dingin","Meskipun dingin"],"type":"grammar","note":"〜ないうちに = selagi belum...; 召上がる adalah Sonkeigo dari 食べる/飲む."},
+          {"prompt":"締め切りが迫っているので、徹夜せざるを得ない","reading":"しめきりがせまっているので、てつやせざるをえない","question":"Arti pola N2 「〜ざるを得ない」?","answer":"Mau tidak mau harus (begadang)","distractors":["Tidak mungkin bisa begadang","Tidak perlu melakukan","Berpura-pura tidur"],"type":"grammar","note":"V-ない stem + ざるを得ない (dengan pengecualian する → せざるを得ない)."},
+          {"prompt":"彼は十年も日本に住んでいるから、詳しいに違いない","reading":"かれはじゅうねんもにほんにすんでいるから、くわしいにちがいない","question":"Arti pola 「〜に違いない」?","answer":"Pasti demikian / tidak diragukan lagi","distractors":["Mustahil terjadi","Mungkin berbeda","Belum pernah tahu"],"type":"grammar","note":"Menyatakan keyakinan kuat pembicara berdasarkan bukti."}
+        ]
+      }
+    ]
+  }
+]

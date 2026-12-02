@@ -1,0 +1,762 @@
+[
+  {
+    "pattern": "〜は〜です",
+    "meaning": "X is Y",
+    "meaning_id": "X adalah Y",
+    "level": 1,
+    "jlpt": "N5",
+    "example": "私は学生です",
+    "example_reading": "わたしはがくせいです",
+    "example_en": "I am a student"
+  },
+  {
+    "pattern": "〜じゃありません",
+    "meaning": "X is not Y",
+    "meaning_id": "X bukan Y",
+    "level": 1,
+    "jlpt": "N5",
+    "example": "猫じゃありません",
+    "example_reading": "ねこじゃありません",
+    "example_en": "It is not a cat"
+  },
+  {
+    "pattern": "〜が好きです",
+    "meaning": "like X",
+    "meaning_id": "suka X",
+    "level": 1,
+    "jlpt": "N5",
+    "example": "音楽が好きです",
+    "example_reading": "おんがくがすきです",
+    "example_en": "I like music"
+  },
+  {
+    "pattern": "〜がほしい",
+    "meaning": "want X",
+    "meaning_id": "ingin X",
+    "level": 2,
+    "jlpt": "N5",
+    "example": "水がほしい",
+    "example_reading": "みずがほしい",
+    "example_en": "I want water"
+  },
+  {
+    "pattern": "〜を〜ます",
+    "meaning": "do X (polite)",
+    "meaning_id": "melakukan X (sopan)",
+    "level": 1,
+    "jlpt": "N5",
+    "example": "本を読みます",
+    "example_reading": "ほんをよみます",
+    "example_en": "I read a book"
+  },
+  {
+    "pattern": "〜に行きます",
+    "meaning": "go to X",
+    "meaning_id": "pergi ke X",
+    "level": 1,
+    "jlpt": "N5",
+    "example": "学校に行きます",
+    "example_reading": "がっこうにいきます",
+    "example_en": "I go to school"
+  },
+  {
+    "pattern": "〜で〜ます",
+    "meaning": "do at/by X",
+    "meaning_id": "di/dengan X",
+    "level": 2,
+    "jlpt": "N5",
+    "example": "電車で行きます",
+    "example_reading": "でんしゃでいきます",
+    "example_en": "I go by train"
+  },
+  {
+    "pattern": "〜から〜まで",
+    "meaning": "from X to Y",
+    "meaning_id": "dari X sampai Y",
+    "level": 2,
+    "jlpt": "N5",
+    "example": "9時から5時まで",
+    "example_reading": "くじからごじまで",
+    "example_en": "from 9 to 5"
+  },
+  {
+    "pattern": "〜たい",
+    "meaning": "want to do X",
+    "meaning_id": "ingin melakukan X",
+    "level": 2,
+    "jlpt": "N5",
+    "example": "食べたい",
+    "example_reading": "たべたい",
+    "example_en": "I want to eat"
+  },
+  {
+    "pattern": "〜ている",
+    "meaning": "doing X (progressive)",
+    "meaning_id": "sedang X",
+    "level": 2,
+    "jlpt": "N5",
+    "example": "食べている",
+    "example_reading": "たべている",
+    "example_en": "I am eating"
+  },
+  {
+    "pattern": "〜た (past)",
+    "meaning": "did X",
+    "meaning_id": "telah X",
+    "level": 2,
+    "jlpt": "N5",
+    "example": "食べた",
+    "example_reading": "たべた",
+    "example_en": "I ate"
+  },
+  {
+    "pattern": "〜ない (negative)",
+    "meaning": "not do X",
+    "meaning_id": "tidak X",
+    "level": 2,
+    "jlpt": "N5",
+    "example": "食べない",
+    "example_reading": "たべない",
+    "example_en": "I don't eat"
+  },
+  {
+    "pattern": "〜てください",
+    "meaning": "please do X",
+    "meaning_id": "tolong X",
+    "level": 1,
+    "jlpt": "N5",
+    "example": "見てください",
+    "example_reading": "みてください",
+    "example_en": "please look"
+  },
+  {
+    "pattern": "〜てもいいですか",
+    "meaning": "may I do X?",
+    "meaning_id": "bolehkah X?",
+    "level": 2,
+    "jlpt": "N5",
+    "example": "写真を撮ってもいいですか",
+    "example_reading": "しゃしんをとってもいいですか",
+    "example_en": "May I take a photo?"
+  },
+  {
+    "pattern": "〜てはいけません",
+    "meaning": "must not do X",
+    "meaning_id": "tidak boleh X",
+    "level": 2,
+    "jlpt": "N5",
+    "example": "走ってはいけません",
+    "example_reading": "はしってはいけません",
+    "example_en": "You must not run"
+  },
+  {
+    "pattern": "〜なければなりません",
+    "meaning": "must do X",
+    "meaning_id": "harus X",
+    "level": 3,
+    "jlpt": "N5",
+    "example": "勉強しなければなりません",
+    "example_reading": "べんきょうしなければなりません",
+    "example_en": "I must study"
+  },
+  {
+    "pattern": "〜ことができる",
+    "meaning": "can do X",
+    "meaning_id": "bisa X",
+    "level": 3,
+    "jlpt": "N5",
+    "example": "泳ぐことができる",
+    "example_reading": "およぐことができる",
+    "example_en": "I can swim"
+  },
+  {
+    "pattern": "〜のほうが",
+    "meaning": "X is more",
+    "meaning_id": "X lebih",
+    "level": 3,
+    "jlpt": "N5",
+    "example": "犬のほうが好き",
+    "example_reading": "いぬのほうがすき",
+    "example_en": "I prefer dogs"
+  },
+  {
+    "pattern": "〜より",
+    "meaning": "more than X",
+    "meaning_id": "daripada X",
+    "level": 3,
+    "jlpt": "N5",
+    "example": "猫より犬",
+    "example_reading": "ねこよりいぬ",
+    "example_en": "dogs more than cats"
+  },
+  {
+    "pattern": "〜と思います",
+    "meaning": "I think X",
+    "meaning_id": "saya pikir X",
+    "level": 3,
+    "jlpt": "N5",
+    "example": "面白いと思います",
+    "example_reading": "おもしろいとおもいます",
+    "example_en": "I think it's interesting"
+  },
+  {
+    "pattern": "〜つもりです",
+    "meaning": "intend to X",
+    "meaning_id": "berencana X",
+    "level": 3,
+    "jlpt": "N5",
+    "example": "行くつもりです",
+    "example_reading": "いくつもりです",
+    "example_en": "I intend to go"
+  },
+  {
+    "pattern": "〜たことがある",
+    "meaning": "have done X",
+    "meaning_id": "pernah X",
+    "level": 3,
+    "jlpt": "N5",
+    "example": "日本に行ったことがある",
+    "example_reading": "にほんにいったことがある",
+    "example_en": "I have been to Japan"
+  },
+  {
+    "pattern": "〜たり〜たりする",
+    "meaning": "do things like X and Y",
+    "meaning_id": "melakukan X dan Y",
+    "level": 3,
+    "jlpt": "N5",
+    "example": "歌ったり踊ったりする",
+    "example_reading": "うたったりおどったりする",
+    "example_en": "sing, dance, etc."
+  },
+  {
+    "pattern": "〜とき",
+    "meaning": "when X",
+    "meaning_id": "ketika X",
+    "level": 3,
+    "jlpt": "N5",
+    "example": "子供のとき",
+    "example_reading": "こどものとき",
+    "example_en": "when I was a child"
+  },
+  {
+    "pattern": "〜前に",
+    "meaning": "before X",
+    "meaning_id": "sebelum X",
+    "level": 3,
+    "jlpt": "N5",
+    "example": "食べる前に",
+    "example_reading": "たべるまえに",
+    "example_en": "before eating"
+  },
+  {
+    "pattern": "〜あとで",
+    "meaning": "after X",
+    "meaning_id": "setelah X",
+    "level": 3,
+    "jlpt": "N5",
+    "example": "食べたあとで",
+    "example_reading": "たべたあとで",
+    "example_en": "after eating"
+  },
+  {
+    "pattern": "〜ながら",
+    "meaning": "while doing X",
+    "meaning_id": "sambil X",
+    "level": 3,
+    "jlpt": "N4",
+    "example": "音楽を聞きながら勉強する",
+    "example_reading": "おんがくをききながらべんきょうする",
+    "example_en": "study while listening to music"
+  },
+  {
+    "pattern": "〜ようにする",
+    "meaning": "try to do X",
+    "meaning_id": "berusaha X",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "早く寝るようにする",
+    "example_reading": "はやくねるようにする",
+    "example_en": "try to sleep early"
+  },
+  {
+    "pattern": "〜ようになる",
+    "meaning": "come to do X",
+    "meaning_id": "menjadi bisa X",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "日本語が話せるようになった",
+    "example_reading": "にほんごがはなせるようになった",
+    "example_en": "I became able to speak Japanese"
+  },
+  {
+    "pattern": "〜そうです (looks)",
+    "meaning": "looks like X",
+    "meaning_id": "kelihatannya X",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "おいしそうです",
+    "example_reading": "おいしそうです",
+    "example_en": "It looks delicious"
+  },
+  {
+    "pattern": "〜そうです (hearsay)",
+    "meaning": "I heard X",
+    "meaning_id": "katanya X",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "明日雨が降るそうです",
+    "example_reading": "あしたあめがふるそうです",
+    "example_en": "I heard it will rain tomorrow"
+  },
+  {
+    "pattern": "〜かもしれない",
+    "meaning": "might X",
+    "meaning_id": "mungkin X",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "遅れるかもしれない",
+    "example_reading": "おくれるかもしれない",
+    "example_en": "I might be late"
+  },
+  {
+    "pattern": "〜はずです",
+    "meaning": "should/expected X",
+    "meaning_id": "seharusnya X",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "もう届くはずです",
+    "example_reading": "もうとどくはずです",
+    "example_en": "It should arrive by now"
+  },
+  {
+    "pattern": "〜てあげる",
+    "meaning": "do X for someone",
+    "meaning_id": "melakukan X untuk orang lain",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "教えてあげる",
+    "example_reading": "おしえてあげる",
+    "example_en": "I'll teach you"
+  },
+  {
+    "pattern": "〜てもらう",
+    "meaning": "have someone do X",
+    "meaning_id": "minta tolong X",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "手伝ってもらう",
+    "example_reading": "てつだってもらう",
+    "example_en": "have someone help me"
+  },
+  {
+    "pattern": "〜てくれる",
+    "meaning": "someone does X for me",
+    "meaning_id": "seseorang X untuk saya",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "友達が教えてくれた",
+    "example_reading": "ともだちがおしえてくれた",
+    "example_en": "My friend taught me"
+  },
+  {
+    "pattern": "〜受身 (passive)",
+    "meaning": "X is done to me",
+    "meaning_id": "X dilakukan pada saya",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "先生に褒められた",
+    "example_reading": "せんせいにほめられた",
+    "example_en": "I was praised by the teacher"
+  },
+  {
+    "pattern": "〜使役 (causative)",
+    "meaning": "make/let do X",
+    "meaning_id": "membuat/membiarkan X",
+    "level": 5,
+    "jlpt": "N4",
+    "example": "子供を遊ばせる",
+    "example_reading": "こどもをあそばせる",
+    "example_en": "Let the children play"
+  },
+  {
+    "pattern": "〜ば/〜たら",
+    "meaning": "if X then Y",
+    "meaning_id": "jika X maka Y",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "安ければ買います",
+    "example_reading": "やすければかいます",
+    "example_en": "If it's cheap, I'll buy it"
+  },
+  {
+    "pattern": "〜ても",
+    "meaning": "even if X",
+    "meaning_id": "meskipun X",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "雨が降っても行きます",
+    "example_reading": "あめがふってもいきます",
+    "example_en": "Even if it rains, I'll go"
+  },
+  {
+    "pattern": "〜のに",
+    "meaning": "despite X",
+    "meaning_id": "padahal X",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "約束したのに来なかった",
+    "example_reading": "やくそくしたのにこなかった",
+    "example_en": "Despite promising, they didn't come"
+  },
+  {
+    "pattern": "〜ために",
+    "meaning": "in order to X",
+    "meaning_id": "untuk X",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "日本語を学ぶために",
+    "example_reading": "にほんごをまなぶために",
+    "example_en": "in order to learn Japanese"
+  },
+  {
+    "pattern": "〜てしまう",
+    "meaning": "end up doing X",
+    "meaning_id": "terlanjur X",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "食べてしまった",
+    "example_reading": "たべてしまった",
+    "example_en": "I ended up eating it all"
+  },
+  {
+    "pattern": "〜ておく",
+    "meaning": "do X in advance",
+    "meaning_id": "X terlebih dahulu",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "予約しておく",
+    "example_reading": "よやくしておく",
+    "example_en": "make a reservation in advance"
+  },
+  {
+    "pattern": "〜てみる",
+    "meaning": "try doing X",
+    "meaning_id": "coba X",
+    "level": 3,
+    "jlpt": "N4",
+    "example": "食べてみる",
+    "example_reading": "たべてみる",
+    "example_en": "try eating it"
+  },
+  {
+    "pattern": "〜にくい",
+    "meaning": "hard to X",
+    "meaning_id": "sulit X",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "読みにくい",
+    "example_reading": "よみにくい",
+    "example_en": "hard to read"
+  },
+  {
+    "pattern": "〜やすい",
+    "meaning": "easy to X",
+    "meaning_id": "mudah X",
+    "level": 4,
+    "jlpt": "N4",
+    "example": "分かりやすい",
+    "example_reading": "わかりやすい",
+    "example_en": "easy to understand"
+  },
+  {
+    "pattern": "〜すぎる",
+    "meaning": "too much X",
+    "meaning_id": "terlalu X",
+    "level": 3,
+    "jlpt": "N4",
+    "example": "食べすぎた",
+    "example_reading": "たべすぎた",
+    "example_en": "I ate too much"
+  },
+  {
+    "pattern": "〜ないで",
+    "meaning": "without doing X",
+    "meaning_id": "tanpa X",
+    "level": 3,
+    "jlpt": "N4",
+    "example": "朝ごはんを食べないで",
+    "example_reading": "あさごはんをたべないで",
+    "example_en": "without eating breakfast"
+  },
+  {
+    "pattern": "〜らしい",
+    "meaning": "seems like X",
+    "meaning_id": "sepertinya X",
+    "level": 5,
+    "jlpt": "N4",
+    "example": "彼は学生らしい",
+    "example_reading": "かれはがくせいらしい",
+    "example_en": "He seems to be a student"
+  },
+  {
+    "pattern": "〜やすい / 〜にくい",
+    "meaning": "easy to do / hard to do",
+    "meaning_id": "mudah untuk... / sulit untuk...",
+    "level": 1,
+    "jlpt": "N4",
+    "example": "このペンは書きやすいです。",
+    "example_reading": "このペンはかきやすいです。",
+    "example_en": "This pen is easy to write with."
+  },
+  {
+    "pattern": "〜わけにはいかない",
+    "meaning": "cannot afford to / impossible due to social/moral reasons",
+    "meaning_id": "tidak mungkin / tidak bisa begitu saja (alasan moral/tanggung jawab)",
+    "level": 2,
+    "jlpt": "N3",
+    "example": "大事な試験があるから、休むわけにはいかない。",
+    "example_reading": "だいじなしけんがあるから、やすむわけにはいかない。",
+    "example_en": "Because there is an important exam, I cannot afford to take a day off."
+  },
+  {
+    "pattern": "〜に対して",
+    "meaning": "in contrast to / towards",
+    "meaning_id": "berlawanan dengan... / terhadap...",
+    "level": 2,
+    "jlpt": "N3",
+    "example": "兄が活発なのに対して、弟は物静かだ。",
+    "example_reading": "あにがかっぱつなのに対して、おとうとはものしずかだ。",
+    "example_en": "In contrast to my active older brother, my younger brother is quiet."
+  },
+  {
+    "pattern": "〜に基づいて",
+    "meaning": "based on / on the basis of",
+    "meaning_id": "berdasarkan pada (data, fakta, hukum)",
+    "level": 2,
+    "jlpt": "N3",
+    "example": "アンケートの結果に基づいて新しいサービスを開発する。",
+    "example_reading": "アンケートのけっかにもとづいてあたらしいサービスをかいはつする。",
+    "example_en": "Develop new services based on the survey results."
+  },
+  {
+    "pattern": "〜を中心として",
+    "meaning": "centered around / primarily focusing on",
+    "meaning_id": "berpusat pada... / fokus utamanya adalah...",
+    "level": 2,
+    "jlpt": "N3",
+    "example": "若者を中心としてSNSが急速に普及している。",
+    "example_reading": "わかものをちゅうしんとしてエスエヌエスがきゅうそくにふきゅうしている。",
+    "example_en": "SNS is rapidly spreading, primarily centered around young people."
+  },
+  {
+    "pattern": "〜に違いない",
+    "meaning": "must be / without doubt",
+    "meaning_id": "pasti / tidak diragukan lagi",
+    "level": 2,
+    "jlpt": "N3",
+    "example": "明かりがついているから、彼は家にいるに違いない。",
+    "example_reading": "あかりがついているから、かれはいえにいるにちがいない。",
+    "example_en": "The lights are on, so he must be at home without a doubt."
+  },
+  {
+    "pattern": "〜恐れがある",
+    "meaning": "there is a risk/fear that",
+    "meaning_id": "dikhawatirkan / ada bahaya bahwa...",
+    "level": 2,
+    "jlpt": "N3",
+    "example": "大雨で川が氾濫する恐れがある。",
+    "example_reading": "おおあめでかわがはんらんするおそれがある。",
+    "example_en": "There is a risk that the river will flood due to heavy rain."
+  },
+  {
+    "pattern": "〜にかけては",
+    "meaning": "when it comes to / regarding skill in",
+    "meaning_id": "kalau bicara soal keahlian dalam hal...",
+    "level": 2,
+    "jlpt": "N3",
+    "example": "プログラミングの速さにかけては誰にも負けない。",
+    "example_reading": "プログラミングのはやさにかけてはだれにもまけない。",
+    "example_en": "When it comes to coding speed, I lose to no one."
+  },
+  {
+    "pattern": "〜たびに",
+    "meaning": "every time / whenever",
+    "meaning_id": "setiap kali (selalu menghasilkan hal yang sama)",
+    "level": 2,
+    "jlpt": "N3",
+    "example": "この曲を聴くたびに、故郷を思い出す。",
+    "example_reading": "このきょくをきくたびに、こきょうをおもいだす。",
+    "example_en": "Every time I listen to this song, I remember my hometown."
+  },
+  {
+    "pattern": "〜最中に",
+    "meaning": "in the middle of doing",
+    "meaning_id": "tepat di tengah-tengah sedang melakukan...",
+    "level": 2,
+    "jlpt": "N3",
+    "example": "大事な会議の最中にスマホが鳴ってしまった。",
+    "example_reading": "だいじなかいぎのさいちゅうにスマホがなってしまった。",
+    "example_en": "My smartphone rang right in the middle of an important meeting."
+  },
+  {
+    "pattern": "〜ざるを得ない",
+    "meaning": "have no choice but to",
+    "meaning_id": "terpaksa / mau tidak mau harus melakukan",
+    "level": 3,
+    "jlpt": "N2",
+    "example": "証拠が揃っている以上、事実を認めざるを得ない。",
+    "example_reading": "しょうこがそろっているいじょう、じじつをみとめざるをえない。",
+    "example_en": "Since all the evidence is present, I have no choice but to admit the truth."
+  },
+  {
+    "pattern": "〜をめぐって",
+    "meaning": "concerning / surrounding a dispute or debate",
+    "meaning_id": "seputar perdebatan / menyangkut perselisihan",
+    "level": 3,
+    "jlpt": "N2",
+    "example": "新しい方針をめぐって激しい議論が行われた。",
+    "example_reading": "あたらしいほうしんをめぐってはげしいぎろんがおこなわれた。",
+    "example_en": "A fierce debate was conducted concerning the new policy."
+  },
+  {
+    "pattern": "〜かねる",
+    "meaning": "cannot do / unable to do politely",
+    "meaning_id": "sulit / tidak dapat kami penuhi (penolakan sopan bisnis)",
+    "level": 3,
+    "jlpt": "N2",
+    "example": "申し訳ございませんが、そのご要望には応じかねます。",
+    "example_reading": "もうしわけございませんが、そのごようぼうにはおうじかねます。",
+    "example_en": "We are deeply sorry, but we are unable to comply with that request."
+  },
+  {
+    "pattern": "〜に限り",
+    "meaning": "limited to / only for",
+    "meaning_id": "khusus terbatas hanya untuk...",
+    "level": 3,
+    "jlpt": "N2",
+    "example": "本日ご来店のお客様に限り、全品20%引きといたします。",
+    "example_reading": "ほんじつごらいてんのおきゃくさまにかぎり、ぜんぴん20パーセントびきといたします。",
+    "example_en": "Only for customers visiting today, all items will be 20% off."
+  },
+  {
+    "pattern": "〜にほかならない",
+    "meaning": "nothing other than / none other than",
+    "meaning_id": "tidak lain dan tidak bukan adalah karena...",
+    "level": 3,
+    "jlpt": "N2",
+    "example": "プロジェクトが成功したのは、全員の努力にほかならない。",
+    "example_reading": "プロジェクトがせいこうしたのは、ぜんいんのどりょくにほかならない。",
+    "example_en": "The success of the project is none other than the result of everyone's effort."
+  },
+  {
+    "pattern": "〜に伴って",
+    "meaning": "as ... changes / along with",
+    "meaning_id": "seiring dengan / bersamaan dengan perubahan...",
+    "level": 3,
+    "jlpt": "N2",
+    "example": "時代の変化に伴って、働き方も多様化している。",
+    "example_reading": "じだいのへんかにともなって、はたらきかたもたようかしている。",
+    "example_en": "Along with changes in the era, working styles are also diversifying."
+  },
+  {
+    "pattern": "〜に沿って",
+    "meaning": "along / in line with guidelines",
+    "meaning_id": "sesuai dengan / berpedoman pada garis panduan",
+    "level": 3,
+    "jlpt": "N2",
+    "example": "計画書に沿って業務を進めてください。",
+    "example_reading": "けいかくしょにそってぎょうむをすすめてください。",
+    "example_en": "Please advance operations in line with the project plan."
+  },
+  {
+    "pattern": "〜を皮切りに",
+    "meaning": "starting with / beginning with",
+    "meaning_id": "diawali dengan / bermula dari...",
+    "level": 3,
+    "jlpt": "N2",
+    "example": "東京公演を皮切りに、全国ツアーがスタートした。",
+    "example_reading": "とうきょうこうえんをかわきりに、ぜんこくツアーがスタートした。",
+    "example_en": "Starting with the Tokyo concert, the nationwide tour kicked off."
+  },
+  {
+    "pattern": "〜を余儀なくされる",
+    "meaning": "be forced to / be compelled to",
+    "meaning_id": "terpaksa harus (karena situasi tak terhindarkan)",
+    "level": 3,
+    "jlpt": "N1",
+    "example": "台風の影響でイベントの中止を余儀なくされた。",
+    "example_reading": "たいふうのえいきょうでイベントのちゅうしをよぎなくされた。",
+    "example_en": "We were forced to cancel the event due to the typhoon."
+  },
+  {
+    "pattern": "〜極まりない / 〜極まる",
+    "meaning": "extremely / completely lacking / scandalous",
+    "meaning_id": "sangat amat / sungguh keterlaluan (emosi kuat)",
+    "level": 3,
+    "jlpt": "N1",
+    "example": "そのような無責任な態度は不愉快極まりない。",
+    "example_reading": "そのようなむせきにんなたいどはふゆかいきわまりない。",
+    "example_en": "Such an irresponsible attitude is extremely unpleasant."
+  },
+  {
+    "pattern": "〜といったらない",
+    "meaning": "indescribably / words cannot describe",
+    "meaning_id": "luar biasa tak terkatakan (sangat tak terlukiskan)",
+    "level": 3,
+    "jlpt": "N1",
+    "example": "合格の知らせを聞いたときの嬉しさといったらない。",
+    "example_reading": "ごうかくのしらせをきいたときのうれしさといったらない。",
+    "example_en": "Words cannot describe the joy when hearing news of passing."
+  },
+  {
+    "pattern": "〜ならではの",
+    "meaning": "uniquely possible for / only possible thanks to",
+    "meaning_id": "ciri khas istimewa yang hanya bisa dimiliki oleh...",
+    "level": 3,
+    "jlpt": "N1",
+    "example": "京都ならではの伝統的な風景に感動した。",
+    "example_reading": "きょうとならではのでんとうてきなふうけいにかんどうした。",
+    "example_en": "I was moved by the traditional scenery uniquely characteristic of Kyoto."
+  },
+  {
+    "pattern": "〜まみれ",
+    "meaning": "covered completely with something undesirable (mud, blood, dust)",
+    "meaning_id": "berlumuran / belepotan seluruhnya dengan (lumpur, darah, hutang)",
+    "level": 3,
+    "jlpt": "N1",
+    "example": "泥まみれになりながらサッカーを続けた。",
+    "example_reading": "どろまみれになりながらサッカーをつづけた。",
+    "example_en": "We kept playing soccer while covered entirely in mud."
+  },
+  {
+    "pattern": "〜ずくめ",
+    "meaning": "entirely full of / nothing but",
+    "meaning_id": "serba / penuh dengan (kebaikan, pakaian hitam, kebahagiaan)",
+    "level": 3,
+    "jlpt": "N1",
+    "example": "今年は良いことずくめの素晴らしい一年だった。",
+    "example_reading": "ことしはよいことずくめのすばらしいいちねんだった。",
+    "example_en": "This year was a wonderful year filled entirely with good things."
+  },
+  {
+    "pattern": "〜や否や",
+    "meaning": "the moment that / as soon as",
+    "meaning_id": "begitu... seketika langsung...",
+    "level": 3,
+    "jlpt": "N1",
+    "example": "ベルが鳴るや否や、生徒たちは教室から飛び出した。",
+    "example_reading": "ベルがなるやいなや、せいとたちはきょうしつからとびだした。",
+    "example_en": "The moment the bell rang, the students rushed out of the classroom."
+  },
+  {
+    "pattern": "〜がてら",
+    "meaning": "while doing ... at the same time",
+    "meaning_id": "sambil / sekalian mengerjakan tujuan lain",
+    "level": 3,
+    "jlpt": "N1",
+    "example": "散歩がてら、駅前のコンビニでパンを買ってきた。",
+    "example_reading": "さんぽがてら、えきまえのコンビニでパンをかってきた。",
+    "example_en": "While out for a walk, I bought some bread at the convenience store in front of the station."
+  }
+]

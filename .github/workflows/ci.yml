@@ -1,0 +1,112 @@
+name: Schatetsu CI
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  test-all:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: client-ts/package-lock.json
+
+      - name: TypeScript & Frontend Tests
+        working-directory: client-ts
+        run: |
+          npm ci
+          npx tsc --noEmit --noUnusedLocals --noUnusedParameters
+          npm run build
+          npm test
+          node --test tests/ui_layout.test.mjs
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+
+      - name: Go Backend Vet, Tests & Portable Embed Check
+        working-directory: server
+        run: |
+          go vet ./...
+          go test -count=1 -v ./...
+          mkdir -p embedded_assets/web embedded_assets/data
+          cp -r ../web/* embedded_assets/web/
+          cp -r ../data/* embedded_assets/data/
+          go build -tags portable -o /tmp/schatetsu-portable .
+          rm -rf embedded_assets
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Python Curriculum & Schema Validation
+        run: |
+          python -m py_compile schatetsu.py python/curriculum_analytics.py
+          python python/curriculum_analytics.py
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: .NET Curriculum Validator
+        run: dotnet run --project dotnet-validator/SchatetsuValidator.csproj
+
+  build-windows-release:
+    needs: test-all
+    if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: client-ts/package-lock.json
+
+      - name: Install Frontend Dependencies
+        working-directory: client-ts
+        run: npm ci
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow for Icon Build
+        run: python -m pip install pillow
+
+      - name: Build Standalone GUI & Portable EXE
+        shell: pwsh
+        run: powershell -ExecutionPolicy Bypass -File scripts/build_portable.ps1
+
+      - name: Upload Portable EXE Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Schatetsu-Windows-x64
+          path: |
+            release/Schatetsu_Portable.exe
+            schatetsu.exe
+          if-no-files-found: error
+
+      - name: Publish GitHub Release on Tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            release/Schatetsu_Portable.exe

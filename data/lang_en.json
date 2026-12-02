@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "en_x1",
+    "prompt": "Could you tell me where the station ( ＿＿ )?",
+    "reading": "embedded question",
+    "question": "Embedded polite question word order (CEFR A2):",
+    "answer": "is",
+    "distractors": [
+      "is it",
+      "does",
+      "are"
+    ],
+    "meaning_id": "di mana letak stasiun",
+    "meaning_en": "indirect question order",
+    "example": "Do you know what time the bus arrives?",
+    "explanation": "Embedded questions keep Statement word order (S + V), not inverted (is + S).",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "CEFR A2",
+    "speakText": "Could you tell me where the station is?"
+  },
+  {
+    "id": "en_x2",
+    "prompt": "Through / Though / Thought",
+    "reading": "silent gh",
+    "question": "In modern standard English spelling, what do words like 'night', 'though', and 'daughter' share?",
+    "answer": "Silent 'gh' letters retained from historical spelling",
+    "distractors": [
+      "Always pronounced with a hard /g/ sound",
+      "Always pronounced with /p/ sound",
+      "Used only in plural nouns"
+    ],
+    "meaning_id": "huruf gh senyap pada ejaan Inggris",
+    "meaning_en": "silent historical gh digraph",
+    "example": "Thought, through, night, light.",
+    "explanation": "English orthography preserves silent consonants after vowel shifts.",
+    "level": 1,
+    "section": "script",
+    "examTag": "CEFR Phonics",
+    "speakText": "Thought through night"
+  },
+  {
+    "id": "en_x3",
+    "prompt": "I have lived in Osaka ( ＿＿ ) 2021.",
+    "reading": "present perfect",
+    "question": "Use with a starting point in time (year/date):",
+    "answer": "since",
+    "distractors": [
+      "for",
+      "during",
+      "ago"
+    ],
+    "meaning_id": "sejak tahun 2021",
+    "meaning_en": "since a starting point",
+    "example": "She has worked here for three years / since 2023.",
+    "explanation": "'since' + starting point (2021); 'for' + duration (3 years).",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "CEFR A2",
+    "speakText": "I have lived in Osaka since 2021."
+  },
+  {
+    "id": "en_x4",
+    "prompt": "The manager insisted ( ＿＿ ) reviewing the figures twice.",
+    "reading": "preposition + gerund",
+    "question": "Select the fixed preposition after 'insist':",
+    "answer": "on",
+    "distractors": [
+      "at",
+      "for",
+      "with"
+    ],
+    "meaning_id": "bersikeras memeriksa ulang angka",
+    "meaning_en": "insisted on reviewing",
+    "example": "They insisted on signing the updated agreement.",
+    "explanation": "insist on + noun/V-ing.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "TOEIC B1",
+    "speakText": "The manager insisted on reviewing the figures twice."
+  },
+  {
+    "id": "en_x5",
+    "prompt": "Feasible",
+    "reading": "ˈfiːzəbl",
+    "question": "Best meaning in TOEIC / Business English (Is this timeline feasible?):",
+    "answer": "Practical and possible to achieve",
+    "distractors": [
+      "Extremely expensive and risky",
+      "Already cancelled by clients",
+      "Completely outdated"
+    ],
+    "meaning_id": "layak & mungkin dilaksanakan",
+    "meaning_en": "workable / achievable",
+    "example": "Launching by Friday is feasible if everyone pitches in.",
+    "explanation": "feasible = workable / viable.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "TOEIC B2",
+    "speakText": "Feasible"
+  },
+  {
+    "id": "en_x6",
+    "prompt": "The slides were clear; ( ＿＿ ), the speaker ran out of time.",
+    "reading": "discourse marker",
+    "question": "Select the formal contrast adverbial ('however / nevertheless'):",
+    "answer": "however",
+    "distractors": [
+      "therefore",
+      "moreover",
+      "similarly"
+    ],
+    "meaning_id": "namun pembicara kehabisan waktu",
+    "meaning_en": "contrast transition",
+    "example": "Costs rose; however, customer satisfaction remained high.",
+    "explanation": "'however' introduces a contrast between clauses.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "CEFR B1",
+    "speakText": "The slides were clear; however, the speaker ran out of time."
+  },
+  {
+    "id": "en_x7",
+    "prompt": "\"Visitors must sign in at reception prior to entering the lab.\"",
+    "reading": "TOEIC notice",
+    "question": "What does 'prior to' mean in this notice?",
+    "answer": "Before entering",
+    "distractors": [
+      "Instead of entering",
+      "Immediately after leaving",
+      "During lunch break only"
+    ],
+    "meaning_id": "sebelum memasuki laboratorium",
+    "meaning_en": "before entering",
+    "example": "Check your passport prior to boarding.",
+    "explanation": "prior to = before (laras resmi TOEIC).",
+    "level": 2,
+    "section": "reading",
+    "examTag": "TOEIC B1",
+    "speakText": "Visitors must sign in at reception prior to entering the lab."
+  },
+  {
+    "id": "en_x8",
+    "prompt": "Scarcely had the concert started ( ＿＿ ) the power went out.",
+    "reading": "inversion",
+    "question": "Correct correlative conjunction pairing with 'Scarcely/Hardly':",
+    "answer": "when",
+    "distractors": [
+      "than",
+      "while",
+      "until"
+    ],
+    "meaning_id": "baru saja mulai lalu listrik padam",
+    "meaning_en": "scarcely ... when",
+    "example": "No sooner had we arrived than it began to snow.",
+    "explanation": "Hardly/Scarcely ... when; No sooner ... than.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "CEFR C1",
+    "speakText": "Scarcely had the concert started when the power went out."
+  },
+  {
+    "id": "en_x9",
+    "prompt": "Alleviate",
+    "reading": "əˈliːvieɪt",
+    "question": "Closest synonym in IELTS Academic Writing:",
+    "answer": "Ease / relieve pain or severity",
+    "distractors": [
+      "Worsen rapidly",
+      "Prohibit strictly",
+      "Calculate roughly"
+    ],
+    "meaning_id": "meredakan / meringankan beban",
+    "meaning_en": "reduce pain or difficulty",
+    "example": "New rail lines will alleviate morning traffic congestion.",
+    "explanation": "alleviate congestion / poverty / symptoms.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "IELTS C1",
+    "speakText": "Alleviate"
+  },
+  {
+    "id": "en_x10",
+    "prompt": "It is high time the committee ( ＿＿ ) a final decision.",
+    "reading": "subjunctive past",
+    "question": "Idiomatic structure 'It is high time + S + ?' for overdue action:",
+    "answer": "made",
+    "distractors": [
+      "makes",
+      "will make",
+      "making"
+    ],
+    "meaning_id": "sudah saatnya komite membuat keputusan",
+    "meaning_en": "it is high time they made a decision",
+    "example": "It is about time we upgraded the server.",
+    "explanation": "It's (high) time + S + Past Simple conveys overdue present urgency.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "CEFR C1",
+    "speakText": "It is high time the committee made a final decision."
+  },
+  {
+    "id": "en_x11",
+    "prompt": "\"Though touted as revolutionary, the prototype yielded modest gains.\"",
+    "reading": "IELTS C1",
+    "question": "What is the author's tone toward the prototype?",
+    "answer": "Cautious skepticism (results were smaller than hyped)",
+    "distractors": [
+      "Unconditional praise",
+      "Total ignorance of data",
+      "Urgent anger"
+    ],
+    "meaning_id": "skeptis/realistis terhadap klaim berlebihan",
+    "meaning_en": "guarded skepticism",
+    "example": "Critics noted modest outcomes despite ambitious marketing.",
+    "explanation": "'Though touted as..., yielded modest...' signals discrepancy between hype and reality.",
+    "level": 4,
+    "section": "reading",
+    "examTag": "IELTS C1",
+    "speakText": "Though touted as revolutionary, the prototype yielded modest gains."
+  },
+  {
+    "id": "en_x12",
+    "prompt": "Cut corners",
+    "reading": "native idiom",
+    "question": "What does it mean if a builder 'cuts corners'?",
+    "answer": "Skips essential quality/safety steps to save time or money",
+    "distractors": [
+      "Designs curved walls artfully",
+      "Finishes ahead of schedule with top quality",
+      "Donates leftover timber"
+    ],
+    "meaning_id": "bekerja asal cepat/murah dengan mengorbankan mutu",
+    "meaning_en": "skip quality steps to save effort or money",
+    "example": "Never cut corners on aviation maintenance.",
+    "explanation": "Idiom wajib untuk C1/C2 & bisnis.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "CEFR C2",
+    "speakText": "Cut corners"
+  },
+  {
+    "id": "en_x13",
+    "prompt": "Bite the bullet",
+    "reading": "native idiom",
+    "question": "Idiomatic meaning in native speech ('We have to bite the bullet'):",
+    "answer": "Face a difficult or unpleasant task with courage",
+    "distractors": [
+      "Avoid talking about problems forever",
+      "Celebrate a minor victory too early",
+      "Leave a negotiation angrily"
+    ],
+    "meaning_id": "memberanikan diri menghadapi situasi sulit",
+    "meaning_en": "accept and endure something difficult",
+    "example": "I hated public speaking, so I bit the bullet and gave the keynote.",
+    "explanation": "Idiom alami penutur asli C2.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "CEFR Native",
+    "speakText": "Bite the bullet"
+  },
+  {
+    "id": "en_x14",
+    "prompt": "The nuance was all but lost on an audience expecting easy answers.",
+    "reading": "C2 prose",
+    "question": "In formal native prose, 'all but lost' means:",
+    "answer": "Virtually / nearly completely lost",
+    "distractors": [
+      "Completely preserved except for one point",
+      "Deliberately amplified by speakers",
+      "Memorized instantly by listeners"
+    ],
+    "meaning_id": "hampir seluruhnya terlewatkan",
+    "meaning_en": "nearly / almost completely",
+    "example": "The historic agreement was all but finalized.",
+    "explanation": "'all but + adj/participle' = almost completely (bukan 'everything except').",
+    "level": 5,
+    "section": "reading",
+    "examTag": "CEFR Native",
+    "speakText": "The nuance was all but lost on an audience expecting easy answers."
+  },
+  {
+    "id": "en_x15",
+    "prompt": "Knife / Know / Knee (Silent K)",
+    "reading": "naɪf / noʊ / niː",
+    "question": "In words starting with \"kn-\", which letter is completely silent?",
+    "answer": "The initial k",
+    "distractors": [
+      "The letter n",
+      "The final vowel",
+      "Both k and n"
+    ],
+    "meaning_id": "huruf k bisu sebelum n",
+    "meaning_en": "silent k before n",
+    "example": "She knew where to put the kitchen knife.",
+    "explanation": "English words beginning with kn- always silence the k.",
+    "level": 1,
+    "section": "script",
+    "examTag": "CEFR A1",
+    "speakText": "knife, know, knee"
+  },
+  {
+    "id": "en_x16",
+    "prompt": "Where ( ＿＿ ) your parents from?",
+    "reading": "be-verb plural",
+    "question": "Choose the correct auxiliary verb for plural subject \"your parents\":",
+    "answer": "are",
+    "distractors": [
+      "is",
+      "am",
+      "does"
+    ],
+    "meaning_id": "berasal dari mana",
+    "meaning_en": "are from",
+    "example": "Where are your parents from? — They are from Bandung.",
+    "explanation": "\"your parents\" is plural, so use \"are\".",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "CEFR A1",
+    "speakText": "Where are your parents from?"
+  },
+  {
+    "id": "en_x17",
+    "prompt": "Departure Lounge",
+    "reading": "dɪˈpɑːrtʃər laʊndʒ",
+    "question": "Where do passengers wait before boarding an airplane?",
+    "answer": "Departure lounge",
+    "distractors": [
+      "Baggage claim",
+      "Lost property",
+      "Currency desk"
+    ],
+    "meaning_id": "ruang tunggu keberangkatan",
+    "meaning_en": "boarding waiting area",
+    "example": "Please proceed to the departure lounge near Gate 4.",
+    "explanation": "Passengers relax at the departure lounge until boarding.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "CEFR A1",
+    "speakText": "departure lounge"
+  },
+  {
+    "id": "en_x18",
+    "prompt": "He ( ＿＿ ) not like spicy noodles.",
+    "reading": "present simple neg",
+    "question": "Select the third-person singular negative auxiliary:",
+    "answer": "does",
+    "distractors": [
+      "do",
+      "is",
+      "has"
+    ],
+    "meaning_id": "tidak suka",
+    "meaning_en": "does not like",
+    "example": "He does not like spicy food, so he ordered mild soup.",
+    "explanation": "Use \"does not\" with he/she/it + base verb.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "CEFR A1",
+    "speakText": "He does not like spicy noodles."
+  },
+  {
+    "id": "en_x19",
+    "prompt": "Borrow vs Lend: Can you ( ＿＿ ) me your pen?",
+    "reading": "lend vs borrow",
+    "question": "Which verb means \"give temporarily to someone else\"?",
+    "answer": "lend",
+    "distractors": [
+      "borrow",
+      "owe",
+      "rent"
+    ],
+    "meaning_id": "meminjamkan kepada",
+    "meaning_en": "give temporarily to someone",
+    "example": "Could you lend me your charger for ten minutes?",
+    "explanation": "You lend TO someone; you borrow FROM someone.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "CEFR A1",
+    "speakText": "Can you lend me your pen?"
+  },
+  {
+    "id": "en_x20",
+    "prompt": "My birthday is ( ＿＿ ) October 12th.",
+    "reading": "preposition of date",
+    "question": "Which preposition is required before specific dates?",
+    "answer": "on",
+    "distractors": [
+      "in",
+      "at",
+      "by"
+    ],
+    "meaning_id": "pada tanggal",
+    "meaning_en": "preposition on for dates",
+    "example": "The workshop takes place on Monday morning.",
+    "explanation": "Use \"on\" for specific days and dates; \"in\" for months/years.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "CEFR A1",
+    "speakText": "My birthday is on October twelfth."
+  },
+  {
+    "id": "en_x21",
+    "prompt": "Receipt",
+    "reading": "rɪˈsiːt",
+    "question": "What is a \"receipt\" after you pay at a store?",
+    "answer": "Proof of payment paper or slip",
+    "distractors": [
+      "A discount voucher",
+      "An empty shopping bag",
+      "A list of upcoming sales"
+    ],
+    "meaning_id": "struk / bukti pembayaran",
+    "meaning_en": "proof of payment",
+    "example": "Keep the receipt in case you need to exchange the shirt.",
+    "explanation": "Note: the \"p\" in receipt is silent.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "CEFR A1",
+    "speakText": "Keep your receipt."
+  },
+  {
+    "id": "en_x22",
+    "prompt": "\"Library Hours: Mon–Fri 08:00–20:00. Closed on Sundays.\"",
+    "reading": "library notice",
+    "question": "When is the library NOT open?",
+    "answer": "On Sundays",
+    "distractors": [
+      "On Friday afternoons",
+      "At 9 a.m. Monday",
+      "Before 7 p.m. Wednesday"
+    ],
+    "meaning_id": "tutup hari Minggu",
+    "meaning_en": "closed on Sundays",
+    "example": "Let us study at the library on Thursday afternoon.",
+    "explanation": "The notice explicitly states \"Closed on Sundays.\"",
+    "level": 1,
+    "section": "reading",
+    "examTag": "CEFR A1",
+    "speakText": "Closed on Sundays."
+  },
+  {
+    "id": "en_x23",
+    "prompt": "-ed ending: \"worked / stopped / watched\"",
+    "reading": "/t/ sound",
+    "question": "How is the \"-ed\" ending pronounced after voiceless sounds like k, p, ch?",
+    "answer": "/t/",
+    "distractors": [
+      "/ɪd/",
+      "/d/",
+      "/z/"
+    ],
+    "meaning_id": "akhiran -ed dibaca /t/",
+    "meaning_en": "-ed pronounced /t/",
+    "example": "We watched a documentary and walked home.",
+    "explanation": "After voiceless consonants (p, k, s, ch, sh), -ed sounds like /t/.",
+    "level": 2,
+    "section": "script",
+    "examTag": "CEFR A2",
+    "speakText": "worked, stopped, watched"
+  },
+  {
+    "id": "en_x24",
+    "prompt": "Although it was raining, we ( ＿＿ ) our picnic inside.",
+    "reading": "past simple",
+    "question": "Complete the sentence in consistent simple past tense:",
+    "answer": "enjoyed",
+    "distractors": [
+      "enjoy",
+      "enjoying",
+      "are enjoying"
+    ],
+    "meaning_id": "menikmati (lampau)",
+    "meaning_en": "enjoyed (past)",
+    "example": "Although the hike was steep, everyone enjoyed the view.",
+    "explanation": "Main clause matches the past timeframe of \"was raining\".",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "CEFR A2",
+    "speakText": "We enjoyed our picnic inside."
+  },
+  {
+    "id": "en_x25",
+    "prompt": "Refund",
+    "reading": "ˈriːfʌnd",
+    "question": "What happens when a store gives you a \"refund\"?",
+    "answer": "You receive your money back",
+    "distractors": [
+      "You pay extra tax",
+      "You wait two weeks for delivery",
+      "You upgrade your membership"
+    ],
+    "meaning_id": "pengembalian dana",
+    "meaning_en": "money returned to buyer",
+    "example": "The damaged kettle qualified for a full refund.",
+    "explanation": "Refund = returning money paid for a returned or faulty item.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "CEFR A2",
+    "speakText": "a full refund"
+  },
+  {
+    "id": "en_x26",
+    "prompt": "This train is much ( ＿＿ ) than the morning bus.",
+    "reading": "comparative",
+    "question": "Choose the correct comparative form of \"fast\":",
+    "answer": "faster",
+    "distractors": [
+      "more fast",
+      "fastest",
+      "fastly"
+    ],
+    "meaning_id": "lebih cepat",
+    "meaning_en": "faster than",
+    "example": "The express rail is faster and quieter than driving.",
+    "explanation": "One-syllable adjective \"fast\" takes \"-er\" + \"than\".",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "CEFR A2",
+    "speakText": "much faster than the bus"
+  },
+  {
+    "id": "en_x27",
+    "prompt": "You ( ＿＿ ) wear a helmet when riding a motorcycle here.",
+    "reading": "obligation modal",
+    "question": "Which modal expresses legal obligation?",
+    "answer": "must",
+    "distractors": [
+      "might",
+      "could",
+      "would"
+    ],
+    "meaning_id": "wajib / harus",
+    "meaning_en": "must (obligation)",
+    "example": "All visitors must display a security badge.",
+    "explanation": "\"must\" conveys strict rule or requirement.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "CEFR A2",
+    "speakText": "You must wear a helmet."
+  },
+  {
+    "id": "en_x28",
+    "prompt": "Reliable",
+    "reading": "rɪˈlaɪəbl",
+    "question": "Which word describes a bus service that always arrives on time?",
+    "answer": "Reliable",
+    "distractors": [
+      "Fragile",
+      "Temporary",
+      "Careless"
+    ],
+    "meaning_id": "dapat diandalkan",
+    "meaning_en": "dependable / consistent",
+    "example": "A reliable train network helps commuters plan their day.",
+    "explanation": "Reliable = consistently trustworthy and dependable.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "CEFR A2",
+    "speakText": "reliable"
+  },
+  {
+    "id": "en_x29",
+    "prompt": "Compensate / Commute",
+    "reading": "kəˈmjuːt",
+    "question": "What does \"commute\" mean for an office worker?",
+    "answer": "Travel regularly between home and work",
+    "distractors": [
+      "Eat lunch at a cafe",
+      "Write a yearly budget",
+      "Cancel a meeting"
+    ],
+    "meaning_id": "perjalanan pulang-pergi kerja",
+    "meaning_en": "regular travel to work",
+    "example": "Her daily commute takes forty minutes by subway.",
+    "explanation": "Commute refers to regular daily travel to workplace/school.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "CEFR A2",
+    "speakText": "daily commute"
+  },
+  {
+    "id": "en_x30",
+    "prompt": "\"Passengers with large suitcases may place them on the lower rack near the doors.\"",
+    "reading": "luggage notice",
+    "question": "Where should heavy luggage be stored?",
+    "answer": "On the bottom shelf near the doors",
+    "distractors": [
+      "Under every passenger seat",
+      "Inside the driver cabin",
+      "At the ticket counter outside"
+    ],
+    "meaning_id": "rak bawah dekat pintu",
+    "meaning_en": "lower rack near the doors",
+    "example": "The lower rack keeps aisles clear for walking.",
+    "explanation": "\"lower rack\" matches \"bottom shelf\".",
+    "level": 2,
+    "section": "reading",
+    "examTag": "CEFR A2",
+    "speakText": "Place suitcases on the lower rack."
+  },
+  {
+    "id": "en_x31",
+    "prompt": "Dessert vs Desert",
+    "reading": "dɪˈzɜːrt vs ˈdezərt",
+    "question": "Which spelling with double \"s\" means sweet food after dinner?",
+    "answer": "Dessert",
+    "distractors": [
+      "Desert",
+      "Disert",
+      "Desart"
+    ],
+    "meaning_id": "makanan penutup",
+    "meaning_en": "sweet course (dessert)",
+    "example": "We shared mango pudding for dessert.",
+    "explanation": "Mnemonic: two \"s\" letters for something you want seconds of (dessert).",
+    "level": 3,
+    "section": "script",
+    "examTag": "CEFR B1",
+    "speakText": "dessert"
+  },
+  {
+    "id": "en_x32",
+    "prompt": "I used to ( ＿＿ ) up late, but now I sleep at ten.",
+    "reading": "used to + base",
+    "question": "Select the correct verb form after \"used to\" (past habit):",
+    "answer": "stay",
+    "distractors": [
+      "staying",
+      "stayed",
+      "stays"
+    ],
+    "meaning_id": "dulu terbiasa",
+    "meaning_en": "used to stay",
+    "example": "He used to live near the harbor before moving inland.",
+    "explanation": "Subjek + used to + base verb expresses a discontinued past habit.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "CEFR B1",
+    "speakText": "I used to stay up late."
+  },
+  {
+    "id": "en_x33",
+    "prompt": "Mandatory vs Optional",
+    "reading": "ˈmændətɔːri",
+    "question": "Which adjective is an antonym of \"optional\"?",
+    "answer": "Compulsory",
+    "distractors": [
+      "Voluntary",
+      "Flexible",
+      "Casual"
+    ],
+    "meaning_id": "wajib",
+    "meaning_en": "required by rule",
+    "example": "Safety training is compulsory for all new lab assistants.",
+    "explanation": "Compulsory / mandatory means required without exception.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "CEFR B1",
+    "speakText": "compulsory"
+  },
+  {
+    "id": "en_x34",
+    "prompt": "The team finished the audit on schedule, ( ＿＿ ) surprised everyone.",
+    "reading": "non-defining which",
+    "question": "Choose the relative pronoun referring back to the entire previous clause:",
+    "answer": "which",
+    "distractors": [
+      "what",
+      "that",
+      "whom"
+    ],
+    "meaning_id": "yang (merujuk klausa)",
+    "meaning_en": "which (sentential relative)",
+    "example": "She won the scholarship, which delighted her family.",
+    "explanation": "After a comma referring to the whole preceding clause, use \"which\" (never \"that\").",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "CEFR B1",
+    "speakText": "which surprised everyone"
+  },
+  {
+    "id": "en_x35",
+    "prompt": "I am not used to ( ＿＿ ) in heavy winter snow yet.",
+    "reading": "be used to + -ing",
+    "question": "Choose the correct form after \"be used to\" (accustomed to):",
+    "answer": "driving",
+    "distractors": [
+      "drive",
+      "drove",
+      "driven"
+    ],
+    "meaning_id": "terbiasa mengemudi",
+    "meaning_en": "accustomed to driving",
+    "example": "After a few weeks, she got used to working night shifts.",
+    "explanation": "\"be/get used to\" uses \"to\" as a preposition, so a gerund (-ing) follows.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "CEFR B1",
+    "speakText": "used to driving in snow"
+  },
+  {
+    "id": "en_x36",
+    "prompt": "Implement",
+    "reading": "ˈɪmplɪment",
+    "question": "In business contexts, what does \"implement a policy\" mean?",
+    "answer": "Put a plan or rule into practical action",
+    "distractors": [
+      "Throw away old files",
+      "Postpone an audit indefinitely",
+      "Question a coworker publicly"
+    ],
+    "meaning_id": "menerapkan / melaksanakan",
+    "meaning_en": "put into practice",
+    "example": "The hospital will implement digital check-in next quarter.",
+    "explanation": "Implement = execute or bring into effect.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "CEFR B1",
+    "speakText": "implement a policy"
+  },
+  {
+    "id": "en_x37",
+    "prompt": "Consensus",
+    "reading": "kənˈsensəs",
+    "question": "What does \"reach a consensus\" mean during a team discussion?",
+    "answer": "Arrive at general agreement among members",
+    "distractors": [
+      "Break off negotiations early",
+      "Divide funds unequally",
+      "Select a leader by coin toss"
+    ],
+    "meaning_id": "mencapai kata sepakat",
+    "meaning_en": "general agreement",
+    "example": "After two hours of debate, the board reached a consensus.",
+    "explanation": "Consensus = collective agreement.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "CEFR B1",
+    "speakText": "reach a consensus"
+  },
+  {
+    "id": "en_x38",
+    "prompt": "\"While automated alerts reduce response time, staff must still verify critical readings manually.\"",
+    "reading": "B1 work memo",
+    "question": "What obligation remains for employees despite automation?",
+    "answer": "Double-checking urgent measurements by hand",
+    "distractors": [
+      "Turning off all automated alerts",
+      "Ignoring readings during weekends",
+      "Replacing software every morning"
+    ],
+    "meaning_id": "memverifikasi angka kritis secara manual",
+    "meaning_en": "manually verifying critical readings",
+    "example": "Automation supports human judgment rather than replacing it.",
+    "explanation": "\"verify manually\" matches \"double-checking by hand\".",
+    "level": 3,
+    "section": "reading",
+    "examTag": "CEFR B1",
+    "speakText": "Staff must verify critical readings manually."
+  },
+  {
+    "id": "en_x39",
+    "prompt": "Affect (verb) vs Effect (noun)",
+    "reading": "əˈfekt / ɪˈfekt",
+    "question": "Choose the grammatically accurate pair: \"Lack of sleep can ( ＿＿ ) memory.\"",
+    "answer": "affect",
+    "distractors": [
+      "effect",
+      "affecting",
+      "effected"
+    ],
+    "meaning_id": "memengaruhi (verba)",
+    "meaning_en": "influence (verb)",
+    "example": "Humidity can seriously affect wooden instruments.",
+    "explanation": "Generally, \"affect\" is the verb (action) and \"effect\" is the noun (result).",
+    "level": 4,
+    "section": "script",
+    "examTag": "CEFR B2",
+    "speakText": "affect memory"
+  },
+  {
+    "id": "en_x40",
+    "prompt": "Seldom ( ＿＿ ) such clear documentation in a legacy project.",
+    "reading": "negative inversion",
+    "question": "Apply negative-adverb inversion at the start of the sentence:",
+    "answer": "have I seen",
+    "distractors": [
+      "I have seen",
+      "did I saw",
+      "I saw"
+    ],
+    "meaning_id": "jarang sekali saya lihat",
+    "meaning_en": "have I seen (inversion)",
+    "example": "Never have we encountered a smoother software rollout.",
+    "explanation": "Starting with a negative adverb (Seldom, Never, Rarely) requires auxiliary + subject inversion.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "CEFR B2",
+    "speakText": "Seldom have I seen such clear documentation."
+  },
+  {
+    "id": "en_x41",
+    "prompt": "Discrepancy",
+    "reading": "dɪˈskrepənsi",
+    "question": "What did the accountant find if there is a \"discrepancy\" in two reports?",
+    "answer": "An unexpected difference between matching figures",
+    "distractors": [
+      "An identical signature on every page",
+      "A bonus payout for overtime",
+      "A backup copy stored offline"
+    ],
+    "meaning_id": "ketidaksesuaian / selisih",
+    "meaning_en": "unexpected difference",
+    "example": "Auditors investigated the discrepancy between stock logs and invoices.",
+    "explanation": "Discrepancy = inconsistency between facts/numbers that should agree.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "CEFR B2",
+    "speakText": "discrepancy"
+  },
+  {
+    "id": "en_x42",
+    "prompt": "The manager requested that every branch ( ＿＿ ) its expenses weekly.",
+    "reading": "mandative subjunctive",
+    "question": "Choose the formal mandative subjunctive form after \"requested that\":",
+    "answer": "submit",
+    "distractors": [
+      "submits",
+      "submitted",
+      "to submit"
+    ],
+    "meaning_id": "menyerahkan (subjunktif baku)",
+    "meaning_en": "submit (subjunctive)",
+    "example": "The board insisted that the audit remain strictly confidential.",
+    "explanation": "After \"request/insist/recommend that\", formal English uses bare infinitive.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "CEFR B2",
+    "speakText": "requested that every branch submit"
+  },
+  {
+    "id": "en_x43",
+    "prompt": "Pragmatic",
+    "reading": "præɡˈmætɪk",
+    "question": "A \"pragmatic\" approach to problem solving prioritizes:",
+    "answer": "Practical, realistic results over pure theory",
+    "distractors": [
+      "Emotional impulse above facts",
+      "Strict tradition regardless of cost",
+      "Endless abstract debate"
+    ],
+    "meaning_id": "pragmatis / berorientasi solusi praktis",
+    "meaning_en": "practical and realistic",
+    "example": "She took a pragmatic view and phased out the slowest servers first.",
+    "explanation": "Pragmatic = dealing with things sensibly and realistically.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "CEFR B2",
+    "speakText": "pragmatic approach"
+  },
+  {
+    "id": "en_x44",
+    "prompt": "She spoke quietly ( ＿＿ ) wake the sleeping passengers.",
+    "reading": "so as not to",
+    "question": "Complete the negative purpose clause (\"supaya tidak membangunkan\"): ",
+    "answer": "so as not to",
+    "distractors": [
+      "in order to not",
+      "for avoiding",
+      "lest she will"
+    ],
+    "meaning_id": "agar tidak",
+    "meaning_en": "in order not to",
+    "example": "We compressed the logs so as not to fill the disk.",
+    "explanation": "\"so as not to + infinitive\" expresses formal negative purpose.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "CEFR B2",
+    "speakText": "so as not to wake anyone"
+  },
+  {
+    "id": "en_x45",
+    "prompt": "Unprecedented",
+    "reading": "ʌnˈpresɪdentɪd",
+    "question": "What does an \"unprecedented surge in demand\" mean?",
+    "answer": "Never previously experienced or recorded",
+    "distractors": [
+      "Repeated every winter season",
+      "Predicted ten years earlier",
+      "Limited to local neighborhoods"
+    ],
+    "meaning_id": "belum pernah terjadi sebelumnya",
+    "meaning_en": "never seen before",
+    "example": "Remote clinics saw unprecedented enrollment after the campaign.",
+    "explanation": "Un- (not) + precedent (prior example).",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "CEFR B2",
+    "speakText": "unprecedented"
+  },
+  {
+    "id": "en_x46",
+    "prompt": "\"Rather than cutting safety checks to meet quarterly targets, the plant redesigned workflow bottlenecks.\"",
+    "reading": "B2 business brief",
+    "question": "How did the factory hit its production goals?",
+    "answer": "By removing process delays while keeping inspections intact",
+    "distractors": [
+      "By skipping quality checks before shipping",
+      "By outsourcing all inspections overseas",
+      "By halving employee break times"
+    ],
+    "meaning_id": "menghilangkan hambatan alur kerja tanpa mengurangi inspeksi",
+    "meaning_en": "removing workflow bottlenecks while retaining safety checks",
+    "example": "Smart process design protects both output and safety.",
+    "explanation": "\"Rather than cutting checks\" shows inspections were preserved.",
+    "level": 4,
+    "section": "reading",
+    "examTag": "CEFR B2",
+    "speakText": "Redesigned workflow bottlenecks."
+  },
+  {
+    "id": "en_x47",
+    "prompt": "Ephemeral",
+    "reading": "ɪˈfemərəl",
+    "question": "In literary or academic prose, \"ephemeral trends\" are trends that:",
+    "answer": "Last for a very brief period",
+    "distractors": [
+      "Persist across several centuries",
+      "Harm industrial supply chains",
+      "Require government licensing"
+    ],
+    "meaning_id": "singkat / fana / sementara",
+    "meaning_en": "short-lived / transitory",
+    "example": "Viral memes are often intense yet ephemeral.",
+    "explanation": "Ephemeral = lasting for a very short time.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "CEFR C1",
+    "speakText": "ephemeral"
+  },
+  {
+    "id": "en_x48",
+    "prompt": "( ＿＿ ) the severity of the drought, municipal reservoirs remained stable.",
+    "reading": "Notwithstanding",
+    "question": "Choose the formal concessive preposition meaning \"in spite of\":",
+    "answer": "Notwithstanding",
+    "distractors": [
+      "Owing to",
+      "As for",
+      "Provided that"
+    ],
+    "meaning_id": "kendati / meskipun",
+    "meaning_en": "in spite of",
+    "example": "Notwithstanding initial skepticism, the pilot program succeeded.",
+    "explanation": "Notwithstanding = despite (formal legal/editorial register).",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "CEFR C1",
+    "speakText": "Notwithstanding the severity"
+  },
+  {
+    "id": "en_x49",
+    "prompt": "Compliment vs Complement",
+    "reading": "ˈkɒmplɪmənt / -ənt",
+    "question": "Which spelling fits \"These crisp flavors ( ＿＿ ) the roasted duck\"?",
+    "answer": "complement (e)",
+    "distractors": [
+      "compliment (i)",
+      "complemant",
+      "complimant"
+    ],
+    "meaning_id": "melengkapi / menyempurnakan",
+    "meaning_en": "complete / pair well with",
+    "example": "Her analytical skill complements his design intuition.",
+    "explanation": "Complement (with e) = complete/enhance; Compliment (with i) = praise.",
+    "level": 5,
+    "section": "script",
+    "examTag": "CEFR C1",
+    "speakText": "complement"
+  },
+  {
+    "id": "en_x50",
+    "prompt": "Equivocal",
+    "reading": "ɪˈkwɪvəkl",
+    "question": "If a spokesperson gives an \"equivocal\" reply, their answer is:",
+    "answer": "Deliberately ambiguous and open to multiple interpretations",
+    "distractors": [
+      "Bluntly honest and concise",
+      "Supported by spreadsheets",
+      "Repeated word for word"
+    ],
+    "meaning_id": "bermakna ganda / mengelak",
+    "meaning_en": "ambiguous / noncommittal",
+    "example": "Voters grew frustrated with the candidate’s equivocal stance.",
+    "explanation": "Equivocal = vague so as to avoid commitment.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "CEFR C1",
+    "speakText": "equivocal"
+  },
+  {
+    "id": "en_x51",
+    "prompt": "But for your timely intervention, the archive ( ＿＿ ) lost permanently.",
+    "reading": "but for + conditional 3",
+    "question": "Complete this formal counterfactual conditional:",
+    "answer": "would have been",
+    "distractors": [
+      "had been",
+      "will be",
+      "was being"
+    ],
+    "meaning_id": "tentulah sudah hilang",
+    "meaning_en": "would have been",
+    "example": "But for the emergency brake, the cart would have derailed.",
+    "explanation": "\"But for + noun\" = \"If it had not been for + noun\".",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "CEFR C1",
+    "speakText": "would have been lost"
+  },
+  {
+    "id": "en_x52",
+    "prompt": "Ostentatious",
+    "reading": "ˌɒstenˈteɪʃəs",
+    "question": "What does \"ostentatious display of wealth\" mean?",
+    "answer": "Showy exhibition meant to impress others",
+    "distractors": [
+      "Quiet charitable giving",
+      "Disciplined long-term saving",
+      "Tax-exempt accounting"
+    ],
+    "meaning_id": "pamer / mencolok",
+    "meaning_en": "vulgarly showy",
+    "example": "He preferred understated craftsmanship over ostentatious logos.",
+    "explanation": "Ostentatious = pretentious/showy display.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "CEFR C1",
+    "speakText": "ostentatious"
+  },
+  {
+    "id": "en_x53",
+    "prompt": "\"Correlation between two metrics, however stark, warrants caution before inferring causation.\"",
+    "reading": "C2 academic note",
+    "question": "What methodological warning does the author issue?",
+    "answer": "Strong statistical association alone does not prove one variable causes the other",
+    "distractors": [
+      "Graphs without colors cannot show causation",
+      "Any two correlated metrics share one cause",
+      "Caution slows down empirical science needlessly"
+    ],
+    "meaning_id": "korelasi kuat belum tentu membuktikan sebab-akibat",
+    "meaning_en": "correlation does not prove causation",
+    "example": "Confounding variables frequently explain apparent links.",
+    "explanation": "\"warrants caution before inferring causation\" = avoid jumping to causal claims.",
+    "level": 5,
+    "section": "reading",
+    "examTag": "CEFR C2",
+    "speakText": "Correlation warrants caution before inferring causation."
+  },
+  {
+    "id": "en_x54",
+    "prompt": "Try ( ＿＿ ) he might, the negotiator could not bridge the final impasse.",
+    "reading": "adj/verb + as + subj + may/might",
+    "question": "Choose the concessive inversion particle in \"Try ( ＿＿ ) he might\":",
+    "answer": "as",
+    "distractors": [
+      "even",
+      "despite",
+      "unless"
+    ],
+    "meaning_id": "sekeras apa pun ia mencoba",
+    "meaning_en": "as (concessive)",
+    "example": "Hard as they worked, the deadline proved unattainable.",
+    "explanation": "Verb/Adjective + as/though + subject + may/might = no matter how hard...",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "CEFR C2",
+    "speakText": "Try as he might"
+  }
+]

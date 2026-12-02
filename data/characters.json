@@ -1,0 +1,4185 @@
+[
+  {
+    "id": 1,
+    "name": "Hikaru",
+    "name_jp": "ヒカル",
+    "title": "Light Warrior",
+    "element": "light",
+    "hp": 1000,
+    "atk": 85,
+    "def": 70,
+    "spd": 90,
+    "specialty": "hiragana",
+    "difficulty": "beginner",
+    "description_id": "Pejuang cahaya yang menguasai hiragana dasar",
+    "skills": [
+      {
+        "name": "Hiragana Strike",
+        "damage": 120,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Kana Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "hiragana_write"
+      },
+      {
+        "name": "Light Burst",
+        "damage": 200,
+        "type": "special",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Gojūon Storm",
+        "damage": 350,
+        "type": "ultimate",
+        "quiz_type": "hiragana_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#FFD700",
+      "eyes": "#4FC3F7",
+      "outfit": "#FFFFFF",
+      "accent": "#FFF176",
+      "style": "ninja"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Sakura",
+    "name_jp": "サクラ",
+    "title": "Cherry Blossom",
+    "element": "earth",
+    "hp": 950,
+    "atk": 80,
+    "def": 85,
+    "spd": 75,
+    "specialty": "hiragana",
+    "difficulty": "beginner",
+    "description_id": "Gadis bunga sakura penguasa hiragana",
+    "skills": [
+      {
+        "name": "Petal Slash",
+        "damage": 110,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Bloom Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "hiragana_write"
+      },
+      {
+        "name": "Sakura Storm",
+        "damage": 190,
+        "type": "special",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Hanami Burst",
+        "damage": 340,
+        "type": "ultimate",
+        "quiz_type": "hiragana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#FF69B4",
+      "eyes": "#2E7D32",
+      "outfit": "#FCE4EC",
+      "accent": "#E91E63",
+      "style": "miko"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Raijin",
+    "name_jp": "ライジン",
+    "title": "Thunder God",
+    "element": "lightning",
+    "hp": 900,
+    "atk": 95,
+    "def": 60,
+    "spd": 95,
+    "specialty": "hiragana",
+    "difficulty": "beginner",
+    "description_id": "Dewa petir yang menyerang dengan hiragana",
+    "skills": [
+      {
+        "name": "Thunder Kana",
+        "damage": 130,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Storm Wall",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "hiragana_write"
+      },
+      {
+        "name": "Lightning Chain",
+        "damage": 210,
+        "type": "special",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Raijin Wrath",
+        "damage": 360,
+        "type": "ultimate",
+        "quiz_type": "hiragana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#FDD835",
+      "eyes": "#FF6F00",
+      "outfit": "#311B92",
+      "accent": "#FFEB3B",
+      "style": "warrior"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Mizuki",
+    "name_jp": "ミズキ",
+    "title": "Water Moon",
+    "element": "water",
+    "hp": 1050,
+    "atk": 75,
+    "def": 80,
+    "spd": 80,
+    "specialty": "hiragana",
+    "difficulty": "beginner",
+    "description_id": "Pejuang air yang tenang dan bijaksana",
+    "skills": [
+      {
+        "name": "Aqua Script",
+        "damage": 100,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Tide Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "hiragana_write"
+      },
+      {
+        "name": "Tsunami Wave",
+        "damage": 195,
+        "type": "special",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Ocean Fury",
+        "damage": 345,
+        "type": "ultimate",
+        "quiz_type": "hiragana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#0D47A1",
+      "eyes": "#4FC3F7",
+      "outfit": "#E3F2FD",
+      "accent": "#2196F3",
+      "style": "monk"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Kasai",
+    "name_jp": "カサイ",
+    "title": "Fire Fist",
+    "element": "fire",
+    "hp": 880,
+    "atk": 100,
+    "def": 55,
+    "spd": 85,
+    "specialty": "hiragana",
+    "difficulty": "beginner",
+    "description_id": "Petarung api dengan semangat membara",
+    "skills": [
+      {
+        "name": "Fire Punch",
+        "damage": 140,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Flame Wall",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "hiragana_write"
+      },
+      {
+        "name": "Inferno Blast",
+        "damage": 220,
+        "type": "special",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Hellfire Rain",
+        "damage": 370,
+        "type": "ultimate",
+        "quiz_type": "hiragana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#D32F2F",
+      "eyes": "#FF5722",
+      "outfit": "#B71C1C",
+      "accent": "#FF9800",
+      "style": "ronin"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Yukiko",
+    "name_jp": "ユキコ",
+    "title": "Snow Princess",
+    "element": "ice",
+    "hp": 1020,
+    "atk": 78,
+    "def": 88,
+    "spd": 72,
+    "specialty": "hiragana",
+    "difficulty": "beginner",
+    "description_id": "Putri salju yang membekukan musuh",
+    "skills": [
+      {
+        "name": "Ice Script",
+        "damage": 105,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Frost Barrier",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "hiragana_write"
+      },
+      {
+        "name": "Blizzard Kana",
+        "damage": 185,
+        "type": "special",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Absolute Zero",
+        "damage": 355,
+        "type": "ultimate",
+        "quiz_type": "hiragana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#B3E5FC",
+      "eyes": "#E1F5FE",
+      "outfit": "#FAFAFA",
+      "accent": "#80DEEA",
+      "style": "miko"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Kaze",
+    "name_jp": "カゼ",
+    "title": "Wind Runner",
+    "element": "wind",
+    "hp": 870,
+    "atk": 82,
+    "def": 62,
+    "spd": 100,
+    "specialty": "hiragana",
+    "difficulty": "beginner",
+    "description_id": "Pelari angin tercepat di arena",
+    "skills": [
+      {
+        "name": "Wind Slash",
+        "damage": 115,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Gust Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "hiragana_write"
+      },
+      {
+        "name": "Tornado Spin",
+        "damage": 198,
+        "type": "special",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Hurricane Force",
+        "damage": 348,
+        "type": "ultimate",
+        "quiz_type": "hiragana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#4DB6AC",
+      "eyes": "#26A69A",
+      "outfit": "#E0F2F1",
+      "accent": "#009688",
+      "style": "ninja"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Yami",
+    "name_jp": "ヤミ",
+    "title": "Shadow Walker",
+    "element": "dark",
+    "hp": 940,
+    "atk": 92,
+    "def": 65,
+    "spd": 88,
+    "specialty": "hiragana",
+    "difficulty": "beginner",
+    "description_id": "Pejalan bayangan yang misterius",
+    "skills": [
+      {
+        "name": "Shadow Kana",
+        "damage": 125,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Dark Veil",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "hiragana_write"
+      },
+      {
+        "name": "Void Strike",
+        "damage": 205,
+        "type": "special",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Eternal Night",
+        "damage": 365,
+        "type": "ultimate",
+        "quiz_type": "hiragana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#4A148C",
+      "eyes": "#CE93D8",
+      "outfit": "#1A1A2E",
+      "accent": "#7C4DFF",
+      "style": "ronin"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Katana",
+    "name_jp": "カタナ",
+    "title": "Blade Master",
+    "element": "lightning",
+    "hp": 920,
+    "atk": 93,
+    "def": 68,
+    "spd": 88,
+    "specialty": "katakana",
+    "difficulty": "beginner",
+    "description_id": "Master pedang yang menguasai katakana",
+    "skills": [
+      {
+        "name": "Katakana Cut",
+        "damage": 128,
+        "type": "physical",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Blade Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_write"
+      },
+      {
+        "name": "Thunder Blade",
+        "damage": 208,
+        "type": "special",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Muramasa Edge",
+        "damage": 358,
+        "type": "ultimate",
+        "quiz_type": "katakana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#37474F",
+      "eyes": "#78909C",
+      "outfit": "#263238",
+      "accent": "#CFD8DC",
+      "style": "samurai"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Rena",
+    "name_jp": "レナ",
+    "title": "Star Archer",
+    "element": "light",
+    "hp": 910,
+    "atk": 88,
+    "def": 65,
+    "spd": 92,
+    "specialty": "katakana",
+    "difficulty": "beginner",
+    "description_id": "Pemanah bintang yang elegan",
+    "skills": [
+      {
+        "name": "Star Arrow",
+        "damage": 122,
+        "type": "physical",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Light Bow",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_write"
+      },
+      {
+        "name": "Meteor Rain",
+        "damage": 202,
+        "type": "special",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Galaxy Shot",
+        "damage": 352,
+        "type": "ultimate",
+        "quiz_type": "katakana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#FFC107",
+      "eyes": "#FFD54F",
+      "outfit": "#FFF8E1",
+      "accent": "#FF8F00",
+      "style": "miko"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Tetsu",
+    "name_jp": "テツ",
+    "title": "Iron Wall",
+    "element": "earth",
+    "hp": 1200,
+    "atk": 70,
+    "def": 95,
+    "spd": 55,
+    "specialty": "katakana",
+    "difficulty": "beginner",
+    "description_id": "Tembok besi yang tak tertembus",
+    "skills": [
+      {
+        "name": "Iron Fist",
+        "damage": 100,
+        "type": "physical",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Steel Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_write"
+      },
+      {
+        "name": "Earthquake",
+        "damage": 180,
+        "type": "special",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Titan Crush",
+        "damage": 330,
+        "type": "ultimate",
+        "quiz_type": "katakana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#5D4037",
+      "eyes": "#795548",
+      "outfit": "#4E342E",
+      "accent": "#A1887F",
+      "style": "warrior"
+    }
+  },
+  {
+    "id": 12,
+    "name": "Nami",
+    "name_jp": "ナミ",
+    "title": "Wave Dancer",
+    "element": "water",
+    "hp": 960,
+    "atk": 82,
+    "def": 72,
+    "spd": 86,
+    "specialty": "katakana",
+    "difficulty": "beginner",
+    "description_id": "Penari gelombang yang anggun",
+    "skills": [
+      {
+        "name": "Wave Strike",
+        "damage": 118,
+        "type": "physical",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Water Veil",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_write"
+      },
+      {
+        "name": "Tidal Force",
+        "damage": 195,
+        "type": "special",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Leviathan Call",
+        "damage": 345,
+        "type": "ultimate",
+        "quiz_type": "katakana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#0097A7",
+      "eyes": "#00BCD4",
+      "outfit": "#E0F7FA",
+      "accent": "#00ACC1",
+      "style": "monk"
+    }
+  },
+  {
+    "id": 13,
+    "name": "Homura",
+    "name_jp": "ホムラ",
+    "title": "Crimson Flame",
+    "element": "fire",
+    "hp": 890,
+    "atk": 96,
+    "def": 58,
+    "spd": 90,
+    "specialty": "katakana",
+    "difficulty": "beginner",
+    "description_id": "Api merah yang tak padam",
+    "skills": [
+      {
+        "name": "Crimson Fist",
+        "damage": 135,
+        "type": "physical",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Heat Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_write"
+      },
+      {
+        "name": "Dragon Fire",
+        "damage": 215,
+        "type": "special",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Phoenix Rise",
+        "damage": 365,
+        "type": "ultimate",
+        "quiz_type": "katakana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#E65100",
+      "eyes": "#FF3D00",
+      "outfit": "#BF360C",
+      "accent": "#FF6E40",
+      "style": "ronin"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Tsuki",
+    "name_jp": "ツキ",
+    "title": "Moonlight",
+    "element": "ice",
+    "hp": 980,
+    "atk": 80,
+    "def": 82,
+    "spd": 78,
+    "specialty": "katakana",
+    "difficulty": "beginner",
+    "description_id": "Cahaya bulan yang menenangkan",
+    "skills": [
+      {
+        "name": "Moon Strike",
+        "damage": 112,
+        "type": "physical",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Lunar Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_write"
+      },
+      {
+        "name": "Crescent Slash",
+        "damage": 192,
+        "type": "special",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Full Moon Beam",
+        "damage": 342,
+        "type": "ultimate",
+        "quiz_type": "katakana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#C5CAE9",
+      "eyes": "#9FA8DA",
+      "outfit": "#E8EAF6",
+      "accent": "#5C6BC0",
+      "style": "scholar"
+    }
+  },
+  {
+    "id": 15,
+    "name": "Arashi",
+    "name_jp": "アラシ",
+    "title": "Storm Bringer",
+    "element": "wind",
+    "hp": 860,
+    "atk": 90,
+    "def": 60,
+    "spd": 98,
+    "specialty": "katakana",
+    "difficulty": "beginner",
+    "description_id": "Pembawa badai yang dahsyat",
+    "skills": [
+      {
+        "name": "Storm Kick",
+        "damage": 126,
+        "type": "physical",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Wind Wall",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_write"
+      },
+      {
+        "name": "Cyclone Fury",
+        "damage": 206,
+        "type": "special",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Tempest Rage",
+        "damage": 356,
+        "type": "ultimate",
+        "quiz_type": "katakana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#78909C",
+      "eyes": "#B0BEC5",
+      "outfit": "#455A64",
+      "accent": "#90A4AE",
+      "style": "ninja"
+    }
+  },
+  {
+    "id": 16,
+    "name": "Kurayami",
+    "name_jp": "クラヤミ",
+    "title": "Void Master",
+    "element": "dark",
+    "hp": 930,
+    "atk": 94,
+    "def": 64,
+    "spd": 84,
+    "specialty": "katakana",
+    "difficulty": "beginner",
+    "description_id": "Penguasa kekosongan yang menakutkan",
+    "skills": [
+      {
+        "name": "Void Punch",
+        "damage": 132,
+        "type": "physical",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Shadow Cloak",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_write"
+      },
+      {
+        "name": "Black Hole",
+        "damage": 212,
+        "type": "special",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Dimension Rift",
+        "damage": 362,
+        "type": "ultimate",
+        "quiz_type": "katakana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#1A237E",
+      "eyes": "#B388FF",
+      "outfit": "#0D1137",
+      "accent": "#651FFF",
+      "style": "samurai"
+    }
+  },
+  {
+    "id": 17,
+    "name": "Kotoba",
+    "name_jp": "コトバ",
+    "title": "Word Sage",
+    "element": "light",
+    "hp": 1050,
+    "atk": 78,
+    "def": 82,
+    "spd": 76,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Sage kata-kata yang bijaksana",
+    "skills": [
+      {
+        "name": "Word Strike",
+        "damage": 110,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Lexicon Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "Dictionary Blast",
+        "damage": 195,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Thesaurus Storm",
+        "damage": 350,
+        "type": "ultimate",
+        "quiz_type": "vocab_translate"
+      }
+    ],
+    "appearance": {
+      "hair": "#FFF9C4",
+      "eyes": "#F9A825",
+      "outfit": "#FFFDE7",
+      "accent": "#FBC02D",
+      "style": "scholar"
+    }
+  },
+  {
+    "id": 18,
+    "name": "Tetsu",
+    "name_jp": "テツ",
+    "title": "Battle Scholar",
+    "element": "fire",
+    "hp": 950,
+    "atk": 88,
+    "def": 72,
+    "spd": 82,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Sarjana perang yang kuat",
+    "skills": [
+      {
+        "name": "Vocab Slash",
+        "damage": 120,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Study Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "Knowledge Bomb",
+        "damage": 200,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Wisdom Inferno",
+        "damage": 355,
+        "type": "ultimate",
+        "quiz_type": "vocab_translate"
+      }
+    ],
+    "appearance": {
+      "hair": "#C62828",
+      "eyes": "#EF5350",
+      "outfit": "#D50000",
+      "accent": "#FF8A80",
+      "style": "samurai"
+    }
+  },
+  {
+    "id": 19,
+    "name": "Hana",
+    "name_jp": "ハナ",
+    "title": "Flower Maiden",
+    "element": "earth",
+    "hp": 1020,
+    "atk": 76,
+    "def": 86,
+    "spd": 74,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Gadis bunga yang lembut tapi kuat",
+    "skills": [
+      {
+        "name": "Petal Word",
+        "damage": 105,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Garden Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "Blossom Rain",
+        "damage": 188,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Forest of Words",
+        "damage": 340,
+        "type": "ultimate",
+        "quiz_type": "vocab_reverse"
+      }
+    ],
+    "appearance": {
+      "hair": "#C8E6C9",
+      "eyes": "#66BB6A",
+      "outfit": "#F1F8E9",
+      "accent": "#43A047",
+      "style": "miko"
+    }
+  },
+  {
+    "id": 20,
+    "name": "Umi",
+    "name_jp": "ウミ",
+    "title": "Ocean Master",
+    "element": "water",
+    "hp": 990,
+    "atk": 82,
+    "def": 78,
+    "spd": 80,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Master lautan yang dalam",
+    "skills": [
+      {
+        "name": "Deep Word",
+        "damage": 116,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Coral Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "Whirlpool",
+        "damage": 196,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Kraken Words",
+        "damage": 348,
+        "type": "ultimate",
+        "quiz_type": "vocab_translate"
+      }
+    ],
+    "appearance": {
+      "hair": "#01579B",
+      "eyes": "#039BE5",
+      "outfit": "#0277BD",
+      "accent": "#4FC3F7",
+      "style": "monk"
+    }
+  },
+  {
+    "id": 21,
+    "name": "Denki",
+    "name_jp": "デンキ",
+    "title": "Electric Mind",
+    "element": "lightning",
+    "hp": 880,
+    "atk": 94,
+    "def": 62,
+    "spd": 94,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Pikiran elektrik yang cerdas",
+    "skills": [
+      {
+        "name": "Spark Word",
+        "damage": 130,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Circuit Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "Voltage Surge",
+        "damage": 210,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Plasma Lexicon",
+        "damage": 360,
+        "type": "ultimate",
+        "quiz_type": "vocab_reverse"
+      }
+    ],
+    "appearance": {
+      "hair": "#FDD835",
+      "eyes": "#FFEE58",
+      "outfit": "#F9A825",
+      "accent": "#FFD600",
+      "style": "ninja"
+    }
+  },
+  {
+    "id": 22,
+    "name": "Fubuki",
+    "name_jp": "フブキ",
+    "title": "Blizzard Queen",
+    "element": "ice",
+    "hp": 1000,
+    "atk": 80,
+    "def": 84,
+    "spd": 76,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Ratu badai salju yang cantik",
+    "skills": [
+      {
+        "name": "Frost Word",
+        "damage": 112,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Ice Wall",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "Hail Storm",
+        "damage": 192,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Arctic Freeze",
+        "damage": 345,
+        "type": "ultimate",
+        "quiz_type": "vocab_translate"
+      }
+    ],
+    "appearance": {
+      "hair": "#E1F5FE",
+      "eyes": "#4DD0E1",
+      "outfit": "#B2EBF2",
+      "accent": "#00BCD4",
+      "style": "warrior"
+    }
+  },
+  {
+    "id": 23,
+    "name": "Hayate",
+    "name_jp": "ハヤテ",
+    "title": "Swift Wind",
+    "element": "wind",
+    "hp": 850,
+    "atk": 86,
+    "def": 58,
+    "spd": 100,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Angin cepat yang tak terlihat",
+    "skills": [
+      {
+        "name": "Quick Word",
+        "damage": 124,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Breeze Block",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "Sonic Vocab",
+        "damage": 204,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Mach Lexicon",
+        "damage": 354,
+        "type": "ultimate",
+        "quiz_type": "vocab_reverse"
+      }
+    ],
+    "appearance": {
+      "hair": "#B2DFDB",
+      "eyes": "#80CBC4",
+      "outfit": "#004D40",
+      "accent": "#1DE9B6",
+      "style": "ninja"
+    }
+  },
+  {
+    "id": 24,
+    "name": "Ankoku",
+    "name_jp": "アンコク",
+    "title": "Dark Linguist",
+    "element": "dark",
+    "hp": 960,
+    "atk": 90,
+    "def": 70,
+    "spd": 82,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Ahli bahasa kegelapan",
+    "skills": [
+      {
+        "name": "Dark Word",
+        "damage": 126,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Shadow Lexicon",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "Nightmare Vocab",
+        "damage": 206,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Abyss Language",
+        "damage": 358,
+        "type": "ultimate",
+        "quiz_type": "vocab_translate"
+      }
+    ],
+    "appearance": {
+      "hair": "#311B92",
+      "eyes": "#D500F9",
+      "outfit": "#12005E",
+      "accent": "#AA00FF",
+      "style": "ronin"
+    }
+  },
+  {
+    "id": 25,
+    "name": "Kaen",
+    "name_jp": "カエン",
+    "title": "Fire Kanji",
+    "element": "fire",
+    "hp": 920,
+    "atk": 92,
+    "def": 68,
+    "spd": 86,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Pejuang kanji elemen api",
+    "skills": [
+      {
+        "name": "Kanji Strike",
+        "damage": 125,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Character Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "Radical Blast",
+        "damage": 205,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Thousand Kanji",
+        "damage": 360,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#FF6D00",
+      "eyes": "#DD2C00",
+      "outfit": "#E65100",
+      "accent": "#FF9100",
+      "style": "samurai"
+    }
+  },
+  {
+    "id": 26,
+    "name": "Suiren",
+    "name_jp": "スイレン",
+    "title": "Water Lily",
+    "element": "water",
+    "hp": 1010,
+    "atk": 78,
+    "def": 84,
+    "spd": 78,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Bunga teratai air penguasa kanji",
+    "skills": [
+      {
+        "name": "Water Kanji",
+        "damage": 108,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Lotus Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "River of Signs",
+        "damage": 190,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Ocean Script",
+        "damage": 345,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#4DD0E1",
+      "eyes": "#0097A7",
+      "outfit": "#006064",
+      "accent": "#84FFFF",
+      "style": "miko"
+    }
+  },
+  {
+    "id": 27,
+    "name": "Iwao",
+    "name_jp": "イワオ",
+    "title": "Stone Giant",
+    "element": "earth",
+    "hp": 1180,
+    "atk": 74,
+    "def": 98,
+    "spd": 56,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Raksasa batu yang tak tergoyahkan",
+    "skills": [
+      {
+        "name": "Stone Kanji",
+        "damage": 100,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Mountain Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "Boulder Crush",
+        "damage": 182,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Continental Shift",
+        "damage": 335,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#6D4C41",
+      "eyes": "#8D6E63",
+      "outfit": "#3E2723",
+      "accent": "#A1887F",
+      "style": "warrior"
+    }
+  },
+  {
+    "id": 28,
+    "name": "Inazuma",
+    "name_jp": "イナズマ",
+    "title": "Lightning Kanji",
+    "element": "lightning",
+    "hp": 870,
+    "atk": 96,
+    "def": 60,
+    "spd": 96,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Kilat kanji yang menyambar cepat",
+    "skills": [
+      {
+        "name": "Lightning Kanji",
+        "damage": 134,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Volt Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "Thunder Script",
+        "damage": 214,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Zeus Kanji",
+        "damage": 368,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#FFD600",
+      "eyes": "#FFAB00",
+      "outfit": "#FF6F00",
+      "accent": "#FFD740",
+      "style": "ninja"
+    }
+  },
+  {
+    "id": 29,
+    "name": "Shirayuki",
+    "name_jp": "シラユキ",
+    "title": "White Snow",
+    "element": "ice",
+    "hp": 1040,
+    "atk": 76,
+    "def": 86,
+    "spd": 74,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Salju putih yang membekukan kanji",
+    "skills": [
+      {
+        "name": "Frozen Kanji",
+        "damage": 106,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Crystal Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "Diamond Dust",
+        "damage": 188,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Glacier Script",
+        "damage": 342,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#ECEFF1",
+      "eyes": "#90CAF9",
+      "outfit": "#F5F5F5",
+      "accent": "#64B5F6",
+      "style": "scholar"
+    }
+  },
+  {
+    "id": 30,
+    "name": "Kamikaze",
+    "name_jp": "カミカゼ",
+    "title": "Divine Wind",
+    "element": "wind",
+    "hp": 860,
+    "atk": 88,
+    "def": 62,
+    "spd": 98,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Angin ilahi yang menguasai kanji",
+    "skills": [
+      {
+        "name": "Wind Kanji",
+        "damage": 124,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Gale Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "Tornado Script",
+        "damage": 204,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Divine Storm",
+        "damage": 356,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#80CBC4",
+      "eyes": "#26A69A",
+      "outfit": "#004D40",
+      "accent": "#A7FFEB",
+      "style": "monk"
+    }
+  },
+  {
+    "id": 31,
+    "name": "Meiou",
+    "name_jp": "メイオウ",
+    "title": "Dark King",
+    "element": "dark",
+    "hp": 980,
+    "atk": 90,
+    "def": 74,
+    "spd": 80,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Raja kegelapan penguasa kanji gelap",
+    "skills": [
+      {
+        "name": "Dark Kanji",
+        "damage": 128,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Demon Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "Cursed Script",
+        "damage": 208,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Hell Script",
+        "damage": 362,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#1A237E",
+      "eyes": "#E040FB",
+      "outfit": "#0D1137",
+      "accent": "#EA80FC",
+      "style": "ronin"
+    }
+  },
+  {
+    "id": 32,
+    "name": "Hikari",
+    "name_jp": "ヒカリ",
+    "title": "Radiant Kanji",
+    "element": "light",
+    "hp": 1000,
+    "atk": 84,
+    "def": 76,
+    "spd": 82,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Cahaya yang membawa kanji suci",
+    "skills": [
+      {
+        "name": "Holy Kanji",
+        "damage": 118,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Sacred Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "Radiant Script",
+        "damage": 198,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Heaven Script",
+        "damage": 352,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#FFF176",
+      "eyes": "#FFD54F",
+      "outfit": "#FFF9C4",
+      "accent": "#FFCA28",
+      "style": "miko"
+    }
+  },
+  {
+    "id": 33,
+    "name": "Bunpou",
+    "name_jp": "ブンポウ",
+    "title": "Grammar Sage",
+    "element": "light",
+    "hp": 1100,
+    "atk": 80,
+    "def": 80,
+    "spd": 78,
+    "specialty": "grammar",
+    "difficulty": "expert",
+    "description_id": "Sage tata bahasa yang legendaris",
+    "skills": [
+      {
+        "name": "Grammar Strike",
+        "damage": 115,
+        "type": "physical",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Syntax Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Conjugation Blast",
+        "damage": 200,
+        "type": "special",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Perfect Grammar",
+        "damage": 355,
+        "type": "ultimate",
+        "quiz_type": "grammar_fill"
+      }
+    ],
+    "appearance": {
+      "hair": "#E0E0E0",
+      "eyes": "#9E9E9E",
+      "outfit": "#F5F5F5",
+      "accent": "#BDBDBD",
+      "style": "scholar"
+    }
+  },
+  {
+    "id": 34,
+    "name": "Tango",
+    "name_jp": "タンゴ",
+    "title": "Word Master",
+    "element": "fire",
+    "hp": 980,
+    "atk": 86,
+    "def": 74,
+    "spd": 84,
+    "specialty": "grammar",
+    "difficulty": "expert",
+    "description_id": "Master kata yang menguasai semua struktur",
+    "skills": [
+      {
+        "name": "Particle Punch",
+        "damage": 122,
+        "type": "physical",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Structure Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Sentence Storm",
+        "damage": 205,
+        "type": "special",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Language Meteor",
+        "damage": 360,
+        "type": "ultimate",
+        "quiz_type": "grammar_fill"
+      }
+    ],
+    "appearance": {
+      "hair": "#FF7043",
+      "eyes": "#FF5722",
+      "outfit": "#BF360C",
+      "accent": "#FF8A65",
+      "style": "samurai"
+    }
+  },
+  {
+    "id": 35,
+    "name": "Kaiwa",
+    "name_jp": "カイワ",
+    "title": "Conversation Queen",
+    "element": "water",
+    "hp": 1060,
+    "atk": 76,
+    "def": 82,
+    "spd": 78,
+    "specialty": "grammar",
+    "difficulty": "expert",
+    "description_id": "Ratu percakapan yang fasih",
+    "skills": [
+      {
+        "name": "Dialog Strike",
+        "damage": 108,
+        "type": "physical",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Polite Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Keigo Blast",
+        "damage": 192,
+        "type": "special",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Native Speaker",
+        "damage": 348,
+        "type": "ultimate",
+        "quiz_type": "grammar_fill"
+      }
+    ],
+    "appearance": {
+      "hair": "#5C6BC0",
+      "eyes": "#7986CB",
+      "outfit": "#283593",
+      "accent": "#8C9EFF",
+      "style": "scholar"
+    }
+  },
+  {
+    "id": 36,
+    "name": "Shogun",
+    "name_jp": "ショウグン",
+    "title": "Grammar Warlord",
+    "element": "earth",
+    "hp": 1150,
+    "atk": 82,
+    "def": 90,
+    "spd": 68,
+    "specialty": "grammar",
+    "difficulty": "expert",
+    "description_id": "Panglima perang tata bahasa",
+    "skills": [
+      {
+        "name": "Command Strike",
+        "damage": 118,
+        "type": "physical",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Fortress Guard",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Army of Words",
+        "damage": 198,
+        "type": "special",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Emperor Decree",
+        "damage": 352,
+        "type": "ultimate",
+        "quiz_type": "grammar_fill"
+      }
+    ],
+    "appearance": {
+      "hair": "#4E342E",
+      "eyes": "#D7CCC8",
+      "outfit": "#1B0000",
+      "accent": "#D4AF37",
+      "style": "samurai"
+    }
+  },
+  {
+    "id": 37,
+    "name": "Ryuujin",
+    "name_jp": "リュウジン",
+    "title": "Dragon God",
+    "element": "fire",
+    "hp": 1100,
+    "atk": 95,
+    "def": 80,
+    "spd": 85,
+    "specialty": "all",
+    "difficulty": "master",
+    "description_id": "Dewa naga yang menguasai semua bahasa",
+    "skills": [
+      {
+        "name": "Dragon Hiragana",
+        "damage": 135,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Dragon Katakana",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Dragon Vocabulary",
+        "damage": 215,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Dragon Kanji",
+        "damage": 380,
+        "type": "ultimate",
+        "quiz_type": "kanji_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#B71C1C",
+      "eyes": "#FFD600",
+      "outfit": "#D50000",
+      "accent": "#FF1744",
+      "style": "warrior"
+    }
+  },
+  {
+    "id": 38,
+    "name": "Amaterasu",
+    "name_jp": "アマテラス",
+    "title": "Sun Goddess",
+    "element": "light",
+    "hp": 1150,
+    "atk": 90,
+    "def": 85,
+    "spd": 82,
+    "specialty": "all",
+    "difficulty": "master",
+    "description_id": "Dewi matahari yang agung",
+    "skills": [
+      {
+        "name": "Solar Hiragana",
+        "damage": 130,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Dawn Katakana",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Radiant Vocabulary",
+        "damage": 210,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Divine Kanji",
+        "damage": 375,
+        "type": "ultimate",
+        "quiz_type": "kanji_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#FFC107",
+      "eyes": "#FF6F00",
+      "outfit": "#FFFFFF",
+      "accent": "#FFD700",
+      "style": "miko"
+    }
+  },
+  {
+    "id": 39,
+    "name": "Susanoo",
+    "name_jp": "スサノオ",
+    "title": "Storm God",
+    "element": "lightning",
+    "hp": 1080,
+    "atk": 98,
+    "def": 75,
+    "spd": 88,
+    "specialty": "all",
+    "difficulty": "master",
+    "description_id": "Dewa badai yang tak terkalahkan",
+    "skills": [
+      {
+        "name": "Storm Hiragana",
+        "damage": 138,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Thunder Katakana",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_write"
+      },
+      {
+        "name": "Tempest Vocabulary",
+        "damage": 218,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Godly Kanji",
+        "damage": 385,
+        "type": "ultimate",
+        "quiz_type": "kanji_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#1A237E",
+      "eyes": "#304FFE",
+      "outfit": "#0D47A1",
+      "accent": "#448AFF",
+      "style": "warrior"
+    }
+  },
+  {
+    "id": 40,
+    "name": "Tsukuyomi",
+    "name_jp": "ツクヨミ",
+    "title": "Moon God",
+    "element": "dark",
+    "hp": 1120,
+    "atk": 92,
+    "def": 82,
+    "spd": 84,
+    "specialty": "all",
+    "difficulty": "master",
+    "description_id": "Dewa bulan penguasa semua ilmu",
+    "skills": [
+      {
+        "name": "Lunar Hiragana",
+        "damage": 132,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Eclipse Katakana",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Night Vocabulary",
+        "damage": 212,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Cosmic Grammar",
+        "damage": 370,
+        "type": "ultimate",
+        "quiz_type": "grammar_fill"
+      }
+    ],
+    "appearance": {
+      "hair": "#4A148C",
+      "eyes": "#E040FB",
+      "outfit": "#12005E",
+      "accent": "#D500F9",
+      "style": "ronin"
+    }
+  },
+  {
+    "id": 41,
+    "name": "Kurogane",
+    "name_jp": "クロガネ",
+    "title": "Iron Core",
+    "element": "earth",
+    "hp": 1017,
+    "atk": 79,
+    "def": 69,
+    "spd": 79,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Iron Core — Unit tempur kanji berelemen earth",
+    "skills": [
+      {
+        "name": "Iron Core Strike",
+        "damage": 115,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "EARTH Surge",
+        "damage": 195,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Kurogane Overdrive",
+        "damage": 345,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#7fb073",
+      "eyes": "#bef264",
+      "outfit": "#425e3b",
+      "accent": "#c2a878",
+      "style": "warrior"
+    }
+  },
+  {
+    "id": 42,
+    "name": "Akatsuki",
+    "name_jp": "アカツキ",
+    "title": "Dawn Unit",
+    "element": "fire",
+    "hp": 1054,
+    "atk": 92,
+    "def": 86,
+    "spd": 98,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Dawn Unit — Unit tempur vocabulary berelemen fire",
+    "skills": [
+      {
+        "name": "Dawn Unit Strike",
+        "damage": 121,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "FIRE Surge",
+        "damage": 201,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Akatsuki Overdrive",
+        "damage": 353,
+        "type": "ultimate",
+        "quiz_type": "vocab_reverse"
+      }
+    ],
+    "appearance": {
+      "hair": "#d96b5b",
+      "eyes": "#ff9e64",
+      "outfit": "#9e3a32",
+      "accent": "#e6a15c",
+      "style": "ninja"
+    }
+  },
+  {
+    "id": 43,
+    "name": "Shirogane",
+    "name_jp": "シロガネ",
+    "title": "Silver Frame",
+    "element": "ice",
+    "hp": 1091,
+    "atk": 81,
+    "def": 73,
+    "spd": 85,
+    "specialty": "katakana",
+    "difficulty": "beginner",
+    "description_id": "Silver Frame — Unit tempur katakana berelemen ice",
+    "skills": [
+      {
+        "name": "Silver Frame Strike",
+        "damage": 127,
+        "type": "physical",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_write"
+      },
+      {
+        "name": "ICE Surge",
+        "damage": 207,
+        "type": "special",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Shirogane Overdrive",
+        "damage": 361,
+        "type": "ultimate",
+        "quiz_type": "katakana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#8ec1cf",
+      "eyes": "#bae6fd",
+      "outfit": "#3d5c66",
+      "accent": "#e2e8f0",
+      "style": "samurai"
+    }
+  },
+  {
+    "id": 44,
+    "name": "Raimei",
+    "name_jp": "ライメイ",
+    "title": "Volt Pulse",
+    "element": "lightning",
+    "hp": 1128,
+    "atk": 94,
+    "def": 90,
+    "spd": 72,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Volt Pulse — Unit tempur kanji berelemen lightning",
+    "skills": [
+      {
+        "name": "Volt Pulse Strike",
+        "damage": 133,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "LIGHTNING Surge",
+        "damage": 213,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Raimei Overdrive",
+        "damage": 369,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#e0b54c",
+      "eyes": "#fde047",
+      "outfit": "#5b4c24",
+      "accent": "#f4d06f",
+      "style": "miko"
+    }
+  },
+  {
+    "id": 45,
+    "name": "Hyourin",
+    "name_jp": "ヒョウリン",
+    "title": "Frost Gear",
+    "element": "ice",
+    "hp": 1165,
+    "atk": 83,
+    "def": 77,
+    "spd": 91,
+    "specialty": "grammar",
+    "difficulty": "expert",
+    "description_id": "Frost Gear — Unit tempur grammar berelemen ice",
+    "skills": [
+      {
+        "name": "Frost Gear Strike",
+        "damage": 139,
+        "type": "physical",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "ICE Surge",
+        "damage": 219,
+        "type": "special",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Hyourin Overdrive",
+        "damage": 377,
+        "type": "ultimate",
+        "quiz_type": "grammar_fill"
+      }
+    ],
+    "appearance": {
+      "hair": "#8ec1cf",
+      "eyes": "#bae6fd",
+      "outfit": "#3d5c66",
+      "accent": "#e2e8f0",
+      "style": "ronin"
+    }
+  },
+  {
+    "id": 46,
+    "name": "Suisei",
+    "name_jp": "スイセイ",
+    "title": "Comet Bot",
+    "element": "water",
+    "hp": 922,
+    "atk": 96,
+    "def": 64,
+    "spd": 78,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Comet Bot — Unit tempur vocabulary berelemen water",
+    "skills": [
+      {
+        "name": "Comet Bot Strike",
+        "damage": 115,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "WATER Surge",
+        "damage": 195,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Suisei Overdrive",
+        "damage": 385,
+        "type": "ultimate",
+        "quiz_type": "vocab_reverse"
+      }
+    ],
+    "appearance": {
+      "hair": "#6998cf",
+      "eyes": "#7dd3fc",
+      "outfit": "#2f537d",
+      "accent": "#93c5fd",
+      "style": "monk"
+    }
+  },
+  {
+    "id": 47,
+    "name": "Hayabusa",
+    "name_jp": "ハヤブサ",
+    "title": "Falcon Wing",
+    "element": "wind",
+    "hp": 959,
+    "atk": 85,
+    "def": 81,
+    "spd": 97,
+    "specialty": "hiragana",
+    "difficulty": "beginner",
+    "description_id": "Falcon Wing — Unit tempur hiragana berelemen wind",
+    "skills": [
+      {
+        "name": "Falcon Wing Strike",
+        "damage": 121,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "hiragana_write"
+      },
+      {
+        "name": "WIND Surge",
+        "damage": 201,
+        "type": "special",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Hayabusa Overdrive",
+        "damage": 345,
+        "type": "ultimate",
+        "quiz_type": "hiragana_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#5eafa8",
+      "eyes": "#5eead4",
+      "outfit": "#2a5955",
+      "accent": "#a7f3d0",
+      "style": "scholar"
+    }
+  },
+  {
+    "id": 48,
+    "name": "Kagero",
+    "name_jp": "カゲロウ",
+    "title": "Mirage Unit",
+    "element": "dark",
+    "hp": 996,
+    "atk": 74,
+    "def": 68,
+    "spd": 84,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Mirage Unit — Unit tempur kanji berelemen dark",
+    "skills": [
+      {
+        "name": "Mirage Unit Strike",
+        "damage": 127,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "DARK Surge",
+        "damage": 207,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Kagero Overdrive",
+        "damage": 353,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#8572b8",
+      "eyes": "#c4b5fd",
+      "outfit": "#2d2640",
+      "accent": "#a78bfa",
+      "style": "warrior"
+    }
+  },
+  {
+    "id": 49,
+    "name": "Tsubasa",
+    "name_jp": "ツバサ",
+    "title": "Sky Glider",
+    "element": "wind",
+    "hp": 1033,
+    "atk": 87,
+    "def": 85,
+    "spd": 71,
+    "specialty": "katakana",
+    "difficulty": "beginner",
+    "description_id": "Sky Glider — Unit tempur katakana berelemen wind",
+    "skills": [
+      {
+        "name": "Sky Glider Strike",
+        "damage": 133,
+        "type": "physical",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_write"
+      },
+      {
+        "name": "WIND Surge",
+        "damage": 213,
+        "type": "special",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Tsubasa Overdrive",
+        "damage": 361,
+        "type": "ultimate",
+        "quiz_type": "katakana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#5eafa8",
+      "eyes": "#5eead4",
+      "outfit": "#2a5955",
+      "accent": "#a7f3d0",
+      "style": "ninja"
+    }
+  },
+  {
+    "id": 50,
+    "name": "Mugen",
+    "name_jp": "ムゲン",
+    "title": "Infinity Core",
+    "element": "light",
+    "hp": 1070,
+    "atk": 76,
+    "def": 72,
+    "spd": 90,
+    "specialty": "all",
+    "difficulty": "master",
+    "description_id": "Infinity Core — Unit tempur all berelemen light",
+    "skills": [
+      {
+        "name": "Infinity Core Strike",
+        "damage": 139,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "LIGHT Surge",
+        "damage": 219,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Mugen Overdrive",
+        "damage": 369,
+        "type": "ultimate",
+        "quiz_type": "kanji_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#dcd8cf",
+      "eyes": "#fcd34d",
+      "outfit": "#565d70",
+      "accent": "#e8c170",
+      "style": "samurai"
+    }
+  },
+  {
+    "id": 51,
+    "name": "Setsuna",
+    "name_jp": "セツナ",
+    "title": "Flash Frame",
+    "element": "lightning",
+    "hp": 1107,
+    "atk": 89,
+    "def": 89,
+    "spd": 77,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Flash Frame — Unit tempur vocabulary berelemen lightning",
+    "skills": [
+      {
+        "name": "Flash Frame Strike",
+        "damage": 115,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "LIGHTNING Surge",
+        "damage": 195,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Setsuna Overdrive",
+        "damage": 377,
+        "type": "ultimate",
+        "quiz_type": "vocab_reverse"
+      }
+    ],
+    "appearance": {
+      "hair": "#e0b54c",
+      "eyes": "#fde047",
+      "outfit": "#5b4c24",
+      "accent": "#f4d06f",
+      "style": "miko"
+    }
+  },
+  {
+    "id": 52,
+    "name": "Yuuki",
+    "name_jp": "ユウキ",
+    "title": "Brave Mech",
+    "element": "fire",
+    "hp": 1144,
+    "atk": 78,
+    "def": 76,
+    "spd": 96,
+    "specialty": "hiragana",
+    "difficulty": "beginner",
+    "description_id": "Brave Mech — Unit tempur hiragana berelemen fire",
+    "skills": [
+      {
+        "name": "Brave Mech Strike",
+        "damage": 121,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "hiragana_write"
+      },
+      {
+        "name": "FIRE Surge",
+        "damage": 201,
+        "type": "special",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Yuuki Overdrive",
+        "damage": 385,
+        "type": "ultimate",
+        "quiz_type": "hiragana_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#d96b5b",
+      "eyes": "#ff9e64",
+      "outfit": "#9e3a32",
+      "accent": "#e6a15c",
+      "style": "ronin"
+    }
+  },
+  {
+    "id": 53,
+    "name": "Sora",
+    "name_jp": "ソラ",
+    "title": "Aero Unit",
+    "element": "wind",
+    "hp": 901,
+    "atk": 91,
+    "def": 63,
+    "spd": 83,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Aero Unit — Unit tempur vocabulary berelemen wind",
+    "skills": [
+      {
+        "name": "Aero Unit Strike",
+        "damage": 127,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "WIND Surge",
+        "damage": 207,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Sora Overdrive",
+        "damage": 345,
+        "type": "ultimate",
+        "quiz_type": "vocab_reverse"
+      }
+    ],
+    "appearance": {
+      "hair": "#5eafa8",
+      "eyes": "#5eead4",
+      "outfit": "#2a5955",
+      "accent": "#a7f3d0",
+      "style": "monk"
+    }
+  },
+  {
+    "id": 54,
+    "name": "Riku",
+    "name_jp": "リク",
+    "title": "Terra Bot",
+    "element": "earth",
+    "hp": 938,
+    "atk": 80,
+    "def": 80,
+    "spd": 70,
+    "specialty": "hiragana",
+    "difficulty": "beginner",
+    "description_id": "Terra Bot — Unit tempur hiragana berelemen earth",
+    "skills": [
+      {
+        "name": "Terra Bot Strike",
+        "damage": 133,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "hiragana_write"
+      },
+      {
+        "name": "EARTH Surge",
+        "damage": 213,
+        "type": "special",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Riku Overdrive",
+        "damage": 353,
+        "type": "ultimate",
+        "quiz_type": "hiragana_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#7fb073",
+      "eyes": "#bef264",
+      "outfit": "#425e3b",
+      "accent": "#c2a878",
+      "style": "scholar"
+    }
+  },
+  {
+    "id": 55,
+    "name": "Shinobi",
+    "name_jp": "シノビ",
+    "title": "Stealth MK-II",
+    "element": "dark",
+    "hp": 975,
+    "atk": 93,
+    "def": 67,
+    "spd": 89,
+    "specialty": "katakana",
+    "difficulty": "beginner",
+    "description_id": "Stealth MK-II — Unit tempur katakana berelemen dark",
+    "skills": [
+      {
+        "name": "Stealth MK-II Strike",
+        "damage": 139,
+        "type": "physical",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_write"
+      },
+      {
+        "name": "DARK Surge",
+        "damage": 219,
+        "type": "special",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Shinobi Overdrive",
+        "damage": 361,
+        "type": "ultimate",
+        "quiz_type": "katakana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#8572b8",
+      "eyes": "#c4b5fd",
+      "outfit": "#2d2640",
+      "accent": "#a78bfa",
+      "style": "warrior"
+    }
+  },
+  {
+    "id": 56,
+    "name": "Ginga",
+    "name_jp": "ギンガ",
+    "title": "Galaxy Core",
+    "element": "light",
+    "hp": 1012,
+    "atk": 82,
+    "def": 84,
+    "spd": 76,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Galaxy Core — Unit tempur kanji berelemen light",
+    "skills": [
+      {
+        "name": "Galaxy Core Strike",
+        "damage": 115,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "LIGHT Surge",
+        "damage": 195,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Ginga Overdrive",
+        "damage": 369,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#dcd8cf",
+      "eyes": "#fcd34d",
+      "outfit": "#565d70",
+      "accent": "#e8c170",
+      "style": "ninja"
+    }
+  },
+  {
+    "id": 57,
+    "name": "Kouga",
+    "name_jp": "コウガ",
+    "title": "Fang Unit",
+    "element": "earth",
+    "hp": 1049,
+    "atk": 95,
+    "def": 71,
+    "spd": 95,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Fang Unit — Unit tempur vocabulary berelemen earth",
+    "skills": [
+      {
+        "name": "Fang Unit Strike",
+        "damage": 121,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "EARTH Surge",
+        "damage": 201,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Kouga Overdrive",
+        "damage": 377,
+        "type": "ultimate",
+        "quiz_type": "vocab_reverse"
+      }
+    ],
+    "appearance": {
+      "hair": "#7fb073",
+      "eyes": "#bef264",
+      "outfit": "#425e3b",
+      "accent": "#c2a878",
+      "style": "samurai"
+    }
+  },
+  {
+    "id": 58,
+    "name": "Kurenai",
+    "name_jp": "クレナイ",
+    "title": "Crimson Chassis",
+    "element": "fire",
+    "hp": 1086,
+    "atk": 84,
+    "def": 88,
+    "spd": 82,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Crimson Chassis — Unit tempur kanji berelemen fire",
+    "skills": [
+      {
+        "name": "Crimson Chassis Strike",
+        "damage": 127,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "FIRE Surge",
+        "damage": 207,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Kurenai Overdrive",
+        "damage": 385,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#d96b5b",
+      "eyes": "#ff9e64",
+      "outfit": "#9e3a32",
+      "accent": "#e6a15c",
+      "style": "miko"
+    }
+  },
+  {
+    "id": 59,
+    "name": "Fumiko",
+    "name_jp": "フミコ",
+    "title": "Script Drone",
+    "element": "light",
+    "hp": 1123,
+    "atk": 97,
+    "def": 75,
+    "spd": 69,
+    "specialty": "grammar",
+    "difficulty": "expert",
+    "description_id": "Script Drone — Unit tempur grammar berelemen light",
+    "skills": [
+      {
+        "name": "Script Drone Strike",
+        "damage": 133,
+        "type": "physical",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "LIGHT Surge",
+        "damage": 213,
+        "type": "special",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Fumiko Overdrive",
+        "damage": 345,
+        "type": "ultimate",
+        "quiz_type": "grammar_fill"
+      }
+    ],
+    "appearance": {
+      "hair": "#dcd8cf",
+      "eyes": "#fcd34d",
+      "outfit": "#565d70",
+      "accent": "#e8c170",
+      "style": "ronin"
+    }
+  },
+  {
+    "id": 60,
+    "name": "Haruka",
+    "name_jp": "ハルカ",
+    "title": "Horizon Unit",
+    "element": "water",
+    "hp": 1160,
+    "atk": 86,
+    "def": 62,
+    "spd": 88,
+    "specialty": "hiragana",
+    "difficulty": "beginner",
+    "description_id": "Horizon Unit — Unit tempur hiragana berelemen water",
+    "skills": [
+      {
+        "name": "Horizon Unit Strike",
+        "damage": 139,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "hiragana_write"
+      },
+      {
+        "name": "WATER Surge",
+        "damage": 219,
+        "type": "special",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Haruka Overdrive",
+        "damage": 353,
+        "type": "ultimate",
+        "quiz_type": "hiragana_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#6998cf",
+      "eyes": "#7dd3fc",
+      "outfit": "#2f537d",
+      "accent": "#93c5fd",
+      "style": "monk"
+    }
+  },
+  {
+    "id": 61,
+    "name": "Renji",
+    "name_jp": "レンジ",
+    "title": "Spark Chassis",
+    "element": "lightning",
+    "hp": 917,
+    "atk": 75,
+    "def": 79,
+    "spd": 75,
+    "specialty": "katakana",
+    "difficulty": "beginner",
+    "description_id": "Spark Chassis — Unit tempur katakana berelemen lightning",
+    "skills": [
+      {
+        "name": "Spark Chassis Strike",
+        "damage": 115,
+        "type": "physical",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_write"
+      },
+      {
+        "name": "LIGHTNING Surge",
+        "damage": 195,
+        "type": "special",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Renji Overdrive",
+        "damage": 361,
+        "type": "ultimate",
+        "quiz_type": "katakana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#e0b54c",
+      "eyes": "#fde047",
+      "outfit": "#5b4c24",
+      "accent": "#f4d06f",
+      "style": "scholar"
+    }
+  },
+  {
+    "id": 62,
+    "name": "Takumi",
+    "name_jp": "タクミ",
+    "title": "Artisan Mech",
+    "element": "earth",
+    "hp": 954,
+    "atk": 88,
+    "def": 66,
+    "spd": 94,
+    "specialty": "grammar",
+    "difficulty": "expert",
+    "description_id": "Artisan Mech — Unit tempur grammar berelemen earth",
+    "skills": [
+      {
+        "name": "Artisan Mech Strike",
+        "damage": 121,
+        "type": "physical",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "EARTH Surge",
+        "damage": 201,
+        "type": "special",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Takumi Overdrive",
+        "damage": 369,
+        "type": "ultimate",
+        "quiz_type": "grammar_fill"
+      }
+    ],
+    "appearance": {
+      "hair": "#7fb073",
+      "eyes": "#bef264",
+      "outfit": "#425e3b",
+      "accent": "#c2a878",
+      "style": "warrior"
+    }
+  },
+  {
+    "id": 63,
+    "name": "Daichi",
+    "name_jp": "ダイチ",
+    "title": "Quake Guard",
+    "element": "earth",
+    "hp": 991,
+    "atk": 77,
+    "def": 83,
+    "spd": 81,
+    "specialty": "katakana",
+    "difficulty": "beginner",
+    "description_id": "Quake Guard — Unit tempur katakana berelemen earth",
+    "skills": [
+      {
+        "name": "Quake Guard Strike",
+        "damage": 127,
+        "type": "physical",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_write"
+      },
+      {
+        "name": "EARTH Surge",
+        "damage": 207,
+        "type": "special",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Daichi Overdrive",
+        "damage": 377,
+        "type": "ultimate",
+        "quiz_type": "katakana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#7fb073",
+      "eyes": "#bef264",
+      "outfit": "#425e3b",
+      "accent": "#c2a878",
+      "style": "ninja"
+    }
+  },
+  {
+    "id": 64,
+    "name": "Kaito",
+    "name_jp": "カイト",
+    "title": "Tide Scout",
+    "element": "water",
+    "hp": 1028,
+    "atk": 90,
+    "def": 70,
+    "spd": 68,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Tide Scout — Unit tempur kanji berelemen water",
+    "skills": [
+      {
+        "name": "Tide Scout Strike",
+        "damage": 133,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "WATER Surge",
+        "damage": 213,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Kaito Overdrive",
+        "damage": 385,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#6998cf",
+      "eyes": "#7dd3fc",
+      "outfit": "#2f537d",
+      "accent": "#93c5fd",
+      "style": "samurai"
+    }
+  },
+  {
+    "id": 65,
+    "name": "Natsuki",
+    "name_jp": "ナツキ",
+    "title": "Summer Core",
+    "element": "fire",
+    "hp": 1065,
+    "atk": 79,
+    "def": 87,
+    "spd": 87,
+    "specialty": "hiragana",
+    "difficulty": "beginner",
+    "description_id": "Summer Core — Unit tempur hiragana berelemen fire",
+    "skills": [
+      {
+        "name": "Summer Core Strike",
+        "damage": 139,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "hiragana_write"
+      },
+      {
+        "name": "FIRE Surge",
+        "damage": 219,
+        "type": "special",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Natsuki Overdrive",
+        "damage": 345,
+        "type": "ultimate",
+        "quiz_type": "hiragana_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#d96b5b",
+      "eyes": "#ff9e64",
+      "outfit": "#9e3a32",
+      "accent": "#e6a15c",
+      "style": "miko"
+    }
+  },
+  {
+    "id": 66,
+    "name": "Yuzuki",
+    "name_jp": "ユヅキ",
+    "title": "Lunar Circuit",
+    "element": "ice",
+    "hp": 1102,
+    "atk": 92,
+    "def": 74,
+    "spd": 74,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Lunar Circuit — Unit tempur vocabulary berelemen ice",
+    "skills": [
+      {
+        "name": "Lunar Circuit Strike",
+        "damage": 115,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "ICE Surge",
+        "damage": 195,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Yuzuki Overdrive",
+        "damage": 353,
+        "type": "ultimate",
+        "quiz_type": "vocab_reverse"
+      }
+    ],
+    "appearance": {
+      "hair": "#8ec1cf",
+      "eyes": "#bae6fd",
+      "outfit": "#3d5c66",
+      "accent": "#e2e8f0",
+      "style": "ronin"
+    }
+  },
+  {
+    "id": 67,
+    "name": "Aoi",
+    "name_jp": "アオイ",
+    "title": "Azure Frame",
+    "element": "water",
+    "hp": 1139,
+    "atk": 81,
+    "def": 91,
+    "spd": 93,
+    "specialty": "grammar",
+    "difficulty": "expert",
+    "description_id": "Azure Frame — Unit tempur grammar berelemen water",
+    "skills": [
+      {
+        "name": "Azure Frame Strike",
+        "damage": 121,
+        "type": "physical",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "WATER Surge",
+        "damage": 201,
+        "type": "special",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Aoi Overdrive",
+        "damage": 361,
+        "type": "ultimate",
+        "quiz_type": "grammar_fill"
+      }
+    ],
+    "appearance": {
+      "hair": "#6998cf",
+      "eyes": "#7dd3fc",
+      "outfit": "#2f537d",
+      "accent": "#93c5fd",
+      "style": "monk"
+    }
+  },
+  {
+    "id": 68,
+    "name": "Keita",
+    "name_jp": "ケイタ",
+    "title": "Pulse Runner",
+    "element": "lightning",
+    "hp": 1176,
+    "atk": 94,
+    "def": 78,
+    "spd": 80,
+    "specialty": "hiragana",
+    "difficulty": "beginner",
+    "description_id": "Pulse Runner — Unit tempur hiragana berelemen lightning",
+    "skills": [
+      {
+        "name": "Pulse Runner Strike",
+        "damage": 127,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "hiragana_write"
+      },
+      {
+        "name": "LIGHTNING Surge",
+        "damage": 207,
+        "type": "special",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Keita Overdrive",
+        "damage": 369,
+        "type": "ultimate",
+        "quiz_type": "hiragana_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#e0b54c",
+      "eyes": "#fde047",
+      "outfit": "#5b4c24",
+      "accent": "#f4d06f",
+      "style": "scholar"
+    }
+  },
+  {
+    "id": 69,
+    "name": "Asuka",
+    "name_jp": "アスカ",
+    "title": "Dawn Wing",
+    "element": "light",
+    "hp": 933,
+    "atk": 83,
+    "def": 65,
+    "spd": 99,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Dawn Wing — Unit tempur vocabulary berelemen light",
+    "skills": [
+      {
+        "name": "Dawn Wing Strike",
+        "damage": 133,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "LIGHT Surge",
+        "damage": 213,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Asuka Overdrive",
+        "damage": 377,
+        "type": "ultimate",
+        "quiz_type": "vocab_reverse"
+      }
+    ],
+    "appearance": {
+      "hair": "#dcd8cf",
+      "eyes": "#fcd34d",
+      "outfit": "#565d70",
+      "accent": "#e8c170",
+      "style": "warrior"
+    }
+  },
+  {
+    "id": 70,
+    "name": "Ryusei",
+    "name_jp": "リュウセイ",
+    "title": "Meteor Bot",
+    "element": "fire",
+    "hp": 970,
+    "atk": 96,
+    "def": 82,
+    "spd": 86,
+    "specialty": "grammar",
+    "difficulty": "expert",
+    "description_id": "Meteor Bot — Unit tempur grammar berelemen fire",
+    "skills": [
+      {
+        "name": "Meteor Bot Strike",
+        "damage": 139,
+        "type": "physical",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "FIRE Surge",
+        "damage": 219,
+        "type": "special",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Ryusei Overdrive",
+        "damage": 385,
+        "type": "ultimate",
+        "quiz_type": "grammar_fill"
+      }
+    ],
+    "appearance": {
+      "hair": "#d96b5b",
+      "eyes": "#ff9e64",
+      "outfit": "#9e3a32",
+      "accent": "#e6a15c",
+      "style": "ninja"
+    }
+  },
+  {
+    "id": 71,
+    "name": "Hibiki",
+    "name_jp": "ヒビキ",
+    "title": "Echo Unit",
+    "element": "wind",
+    "hp": 1007,
+    "atk": 85,
+    "def": 69,
+    "spd": 73,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Echo Unit — Unit tempur kanji berelemen wind",
+    "skills": [
+      {
+        "name": "Echo Unit Strike",
+        "damage": 115,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "WIND Surge",
+        "damage": 195,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Hibiki Overdrive",
+        "damage": 345,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#5eafa8",
+      "eyes": "#5eead4",
+      "outfit": "#2a5955",
+      "accent": "#a7f3d0",
+      "style": "samurai"
+    }
+  },
+  {
+    "id": 72,
+    "name": "Kazuma",
+    "name_jp": "カズマ",
+    "title": "Gale Blade",
+    "element": "wind",
+    "hp": 1044,
+    "atk": 74,
+    "def": 86,
+    "spd": 92,
+    "specialty": "grammar",
+    "difficulty": "expert",
+    "description_id": "Gale Blade — Unit tempur grammar berelemen wind",
+    "skills": [
+      {
+        "name": "Gale Blade Strike",
+        "damage": 121,
+        "type": "physical",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "WIND Surge",
+        "damage": 201,
+        "type": "special",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Kazuma Overdrive",
+        "damage": 353,
+        "type": "ultimate",
+        "quiz_type": "grammar_fill"
+      }
+    ],
+    "appearance": {
+      "hair": "#5eafa8",
+      "eyes": "#5eead4",
+      "outfit": "#2a5955",
+      "accent": "#a7f3d0",
+      "style": "miko"
+    }
+  },
+  {
+    "id": 73,
+    "name": "Tomoe",
+    "name_jp": "トモエ",
+    "title": "Crest Guard",
+    "element": "water",
+    "hp": 1081,
+    "atk": 87,
+    "def": 73,
+    "spd": 79,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Crest Guard — Unit tempur vocabulary berelemen water",
+    "skills": [
+      {
+        "name": "Crest Guard Strike",
+        "damage": 127,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "WATER Surge",
+        "damage": 207,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Tomoe Overdrive",
+        "damage": 361,
+        "type": "ultimate",
+        "quiz_type": "vocab_reverse"
+      }
+    ],
+    "appearance": {
+      "hair": "#6998cf",
+      "eyes": "#7dd3fc",
+      "outfit": "#2f537d",
+      "accent": "#93c5fd",
+      "style": "ronin"
+    }
+  },
+  {
+    "id": 74,
+    "name": "Ayaka",
+    "name_jp": "アヤカ",
+    "title": "Petal Droid",
+    "element": "earth",
+    "hp": 1118,
+    "atk": 76,
+    "def": 90,
+    "spd": 98,
+    "specialty": "hiragana",
+    "difficulty": "beginner",
+    "description_id": "Petal Droid — Unit tempur hiragana berelemen earth",
+    "skills": [
+      {
+        "name": "Petal Droid Strike",
+        "damage": 133,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "hiragana_write"
+      },
+      {
+        "name": "EARTH Surge",
+        "damage": 213,
+        "type": "special",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Ayaka Overdrive",
+        "damage": 369,
+        "type": "ultimate",
+        "quiz_type": "hiragana_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#7fb073",
+      "eyes": "#bef264",
+      "outfit": "#425e3b",
+      "accent": "#c2a878",
+      "style": "monk"
+    }
+  },
+  {
+    "id": 75,
+    "name": "Shinta",
+    "name_jp": "シンタ",
+    "title": "Core Striker",
+    "element": "fire",
+    "hp": 1155,
+    "atk": 89,
+    "def": 77,
+    "spd": 85,
+    "specialty": "katakana",
+    "difficulty": "beginner",
+    "description_id": "Core Striker — Unit tempur katakana berelemen fire",
+    "skills": [
+      {
+        "name": "Core Striker Strike",
+        "damage": 139,
+        "type": "physical",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_write"
+      },
+      {
+        "name": "FIRE Surge",
+        "damage": 219,
+        "type": "special",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "Shinta Overdrive",
+        "damage": 377,
+        "type": "ultimate",
+        "quiz_type": "katakana_write"
+      }
+    ],
+    "appearance": {
+      "hair": "#d96b5b",
+      "eyes": "#ff9e64",
+      "outfit": "#9e3a32",
+      "accent": "#e6a15c",
+      "style": "scholar"
+    }
+  },
+  {
+    "id": 76,
+    "name": "Kojiro",
+    "name_jp": "コジロウ",
+    "title": "Swallow Unit",
+    "element": "wind",
+    "hp": 912,
+    "atk": 78,
+    "def": 64,
+    "spd": 72,
+    "specialty": "kanji",
+    "difficulty": "advanced",
+    "description_id": "Swallow Unit — Unit tempur kanji berelemen wind",
+    "skills": [
+      {
+        "name": "Swallow Unit Strike",
+        "damage": 115,
+        "type": "physical",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "kanji_meaning"
+      },
+      {
+        "name": "WIND Surge",
+        "damage": 195,
+        "type": "special",
+        "quiz_type": "kanji_read"
+      },
+      {
+        "name": "Kojiro Overdrive",
+        "damage": 385,
+        "type": "ultimate",
+        "quiz_type": "kanji_meaning"
+      }
+    ],
+    "appearance": {
+      "hair": "#5eafa8",
+      "eyes": "#5eead4",
+      "outfit": "#2a5955",
+      "accent": "#a7f3d0",
+      "style": "warrior"
+    }
+  },
+  {
+    "id": 77,
+    "name": "Musashi",
+    "name_jp": "ムサシ",
+    "title": "Dual Blade Bot",
+    "element": "lightning",
+    "hp": 949,
+    "atk": 91,
+    "def": 81,
+    "spd": 91,
+    "specialty": "all",
+    "difficulty": "master",
+    "description_id": "Dual Blade Bot — Unit tempur all berelemen lightning",
+    "skills": [
+      {
+        "name": "Dual Blade Bot Strike",
+        "damage": 121,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "LIGHTNING Surge",
+        "damage": 201,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Musashi Overdrive",
+        "damage": 345,
+        "type": "ultimate",
+        "quiz_type": "kanji_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#e0b54c",
+      "eyes": "#fde047",
+      "outfit": "#5b4c24",
+      "accent": "#f4d06f",
+      "style": "ninja"
+    }
+  },
+  {
+    "id": 78,
+    "name": "Hattori",
+    "name_jp": "ハットリ",
+    "title": "Shadow Mech",
+    "element": "dark",
+    "hp": 986,
+    "atk": 80,
+    "def": 68,
+    "spd": 78,
+    "specialty": "grammar",
+    "difficulty": "expert",
+    "description_id": "Shadow Mech — Unit tempur grammar berelemen dark",
+    "skills": [
+      {
+        "name": "Shadow Mech Strike",
+        "damage": 127,
+        "type": "physical",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "DARK Surge",
+        "damage": 207,
+        "type": "special",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Hattori Overdrive",
+        "damage": 353,
+        "type": "ultimate",
+        "quiz_type": "grammar_fill"
+      }
+    ],
+    "appearance": {
+      "hair": "#8572b8",
+      "eyes": "#c4b5fd",
+      "outfit": "#2d2640",
+      "accent": "#a78bfa",
+      "style": "samurai"
+    }
+  },
+  {
+    "id": 79,
+    "name": "Kaguya",
+    "name_jp": "カグヤ",
+    "title": "Moon Empress",
+    "element": "light",
+    "hp": 1023,
+    "atk": 93,
+    "def": 85,
+    "spd": 97,
+    "specialty": "grammar",
+    "difficulty": "expert",
+    "description_id": "Moon Empress — Unit tempur grammar berelemen light",
+    "skills": [
+      {
+        "name": "Moon Empress Strike",
+        "damage": 133,
+        "type": "physical",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "LIGHT Surge",
+        "damage": 213,
+        "type": "special",
+        "quiz_type": "grammar_fill"
+      },
+      {
+        "name": "Kaguya Overdrive",
+        "damage": 361,
+        "type": "ultimate",
+        "quiz_type": "grammar_fill"
+      }
+    ],
+    "appearance": {
+      "hair": "#dcd8cf",
+      "eyes": "#fcd34d",
+      "outfit": "#565d70",
+      "accent": "#e8c170",
+      "style": "miko"
+    }
+  },
+  {
+    "id": 80,
+    "name": "Izanagi",
+    "name_jp": "イザナギ",
+    "title": "Genesis Unit",
+    "element": "light",
+    "hp": 1060,
+    "atk": 82,
+    "def": 72,
+    "spd": 84,
+    "specialty": "all",
+    "difficulty": "master",
+    "description_id": "Genesis Unit — Unit tempur all berelemen light",
+    "skills": [
+      {
+        "name": "Genesis Unit Strike",
+        "damage": 139,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "LIGHT Surge",
+        "damage": 219,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Izanagi Overdrive",
+        "damage": 369,
+        "type": "ultimate",
+        "quiz_type": "kanji_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#dcd8cf",
+      "eyes": "#fcd34d",
+      "outfit": "#565d70",
+      "accent": "#e8c170",
+      "style": "ronin"
+    }
+  },
+  {
+    "id": 81,
+    "name": "Izanami",
+    "name_jp": "イザナミ",
+    "title": "Abyss Frame",
+    "element": "dark",
+    "hp": 1097,
+    "atk": 95,
+    "def": 89,
+    "spd": 71,
+    "specialty": "all",
+    "difficulty": "master",
+    "description_id": "Abyss Frame — Unit tempur all berelemen dark",
+    "skills": [
+      {
+        "name": "Abyss Frame Strike",
+        "damage": 115,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "DARK Surge",
+        "damage": 195,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Izanami Overdrive",
+        "damage": 377,
+        "type": "ultimate",
+        "quiz_type": "kanji_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#8572b8",
+      "eyes": "#c4b5fd",
+      "outfit": "#2d2640",
+      "accent": "#a78bfa",
+      "style": "monk"
+    }
+  },
+  {
+    "id": 82,
+    "name": "Fujin",
+    "name_jp": "フウジン",
+    "title": "Tempest Core",
+    "element": "wind",
+    "hp": 1134,
+    "atk": 84,
+    "def": 76,
+    "spd": 90,
+    "specialty": "all",
+    "difficulty": "master",
+    "description_id": "Tempest Core — Unit tempur all berelemen wind",
+    "skills": [
+      {
+        "name": "Tempest Core Strike",
+        "damage": 121,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "WIND Surge",
+        "damage": 201,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Fujin Overdrive",
+        "damage": 385,
+        "type": "ultimate",
+        "quiz_type": "kanji_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#5eafa8",
+      "eyes": "#5eead4",
+      "outfit": "#2a5955",
+      "accent": "#a7f3d0",
+      "style": "scholar"
+    }
+  },
+  {
+    "id": 83,
+    "name": "Benten",
+    "name_jp": "ベンテン",
+    "title": "Melody Bot",
+    "element": "water",
+    "hp": 1171,
+    "atk": 97,
+    "def": 63,
+    "spd": 77,
+    "specialty": "all",
+    "difficulty": "master",
+    "description_id": "Melody Bot — Unit tempur all berelemen water",
+    "skills": [
+      {
+        "name": "Melody Bot Strike",
+        "damage": 127,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "WATER Surge",
+        "damage": 207,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Benten Overdrive",
+        "damage": 345,
+        "type": "ultimate",
+        "quiz_type": "kanji_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#6998cf",
+      "eyes": "#7dd3fc",
+      "outfit": "#2f537d",
+      "accent": "#93c5fd",
+      "style": "warrior"
+    }
+  },
+  {
+    "id": 84,
+    "name": "Bishamon",
+    "name_jp": "ビシャモン",
+    "title": "Vanguard Mech",
+    "element": "fire",
+    "hp": 928,
+    "atk": 86,
+    "def": 80,
+    "spd": 96,
+    "specialty": "all",
+    "difficulty": "master",
+    "description_id": "Vanguard Mech — Unit tempur all berelemen fire",
+    "skills": [
+      {
+        "name": "Vanguard Mech Strike",
+        "damage": 133,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "FIRE Surge",
+        "damage": 213,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Bishamon Overdrive",
+        "damage": 353,
+        "type": "ultimate",
+        "quiz_type": "kanji_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#d96b5b",
+      "eyes": "#ff9e64",
+      "outfit": "#9e3a32",
+      "accent": "#e6a15c",
+      "style": "ninja"
+    }
+  },
+  {
+    "id": 85,
+    "name": "Ebisu",
+    "name_jp": "エビス",
+    "title": "Fortune Unit",
+    "element": "earth",
+    "hp": 965,
+    "atk": 75,
+    "def": 67,
+    "spd": 83,
+    "specialty": "vocabulary",
+    "difficulty": "intermediate",
+    "description_id": "Fortune Unit — Unit tempur vocabulary berelemen earth",
+    "skills": [
+      {
+        "name": "Fortune Unit Strike",
+        "damage": 139,
+        "type": "physical",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "vocab_reverse"
+      },
+      {
+        "name": "EARTH Surge",
+        "damage": 219,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Ebisu Overdrive",
+        "damage": 361,
+        "type": "ultimate",
+        "quiz_type": "vocab_reverse"
+      }
+    ],
+    "appearance": {
+      "hair": "#7fb073",
+      "eyes": "#bef264",
+      "outfit": "#425e3b",
+      "accent": "#c2a878",
+      "style": "samurai"
+    }
+  },
+  {
+    "id": 86,
+    "name": "Daikoku",
+    "name_jp": "ダイコク",
+    "title": "Vault Titan",
+    "element": "earth",
+    "hp": 1002,
+    "atk": 88,
+    "def": 84,
+    "spd": 70,
+    "specialty": "all",
+    "difficulty": "master",
+    "description_id": "Vault Titan — Unit tempur all berelemen earth",
+    "skills": [
+      {
+        "name": "Vault Titan Strike",
+        "damage": 115,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "EARTH Surge",
+        "damage": 195,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Daikoku Overdrive",
+        "damage": 369,
+        "type": "ultimate",
+        "quiz_type": "kanji_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#7fb073",
+      "eyes": "#bef264",
+      "outfit": "#425e3b",
+      "accent": "#c2a878",
+      "style": "miko"
+    }
+  },
+  {
+    "id": 87,
+    "name": "Hachiman",
+    "name_jp": "ハチマン",
+    "title": "Aegis Frame",
+    "element": "lightning",
+    "hp": 1039,
+    "atk": 77,
+    "def": 71,
+    "spd": 89,
+    "specialty": "all",
+    "difficulty": "master",
+    "description_id": "Aegis Frame — Unit tempur all berelemen lightning",
+    "skills": [
+      {
+        "name": "Aegis Frame Strike",
+        "damage": 121,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "LIGHTNING Surge",
+        "damage": 201,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Hachiman Overdrive",
+        "damage": 377,
+        "type": "ultimate",
+        "quiz_type": "kanji_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#e0b54c",
+      "eyes": "#fde047",
+      "outfit": "#5b4c24",
+      "accent": "#f4d06f",
+      "style": "ronin"
+    }
+  },
+  {
+    "id": 88,
+    "name": "Omoikane",
+    "name_jp": "オモイカネ",
+    "title": "Logic Core",
+    "element": "ice",
+    "hp": 1076,
+    "atk": 90,
+    "def": 88,
+    "spd": 76,
+    "specialty": "all",
+    "difficulty": "master",
+    "description_id": "Logic Core — Unit tempur all berelemen ice",
+    "skills": [
+      {
+        "name": "Logic Core Strike",
+        "damage": 127,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "ICE Surge",
+        "damage": 207,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Omoikane Overdrive",
+        "damage": 385,
+        "type": "ultimate",
+        "quiz_type": "kanji_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#8ec1cf",
+      "eyes": "#bae6fd",
+      "outfit": "#3d5c66",
+      "accent": "#e2e8f0",
+      "style": "monk"
+    }
+  },
+  {
+    "id": 89,
+    "name": "Schatetsu-89",
+    "name_jp": "シャテツ89",
+    "title": "Omega Proto",
+    "element": "light",
+    "hp": 1113,
+    "atk": 79,
+    "def": 75,
+    "spd": 95,
+    "specialty": "all",
+    "difficulty": "master",
+    "description_id": "Omega Proto — Unit tempur all berelemen light",
+    "skills": [
+      {
+        "name": "Omega Proto Strike",
+        "damage": 133,
+        "type": "physical",
+        "quiz_type": "hiragana_read"
+      },
+      {
+        "name": "Servo Shield",
+        "damage": 0,
+        "type": "defense",
+        "quiz_type": "katakana_read"
+      },
+      {
+        "name": "LIGHT Surge",
+        "damage": 213,
+        "type": "special",
+        "quiz_type": "vocab_translate"
+      },
+      {
+        "name": "Schatetsu-89 Overdrive",
+        "damage": 345,
+        "type": "ultimate",
+        "quiz_type": "kanji_read"
+      }
+    ],
+    "appearance": {
+      "hair": "#dcd8cf",
+      "eyes": "#fcd34d",
+      "outfit": "#565d70",
+      "accent": "#e8c170",
+      "style": "scholar"
+    }
+  }
+]

@@ -1,0 +1,31 @@
+# Dependencies & Build Caches
+client-ts/node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+dotnet-validator/bin/
+dotnet-validator/obj/
+server/embedded_assets/
+
+# Compiled Binaries & Portable Releases
+*.exe
+*.exe~
+*.dll
+*.pdb
+release/
+
+# Local User Saves & Private Account Vaults (Keep schema only)
+db/users/
+db/.app_profile/
+db/.webview2/
+db/auth_accounts.json
+db/*.db
+db/*_store.json
+*.log
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.env

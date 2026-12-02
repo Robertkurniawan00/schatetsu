@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "de_x1",
+    "prompt": "Wie ( ＿＿ ) es Ihnen heute?",
+    "reading": "formal",
+    "question": "Verbform in der höflichen Frage (Goethe A1):",
+    "answer": "geht",
+    "distractors": [
+      "gehen",
+      "gehst",
+      "ging"
+    ],
+    "meaning_id": "bagaimana kabar Anda hari ini",
+    "meaning_en": "how are you today",
+    "example": "Danke, mir geht es heute prima!",
+    "explanation": "Es geht + Dativ (Ihnen/dir/mir).",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "Goethe A1",
+    "speakText": "Wie geht es Ihnen heute?"
+  },
+  {
+    "id": "de_x2",
+    "prompt": "Straße / Fuß / Gruß",
+    "reading": "Eszett (ß)",
+    "question": "Wann schreibt man im modernen Deutsch 'ß' (Eszett) statt 'ss'?",
+    "answer": "Nach einem langen Vokal oder Diphthong (wie Straße, Fuß, heißen)",
+    "distractors": [
+      "Nur am Wortanfang von Nomen",
+      "Nach jedem ganz kurzen Vokal (wie Fluss)",
+      "Immer am Ende aller Adjektive"
+    ],
+    "meaning_id": "aturan ß setelah vokal panjang / diftong",
+    "meaning_en": "ß follows long vowels or diphthongs",
+    "example": "Straße (vokal panjang a -> ß) vs Fluss (vokal pendek u -> ss).",
+    "explanation": "Rechtschreibregel A1/A2.",
+    "level": 1,
+    "section": "script",
+    "examTag": "Goethe Rechtschreibung",
+    "speakText": "Straße Fuß Gruß"
+  },
+  {
+    "id": "de_x3",
+    "prompt": "Ich komme ( ＿＿ ) Indonesien.",
+    "reading": "Präposition",
+    "question": "Präposition für Herkunft aus einem Land ohne Artikel:",
+    "answer": "aus",
+    "distractors": [
+      "von",
+      "in",
+      "nach"
+    ],
+    "meaning_id": "berasal dari Indonesia",
+    "meaning_en": "I come from Indonesia",
+    "example": "Mein Freund kommt aus München.",
+    "explanation": "aus + negara/kota asal.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "Goethe A1",
+    "speakText": "Ich komme aus Indonesien."
+  },
+  {
+    "id": "de_x4",
+    "prompt": "Am Wochenende gehen wir ( ＿＿ ) Kino.",
+    "reading": "Wechselpräposition",
+    "question": "Richtung (ke dalam bioskop, in + das):",
+    "answer": "ins",
+    "distractors": [
+      "im",
+      "am",
+      "ans"
+    ],
+    "meaning_id": "pergi ke bioskop",
+    "meaning_en": "go to the cinema",
+    "example": "Wir treffen uns am Abend im Café.",
+    "explanation": "in + das = ins (arah gerak Akkusativ); in + dem = im (posisi diam Dativ).",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "Goethe A2",
+    "speakText": "Am Wochenende gehen wir ins Kino."
+  },
+  {
+    "id": "de_x5",
+    "prompt": "Der Kundenservice",
+    "reading": "Beruf A2/B1",
+    "question": "Was bedeutet dieses Kompositum?",
+    "answer": "Layanan pelanggan",
+    "distractors": [
+      "Kartu pengenal staf",
+      "Ruang tunggu dokter",
+      "Jadwal cuti resmi"
+    ],
+    "meaning_id": "layanan pelanggan",
+    "meaning_en": "customer service",
+    "example": "Bei Problemen wenden Sie sich an den Kundenservice.",
+    "explanation": "Kunde (pelanggan) + Service (layanan).",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "Goethe B1",
+    "speakText": "Der Kundenservice"
+  },
+  {
+    "id": "de_x6",
+    "prompt": "Wir bleiben zu Hause, ( ＿＿ ) es stark regnet.",
+    "reading": "Kausal",
+    "question": "Koordinierende Konjunktion (Verb bleibt auf Position 2!):",
+    "answer": "denn",
+    "distractors": [
+      "weil",
+      "da",
+      "obwohl"
+    ],
+    "meaning_id": "karena hujan deras (posisi verba ke-2)",
+    "meaning_en": "because (coordinating)",
+    "example": "Sie lernt viel, denn sie hat bald Prüfung.",
+    "explanation": "Nach 'denn' steht das Verb normal an Position 2.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "Goethe B1",
+    "speakText": "Wir bleiben zu Hause, denn es stark regnet."
+  },
+  {
+    "id": "de_x7",
+    "prompt": "\"Die Anmeldung ist bis spätestens Freitag einzureichen.\"",
+    "reading": "Amtssprache B2",
+    "question": "Was verlangt dieser Hinweis?",
+    "answer": "Pendaftaran wajib diserahkan paling lambat Jumat",
+    "distractors": [
+      "Pendaftaran dimulai hari Sabtu",
+      "Semua pendaftaran dibatalkan gratis",
+      "Formulir tidak perlu dikumpulkan"
+    ],
+    "meaning_id": "wajib serahkan paling lambat Jumat",
+    "meaning_en": "must be submitted by Friday at the latest",
+    "example": "Anträge sind schriftlich einzureichen.",
+    "explanation": "sein + zu + Infinitiv = harus dilakukan (müssen/sollen).",
+    "level": 3,
+    "section": "reading",
+    "examTag": "Goethe B2",
+    "speakText": "Die Anmeldung ist bis spätestens Freitag einzureichen."
+  },
+  {
+    "id": "de_x8",
+    "prompt": "Er tat so, als ( ＿＿ ) er nichts gehört.",
+    "reading": "Konjunktiv II",
+    "question": "Irrealer Vergleich nach 'als ob':",
+    "answer": "hätte",
+    "distractors": [
+      "hat",
+      "habe",
+      "wird"
+    ],
+    "meaning_id": "seolah-olah dia tidak mendengar",
+    "meaning_en": "acted as if he had heard nothing",
+    "example": "Sie spricht, als ob sie alles genau wüsste.",
+    "explanation": "als ob / als + Konjunktiv II menyatakan kesan tak nyata.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "Goethe B2",
+    "speakText": "Er tat so, als hätte er nichts gehört."
+  },
+  {
+    "id": "de_x9",
+    "prompt": "Die Voraussetzung",
+    "reading": "C1 Lexik",
+    "question": "Was bedeutet dieses Substantiv im Studium & Beruf (B2/C1)?",
+    "answer": "Prasyarat / ketentuan mutlak",
+    "distractors": [
+      "Penundaan jadwal",
+      "Kesalahpahaman kecil",
+      "Peralatan tambahan"
+    ],
+    "meaning_id": "prasyarat",
+    "meaning_en": "prerequisite / requirement",
+    "example": "Gute Deutschkenntnisse sind Voraussetzung für diese Stelle.",
+    "explanation": "voraus + setzen = menetapkan di awal sebagai syarat.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "Goethe B2",
+    "speakText": "Die Voraussetzung"
+  },
+  {
+    "id": "de_x10",
+    "prompt": "Ungeachtet der Kritik setzte das Unternehmen die Reform fort.",
+    "reading": "C1 Genitiv",
+    "question": "Welche Bedeutung hat die Präposition 'ungeachtet'?",
+    "answer": "Tanpa menghiraukan / terlepas dari kritik",
+    "distractors": [
+      "Karena takut pada kritik",
+      "Sebelum menerima kritik",
+      "Berkat dukungan semua kritik"
+    ],
+    "meaning_id": "terlepas dari / tanpa menghiraukan",
+    "meaning_en": "regardless of / notwithstanding",
+    "example": "Ungeachtet aller Hindernisse gelang das Experiment.",
+    "explanation": "ungeachtet + Genitiv = walaupun/tanpa peduli akan.",
+    "level": 4,
+    "section": "reading",
+    "examTag": "Goethe C1",
+    "speakText": "Ungeachtet der Kritik setzte das Unternehmen die Reform fort."
+  },
+  {
+    "id": "de_x11",
+    "prompt": "Das fällt kaum ins Gewicht.",
+    "reading": "Funktionsverb C1/C2",
+    "question": "Was bedeutet diese gehobene Wendung?",
+    "answer": "Hal itu hampir tidak berpengaruh / tidak signifikan",
+    "distractors": [
+      "Paket itu terlalu berat dikirim",
+      "Keputusan itu memicu krisis besar",
+      "Angka penjualan meningkat tajam"
+    ],
+    "meaning_id": "tidak berpengaruh signifikan",
+    "meaning_en": "hardly matters / carries little weight",
+    "example": "Der kleine Preisunterschied fällt bei diesem Budget kaum ins Gewicht.",
+    "explanation": "Funktionsverbgefüge sangat sering diuji di Goethe C1/C2.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "Goethe C1",
+    "speakText": "Das fällt kaum ins Gewicht."
+  },
+  {
+    "id": "de_x12",
+    "prompt": "Auf keinen grünen Zweig kommen",
+    "reading": "Redewendung C2",
+    "question": "Muttersprachliche Bedeutung dieser Redensart:",
+    "answer": "Tidak kunjung mencapai kemajuan atau kemakmuran meski sudah berusaha",
+    "distractors": [
+      "Memetik buah segar langsung dari pohon",
+      "Menghindari konflik di kantor",
+      "Menyelesaikan studi lebih cepat"
+    ],
+    "meaning_id": "sulit maju / tak kunjung berhasil",
+    "meaning_en": "never seem to prosper or succeed",
+    "example": "Ohne klaren Plan kommt das Start-up auf keinen grünen Zweig.",
+    "explanation": "Idiom tradisional Jerman level Native/C2.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "Goethe Native",
+    "speakText": "Auf keinen grünen Zweig kommen"
+  },
+  {
+    "id": "de_x13",
+    "prompt": "Man soll den Tag nicht vor dem Abend loben.",
+    "reading": "Sprichwort Native",
+    "question": "Was rät dieses bekannte deutsche Sprichwort?",
+    "answer": "Jangan cepat merayakan hasil sebelum benar-benar tuntas",
+    "distractors": [
+      "Selalu bangun lebih pagi dari rekan kerja",
+      "Ucapkan terima kasih setiap malam hari",
+      "Tunda semua pekerjaan sampai sore"
+    ],
+    "meaning_id": "jangan puji hari sebelum petang (tunggu tuntas)",
+    "meaning_en": "don't count your chickens before they hatch",
+    "example": "Warte erst die finale Unterschrift ab — man soll den Tag nicht vor dem Abend loben.",
+    "explanation": "Pepatah penutur asli Jerman tingkat Native.",
+    "level": 5,
+    "section": "reading",
+    "examTag": "Goethe Native",
+    "speakText": "Man soll den Tag nicht vor dem Abend loben."
+  },
+  {
+    "id": "de_x14",
+    "prompt": "ei vs ie: \"Zeit / Brief\"",
+    "reading": "tsayt / breef",
+    "question": "Bagaimana pelafalan gabungan huruf \"ie\" dan \"ei\" dalam bahasa Jerman?",
+    "answer": "ie = [iː] panjang; ei = [ai]",
+    "distractors": [
+      "ie = [ai]; ei = [iː] panjang",
+      "keduanya dibaca [e]",
+      "keduanya dibaca [u]"
+    ],
+    "meaning_id": "aturan vokal rangkap ie dan ei",
+    "meaning_en": "vowel digraph rule ie vs ei",
+    "example": "Ich habe heute leider keine Zeit.",
+    "explanation": "Ingat huruf kedua: \"ei\" berbunyi [ai], sedangkan \"ie\" berbunyi [i:] panjang.",
+    "level": 1,
+    "section": "script",
+    "examTag": "Goethe A1",
+    "speakText": "Zeit und Brief"
+  },
+  {
+    "id": "de_x15",
+    "prompt": "Ich trinke morgens keinen Kaffee, ( ＿＿ ) Tee.",
+    "reading": "konjunktion sondern",
+    "question": "Kata sambung untuk menyatakan pengganti positif (\"melainkan teh\"):",
+    "answer": "sondern",
+    "distractors": [
+      "aber",
+      "oder",
+      "denn"
+    ],
+    "meaning_id": "melainkan",
+    "meaning_en": "rather / but instead",
+    "example": "Das ist kein Apfel, sondern eine Birne.",
+    "explanation": "\"nicht/kein ..., sondern ...\" mengoreksi pernyataan negatif sebelumnya.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "Goethe A1",
+    "speakText": "keinen Kaffee, sondern Tee"
+  },
+  {
+    "id": "de_x16",
+    "prompt": "Die Fahrkarte",
+    "reading": "dee far-kar-te",
+    "question": "Apa arti kata benda \"die Fahrkarte\" saat naik kereta di Jerman?",
+    "answer": "Tiket perjalanan",
+    "distractors": [
+      "Jadwal keberangkatan",
+      "Koper pakaian",
+      "Peta wisata kota"
+    ],
+    "meaning_id": "tiket transportasi",
+    "meaning_en": "travel ticket",
+    "example": "Bitte kaufen Sie vor der Fahrt eine Fahrkarte.",
+    "explanation": "Fahren = berkendara, Karte = kartu/tiket.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "Goethe A1",
+    "speakText": "die Fahrkarte"
+  },
+  {
+    "id": "de_x17",
+    "prompt": "Wir ( ＿＿ ) heute Abend im Restaurant.",
+    "reading": "essen konjugation",
+    "question": "Pilih konjugasi verba \"essen\" yang tepat untuk subjek jamak \"wir\":",
+    "answer": "essen",
+    "distractors": [
+      "isst",
+      "esse",
+      "esst"
+    ],
+    "meaning_id": "makan (kami)",
+    "meaning_en": "eat (we)",
+    "example": "Am Samstag essen wir zusammen Pizza.",
+    "explanation": "Bentuk dasar untuk \"wir\" dan \"sie/Sie\" selalu memakai akhiran -en.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "Goethe A1",
+    "speakText": "Wir essen heute Abend."
+  },
+  {
+    "id": "de_x18",
+    "prompt": "Entschuldigung, wie ( ＿＿ ) kostet das Brot?",
+    "reading": "wie viel",
+    "question": "Kata tanya untuk menanyakan harga (\"Berapa harganya?\"): ",
+    "answer": "viel",
+    "distractors": [
+      "viele",
+      "lange",
+      "oft"
+    ],
+    "meaning_id": "berapa banyak/harga",
+    "meaning_en": "how much",
+    "example": "Wie viel kostet eine Tasse Kaffee?",
+    "explanation": "\"Wie viel kostet ...?\" adalah ungkapan standar menanyakan harga.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "Goethe A1",
+    "speakText": "Wie viel kostet das Brot?"
+  },
+  {
+    "id": "de_x19",
+    "prompt": "Er ( ＿＿ ) aus München.",
+    "reading": "kommen konjugation",
+    "question": "Konjugasi orang ketiga tunggal untuk kata kerja \"kommen\":",
+    "answer": "kommt",
+    "distractors": [
+      "komme",
+      "kommst",
+      "kommen"
+    ],
+    "meaning_id": "berasal / datang",
+    "meaning_en": "comes",
+    "example": "Mein Kollege kommt aus Hamburg.",
+    "explanation": "Subjek tunggal \"er/sie/es\" memakai akhiran -t.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "Goethe A1",
+    "speakText": "Er kommt aus München."
+  },
+  {
+    "id": "de_x20",
+    "prompt": "Die Bäckerei",
+    "reading": "dee be-ke-ray",
+    "question": "Apa yang dapat Anda beli di \"die Bäckerei\"?",
+    "answer": "Roti dan kue kering",
+    "distractors": [
+      "Obat resep dokter",
+      "Perangko dan amplop",
+      "Kemeja dan jaket"
+    ],
+    "meaning_id": "toko roti",
+    "meaning_en": "bakery",
+    "example": "Morgens kaufe ich frische Brötchen in der Bäckerei.",
+    "explanation": "Backen = memanggang roti.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "Goethe A1",
+    "speakText": "die Bäckerei"
+  },
+  {
+    "id": "de_x21",
+    "prompt": "\"Das Café öffnet von Montag bis Samstag um 8 Uhr. Sonntags ist Ruhetag.\"",
+    "reading": "oeffnungszeiten",
+    "question": "Kapan kafe tersebut tutup sepanjang hari?",
+    "answer": "Hari Minggu",
+    "distractors": [
+      "Hari Senin pagi",
+      "Hari Jumat siang",
+      "Hari Sabtu sore"
+    ],
+    "meaning_id": "tutup hari Minggu",
+    "meaning_en": "closed on Sundays",
+    "example": "Am Sonntag bleibt das Café geschlossen.",
+    "explanation": "\"Ruhetag\" adalah hari libur tutup berkala tempat usaha.",
+    "level": 1,
+    "section": "reading",
+    "examTag": "Goethe A1",
+    "speakText": "Sonntags ist Ruhetag."
+  },
+  {
+    "id": "de_x22",
+    "prompt": "sch / ch / sp / st (Aussprache)",
+    "reading": "sh / ch",
+    "question": "Bagaimana bunyi konsonan awal \"st-\" dan \"sp-\" pada kata \"Straße\" dan \"Sport\"?",
+    "answer": "Di awal suku kata dibaca [ʃt] dan [ʃp]",
+    "distractors": [
+      "Selalu dibaca [s] tajam biasa",
+      "Di awal kata menjadi bisu",
+      "Selalu dibaca [ts]"
+    ],
+    "meaning_id": "pelafalan st-/sp- awal suku kata",
+    "meaning_en": "initial st-/sp- pronunciation",
+    "example": "Der Zug fährt pünktlich auf Gleis vier ab.",
+    "explanation": "sp-/st- di awal kata/akar berbunyi seperti \"shp-/sht-\".",
+    "level": 2,
+    "section": "script",
+    "examTag": "Goethe A2",
+    "speakText": "Straße und Sport"
+  },
+  {
+    "id": "de_x23",
+    "prompt": "Der Zug hat zehn Minuten ( ＿＿ ).",
+    "reading": "die Verspaetung",
+    "question": "Lengkapi kalimat di stasiun \"Kereta mengalami keterlambatan sepuluh menit\":",
+    "answer": "Verspätung",
+    "distractors": [
+      "Ankunft",
+      "Abfahrt",
+      "Haltestelle"
+    ],
+    "meaning_id": "keterlambatan",
+    "meaning_en": "delay",
+    "example": "Wegen des Schnees hat der ICE leider Verspätung.",
+    "explanation": "Verspätung haben = mengalami keterlambatan.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "Goethe A2",
+    "speakText": "Der Zug hat zehn Minuten Verspätung."
+  },
+  {
+    "id": "de_x24",
+    "prompt": "Vergessen Sie nicht, das Fenster zu ( ＿＿ )!",
+    "reading": "Infinitiv mit zu",
+    "question": "Pilih bentuk verba dasar setelah preposisi \"zu\":",
+    "answer": "schließen",
+    "distractors": [
+      "schließt",
+      "geschlossen",
+      "schloss"
+    ],
+    "meaning_id": "menutup",
+    "meaning_en": "to close",
+    "example": "Es ist wichtig, rechtzeitig abzufahren.",
+    "explanation": "Konstruksi \"zu + Infinitiv\" selalu memakai kata kerja dasar.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "Goethe A2",
+    "speakText": "das Fenster zu schließen"
+  },
+  {
+    "id": "de_x25",
+    "prompt": "Früher ( ＿＿ ) ich oft Fußball gespielt.",
+    "reading": "Perfekt mit haben",
+    "question": "Auxiliary yang tepat untuk kalimat lampau Perfekt dengan \"spielen\":",
+    "answer": "habe",
+    "distractors": [
+      "bin",
+      "wurde",
+      "werde"
+    ],
+    "meaning_id": "telah (lampau)",
+    "meaning_en": "have (Perfekt auxiliary)",
+    "example": "Am Wochenende haben wir lange Karten gespielt.",
+    "explanation": "Sebagian besar verba transitif/aktivitas membentuk Perfekt dengan \"haben\".",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "Goethe A2",
+    "speakText": "Ich habe Fußball gespielt."
+  },
+  {
+    "id": "de_x26",
+    "prompt": "Die Gesundheit",
+    "reading": "dee ge-zunt-hayt",
+    "question": "Apa arti kata benda \"die Gesundheit\"?",
+    "answer": "Kesehatan",
+    "distractors": [
+      "Keamanan jalan",
+      "Pendidikan tinggi",
+      "Kekayaan alam"
+    ],
+    "meaning_id": "kesehatan",
+    "meaning_en": "health",
+    "example": "Regelmäßige Bewegung ist gut für die Gesundheit.",
+    "explanation": "Gesund = sehat, Gesundheit = kesehatan.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "Goethe A2",
+    "speakText": "die Gesundheit"
+  },
+  {
+    "id": "de_x27",
+    "prompt": "Trennbare Verben: Ich ( ＿＿ ) dich morgen um sieben ( ＿＿ ).",
+    "reading": "anrufen",
+    "question": "Pisahkan verba \"anrufen\" dengan benar dalam kalimat berita:",
+    "answer": "rufe ... an",
+    "distractors": [
+      "anrufe ... -",
+      "rufen ... an",
+      "an ... rufe"
+    ],
+    "meaning_id": "menelepon",
+    "meaning_en": "call up (separable verb)",
+    "example": "Bitte rufen Sie mich nach der Besprechung an.",
+    "explanation": "Awalan terpisah (ab-, an-, auf-, mit-) berpindah ke ujung kalimat pada Präsens.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "Goethe A2",
+    "speakText": "Ich rufe dich morgen an."
+  },
+  {
+    "id": "de_x28",
+    "prompt": "Die Quittung",
+    "reading": "dee kvi-tung",
+    "question": "Kapan kasir memberikan \"die Quittung\"?",
+    "answer": "Setelah pembayaran sebagai kuitansi/bukti bayar",
+    "distractors": [
+      "Sebelum tamu memesan menu",
+      "Saat barang masih di gudang",
+      "Ketika toko baru buka"
+    ],
+    "meaning_id": "kuitansi / struk bayar",
+    "meaning_en": "receipt",
+    "example": "Könnte ich bitte eine Quittung für die Firma bekommen?",
+    "explanation": "Quittung = bukti pembayaran resmi.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "Goethe A2",
+    "speakText": "die Quittung"
+  },
+  {
+    "id": "de_x29",
+    "prompt": "\"Bei starkem Regen findet das Sommerfest im großen Saal im Erdgeschoss statt.\"",
+    "reading": "Veranstaltungshinweis",
+    "question": "Di mana festival musim panas diadakan bila turun hujan deras?",
+    "answer": "Di aula besar di lantai dasar",
+    "distractors": [
+      "Di taman belakang gedung",
+      "Ditunda hingga musim gugur",
+      "Di atap gedung kantor"
+    ],
+    "meaning_id": "di aula lantai dasar",
+    "meaning_en": "in the ground-floor hall",
+    "example": "Im Erdgeschoss gibt es ausreichend Sitzplätze.",
+    "explanation": "Erdgeschoss = lantai dasar, stattfinden = berlangsung.",
+    "level": 2,
+    "section": "reading",
+    "examTag": "Goethe A2",
+    "speakText": "Das Fest findet im Erdgeschoss statt."
+  },
+  {
+    "id": "de_x30",
+    "prompt": "Substantivierung: Das Lesen / Zum Kochen",
+    "reading": "Grossschreibung",
+    "question": "Mengapa kata kerja \"lesen\" dan \"kochen\" ditulis kapital dalam \"Das Lesen macht Spaß\"?",
+    "answer": "Kata kerja diubah menjadi kata benda (substantivasi)",
+    "distractors": [
+      "Karena letaknya setelah artikel \"das\" tidak pernah kecil",
+      "Semua kata di awal kalimat wajib jamak",
+      "Karena keduanya kata serapan Inggris"
+    ],
+    "meaning_id": "kapitalisasi verba yang dibendakan",
+    "meaning_en": "capitalization of nominalized verbs",
+    "example": "Beim Lernen höre ich ruhige Instrumentalmusik.",
+    "explanation": "Dalam bahasa Jerman, setiap nomina dan kata yang dinominalkan (das Lesen, beim Kochen) selalu berhuruf besar.",
+    "level": 3,
+    "section": "script",
+    "examTag": "Goethe B1",
+    "speakText": "Das Lesen macht Spaß."
+  },
+  {
+    "id": "de_x31",
+    "prompt": "Obwohl ich müde war, ( ＿＿ ) ich das Buch fertig gelesen.",
+    "reading": "Verbstellung nach Nebensatz",
+    "question": "Pilih posisi kata kerja utama (Verb-Zweit) sesudah anak kalimat pembuka \"Obwohl...\":",
+    "answer": "habe",
+    "distractors": [
+      "ich habe",
+      "gelesen habe",
+      "bin"
+    ],
+    "meaning_id": "kata kerja tepat setelah koma",
+    "meaning_en": "finite verb immediately after subordinate clause",
+    "example": "Wenn es schneit, bleiben viele Menschen zu Hause.",
+    "explanation": "Anak kalimat di awal menempati posisi 1, sehingga verba utama harus tepat di posisi 2 (setelah koma).",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "Goethe B1",
+    "speakText": "Obwohl ich müde war, habe ich das Buch fertig gelesen."
+  },
+  {
+    "id": "de_x32",
+    "prompt": "Die Erfahrung",
+    "reading": "dee er-fa-rung",
+    "question": "Apa makna kata \"die Berufserfahrung\"?",
+    "answer": "Pengalaman kerja",
+    "distractors": [
+      "Gaji bulanan bersih",
+      "Surat izin cuti",
+      "Wawancara awal"
+    ],
+    "meaning_id": "pengalaman kerja",
+    "meaning_en": "work experience",
+    "example": "Für diese Stelle braucht man drei Jahre Berufserfahrung.",
+    "explanation": "Beruf = profesi/pekerjaan, Erfahrung = pengalaman.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "Goethe B1",
+    "speakText": "die Berufserfahrung"
+  },
+  {
+    "id": "de_x33",
+    "prompt": "Dieses Zimmer wird jeden Morgen ( ＿＿ ).",
+    "reading": "Passiv Praesens",
+    "question": "Lengkapi kalimat pasif Präsens (\"dibersihkan setiap pagi\"): ",
+    "answer": "gereinigt",
+    "distractors": [
+      "reinigen",
+      "gereinigten",
+      "reinigt"
+    ],
+    "meaning_id": "dibersihkan",
+    "meaning_en": "is cleaned",
+    "example": "Die E-Mails werden sofort beantwortet.",
+    "explanation": "Zustand/Vorgangspassiv: werden + Partizip II.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "Goethe B1",
+    "speakText": "Das Zimmer wird jeden Morgen gereinigt."
+  },
+  {
+    "id": "de_x34",
+    "prompt": "Sich ( ＿＿ ) etwas interessieren",
+    "reading": "Verb mit Praeposition",
+    "question": "Preposisi tetap yang berpasangan dengan \"sich interessieren\":",
+    "answer": "für",
+    "distractors": [
+      "über",
+      "auf",
+      "gegen"
+    ],
+    "meaning_id": "tertarik pada",
+    "meaning_en": "be interested in",
+    "example": "Mein Bruder interessiert sich besonders für Architektur.",
+    "explanation": "Kolokasi wajib: sich interessieren für (+ Akkusativ).",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "Goethe B1",
+    "speakText": "Ich interessiere mich für Architektur."
+  },
+  {
+    "id": "de_x35",
+    "prompt": "Zuverlässig",
+    "reading": "tsu-fer-le-sikh",
+    "question": "Jika rekan kerja disebut \"zuverlässig\", ia adalah orang yang:",
+    "answer": "Dapat diandalkan dan menepati janjinya",
+    "distractors": [
+      "Sering datang terlambat",
+      "Mudah gugup di depan umum",
+      "Cepat menyerah saat kesulitan"
+    ],
+    "meaning_id": "dapat diandalkan",
+    "meaning_en": "reliable / dependable",
+    "example": "Unser IT-Team arbeitet schnell und sehr zuverlässig.",
+    "explanation": "Zuverlässig = dapat dipercaya/diandalkan.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "Goethe B1",
+    "speakText": "sehr zuverlässig"
+  },
+  {
+    "id": "de_x36",
+    "prompt": "Der Kompromiss",
+    "reading": "der kom-pro-mis",
+    "question": "Apa arti ungkapan \"einen Kompromiss schließen\"?",
+    "answer": "Mencapai titik temu / kompromi bersama",
+    "distractors": [
+      "Membatalkan seluruh perjanjian",
+      "Memulai perdebatan baru",
+      "Menuntut ganti rugi penuh"
+    ],
+    "meaning_id": "mencapai kompromi",
+    "meaning_en": "reach a compromise",
+    "example": "Beide Parteien waren bereit, einen Kompromiss zu schließen.",
+    "explanation": "Kompromiss = jalan tengah yang disepakati bersama.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "Goethe B1",
+    "speakText": "einen Kompromiss schließen"
+  },
+  {
+    "id": "de_x37",
+    "prompt": "\"Durch das Homeoffice sparen Berufstätige Fahrtzeit, wünschen sich jedoch oft klarere Grenzen zwischen Arbeit und Freizeit.\"",
+    "reading": "B1 Sachtext",
+    "question": "Kebutuhan apa yang muncul pada pekerja jarak jauh dalam teks ini?",
+    "answer": "Batas yang lebih jelas antara jam kerja dan waktu luang",
+    "distractors": [
+      "Perjalanan kereta yang lebih jauh",
+      "Penghapusan seluruh liburan tahunan",
+      "Tambahan rapat setiap malam"
+    ],
+    "meaning_id": "batas tegas kerja dan waktu pribadi",
+    "meaning_en": "clearer boundaries between work and leisure",
+    "example": "Klare Arbeitszeiten beugen Überlastung vor.",
+    "explanation": "\"wünschen sich jedoch klarere Grenzen\" = berharap batas lebih jelas.",
+    "level": 3,
+    "section": "reading",
+    "examTag": "Goethe B1",
+    "speakText": "Klare Grenzen zwischen Arbeit und Freizeit."
+  },
+  {
+    "id": "de_x38",
+    "prompt": "Die Herausforderung",
+    "reading": "dee he-raus-for-de-rung",
+    "question": "Apa arti kata \"eine große Herausforderung\"?",
+    "answer": "Tantangan besar",
+    "distractors": [
+      "Keberuntungan mendadak",
+      "Hadiah perpisahan",
+      "Alasan pembatalan"
+    ],
+    "meaning_id": "tantangan besar",
+    "meaning_en": "a major challenge",
+    "example": "Die Digitalisierung stellt viele Betriebe vor eine große Herausforderung.",
+    "explanation": "Herausforderung = tantangan yang menuntut kemampuan.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "Goethe B1",
+    "speakText": "eine große Herausforderung"
+  },
+  {
+    "id": "de_x39",
+    "prompt": "Kommasetzung vor Infinitivgruppen (\"um ... zu\")",
+    "reading": "Zeichensetzung",
+    "question": "Manakah tanda baca yang paling baku sebelum kelompok infinitif berpreposisi \"um ... zu\"?",
+    "answer": "Er lernt täglich, um die Prüfung zu bestehen.",
+    "distractors": [
+      "Er lernt täglich um die Prüfung zu bestehen.",
+      "Er lernt täglich; um, die Prüfung zu bestehen.",
+      "Er lernt täglich: um die Prüfung, zu bestehen."
+    ],
+    "meaning_id": "koma wajib sebelum um ... zu",
+    "meaning_en": "comma before um ... zu infinitive clause",
+    "example": "Wir sparen Energie, um das Klima zu schützen.",
+    "explanation": "Klausa tujuan \"um ... zu\", \"ohne ... zu\", \"anstatt ... zu\" selalu dipisahkan dengan koma.",
+    "level": 4,
+    "section": "script",
+    "examTag": "Goethe B2",
+    "speakText": "um die Prüfung zu bestehen"
+  },
+  {
+    "id": "de_x40",
+    "prompt": "Anstatt lange zu diskutieren, ( ＿＿ ) wir direkt mit dem Test.",
+    "reading": "Praeteritum",
+    "question": "Lengkapi dengan bentuk lampau Präteritum yang formal dan sesuai:",
+    "answer": "begannen",
+    "distractors": [
+      "beginnen",
+      "begonnen",
+      "fingen"
+    ],
+    "meaning_id": "kami memulai",
+    "meaning_en": "we began",
+    "example": "Sie trafen eine Entscheidung und begannen umgehend mit der Arbeit.",
+    "explanation": "beginnen -> begann -> begonnen; \"begannen\" tidak butuh awalan terpisah seperti \"anfangen -> fingen ... an\".",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "Goethe B2",
+    "speakText": "wir begannen mit dem Test"
+  },
+  {
+    "id": "de_x41",
+    "prompt": "Die Glaubwürdigkeit",
+    "reading": "dee glaub-vuer-dikh-kayt",
+    "question": "Mengapa transparansi sumber meningkatkan \"Glaubwürdigkeit\" berita?",
+    "answer": "Karena memperkuat kredibilitas / kelayakan untuk dipercaya",
+    "distractors": [
+      "Karena membuat teks lebih singkat",
+      "Karena mengurangi jumlah pembaca",
+      "Karena menyembunyikan identitas penulis"
+    ],
+    "meaning_id": "kredibilitas",
+    "meaning_en": "credibility",
+    "example": "Sorgfältige Quellenprüfung stärkt die Glaubwürdigkeit der Medien.",
+    "explanation": "Glauben (percaya) + würdig (layak) = layak dipercaya.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "Goethe B2",
+    "speakText": "die Glaubwürdigkeit"
+  },
+  {
+    "id": "de_x42",
+    "prompt": "Das hängt ( ＿＿ ) ab, wie viel Budget zur Verfügung steht.",
+    "reading": "da-Komposita",
+    "question": "Kata ganti preposisional penunjuk klausa berikutnya (\"tergantung pada itu\"):",
+    "answer": "davon",
+    "distractors": [
+      "dafür",
+      "darauf",
+      "dabei"
+    ],
+    "meaning_id": "tergantung pada (itu)",
+    "meaning_en": "depends on whether...",
+    "example": "Alles hängt davon ab, ob alle Unterlagen rechtzeitig eintreffen.",
+    "explanation": "abhängen von -> pronominaladverb \"davon\" sebelum anak kalimat.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "Goethe B2",
+    "speakText": "Das hängt davon ab."
+  },
+  {
+    "id": "de_x43",
+    "prompt": "In Kauf nehmen",
+    "reading": "idiomatische Wendung",
+    "question": "Apa arti ungkapan \"Nachteile in Kauf nehmen\"?",
+    "answer": "Menerima risiko/kerugian yang menyertai suatu pilihan",
+    "distractors": [
+      "Membeli barang dengan diskon besar",
+      "Menolak menandatangani kontrak",
+      "Mengembalikan pesanan yang rusak"
+    ],
+    "meaning_id": "menerima konsekuensi/risiko",
+    "meaning_en": "accept drawbacks as part of the bargain",
+    "example": "Wer im Zentrum wohnt, nimmt oft höheren Lärm in Kauf.",
+    "explanation": "Etwas in Kauf nehmen = bersedia menanggung sisi minus demi tujuan.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "Goethe B2",
+    "speakText": "in Kauf nehmen"
+  },
+  {
+    "id": "de_x44",
+    "prompt": "Hätte ich das früher gewusst, ( ＿＿ ) ich anders gehandelt.",
+    "reading": "Konjunktiv II Vergangenheit",
+    "question": "Bentuk pengandaian tak nyata masa lalu (Konjunktiv II):",
+    "answer": "hätte",
+    "distractors": [
+      "würde",
+      "habe",
+      "war"
+    ],
+    "meaning_id": "tentu sudah bertindak",
+    "meaning_en": "would have acted",
+    "example": "Ohne deine Hilfe wäre das Projekt gescheitert.",
+    "explanation": "Verba \"handeln\" memakai auxiliary \"haben\" -> Konjunktiv II menjadi \"hätte ... gehandelt\".",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "Goethe B2",
+    "speakText": "hätte ich anders gehandelt"
+  },
+  {
+    "id": "de_x45",
+    "prompt": "Stichhaltig",
+    "reading": "shtikh-hal-tikh",
+    "question": "Sebuah argumen yang disebut \"stichhaltig\" adalah argumen yang:",
+    "answer": "Kuat, beralasan logis, dan tahan uji fakta",
+    "distractors": [
+      "Lemah dan mudah dibantah",
+      "Berlebihan dan tidak masuk akal",
+      "Ditulis tanpa tanda baca"
+    ],
+    "meaning_id": "sahih / berdasar kuat",
+    "meaning_en": "valid / sound / cogent",
+    "example": "Die Kommission legte stichhaltige Beweise vor.",
+    "explanation": "Stichhaltig = meyakinkan secara rasional.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "Goethe B2",
+    "speakText": "stichhaltige Argumente"
+  },
+  {
+    "id": "de_x46",
+    "prompt": "\"Ohne verlässliche Datengrundlage laufen selbst gut gemeinte Reformen Gefahr, ihr eigentliches Ziel zu verfehlen.\"",
+    "reading": "B2 Leitartikel",
+    "question": "Peringatan utama editorial tersebut mengenai reformasi adalah:",
+    "answer": "Tanpa dasar data yang andal, reformasi berisiko meleset dari tujuannya",
+    "distractors": [
+      "Niat baik selalu menjamin keberhasilan otomatis",
+      "Pengumpulan data menghambat seluruh reformasi",
+      "Reformasi hanya berhasil di perusahaan swasta"
+    ],
+    "meaning_id": "tanpa data andal, reformasi bisa salah sasaran",
+    "meaning_en": "without reliable data, well-meant reforms risk missing their goal",
+    "example": "Evidenzbasierte Politik verlangt saubere Kennzahlen.",
+    "explanation": "Gefahr laufen, etwas zu verfehlen = berisiko gagal mencapai sesuatu.",
+    "level": 4,
+    "section": "reading",
+    "examTag": "Goethe B2",
+    "speakText": "Ohne Datengrundlage verfehlen Reformen ihr Ziel."
+  },
+  {
+    "id": "de_x47",
+    "prompt": "Getrennt- und Zusammenschreibung: \"infrage stellen / imstande sein\"",
+    "reading": "Rechtschreibung C1",
+    "question": "Manakah bentuk penulisan modern yang baku untuk frasa \"mempertanyakan sesuatu\"?",
+    "answer": "etwas infrage stellen (atau in Frage stellen)",
+    "distractors": [
+      "etwas in-frage-stellen",
+      "etwas infragestellen",
+      "etwas in fragen stellen"
+    ],
+    "meaning_id": "ejaan baku ungkapan verba-preposisi",
+    "meaning_en": "standard spelling of prepositional idioms",
+    "example": "Die Studie stellt gängige Annahmen infrage.",
+    "explanation": "Menurut reformasi ejaan Jerman, \"infrage stellen\" atau \"in Frage stellen\" diizinkan; digabung bersama stellen salah.",
+    "level": 5,
+    "section": "script",
+    "examTag": "Goethe C1",
+    "speakText": "etwas infrage stellen"
+  },
+  {
+    "id": "de_x48",
+    "prompt": "( ＿＿ ) der angespannten Haushaltslage hielt die Stadt am Ausbau des Schienennetzes fest.",
+    "reading": "Praeposition mit Genitiv",
+    "question": "Preposisi tingkat tinggi ber-kasus Genitiv bermakna \"di tengah / terlepas dari\":",
+    "answer": "Ungeachtet",
+    "distractors": [
+      "Mangels",
+      "Dank",
+      "Zufolge"
+    ],
+    "meaning_id": "terlepas dari / kendati",
+    "meaning_en": "Notwithstanding / despite",
+    "example": "Ungeachtet anfänglicher Bedenken erwies sich die Reform als erfolgreich.",
+    "explanation": "Ungeachtet (+ Genitiv) = tanpa menghiraukan / kendati.",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "Goethe C1",
+    "speakText": "Ungeachtet der Haushaltslage"
+  },
+  {
+    "id": "de_x49",
+    "prompt": "Die Tragweite",
+    "reading": "dee trak-vay-te",
+    "question": "Apa arti \"die Tragweite einer Entscheidung\"?",
+    "answer": "Dampak luas dan jangkauan jangka panjang suatu keputusan",
+    "distractors": [
+      "Biaya cetak dokumen resmi",
+      "Jumlah peserta pemungutan suara",
+      "Kecepatan penyampaian pidato"
+    ],
+    "meaning_id": "jangkauan dampak",
+    "meaning_en": "scope / far-reaching implications",
+    "example": "Viele unterschätzten anfangs die Tragweite dieser Innovation.",
+    "explanation": "Tragweite = sejauh mana konsekuensi suatu hal menjalar.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "Goethe C1",
+    "speakText": "die Tragweite"
+  },
+  {
+    "id": "de_x50",
+    "prompt": "Es liegt ( ＿＿ ), dass langfristige Prävention kostengünstiger ist als spätere Schadensbegrenzung.",
+    "reading": "feste Wendung",
+    "question": "Lengkapi ungkapan akademis \"sangat masuk akal / jelas terbukti\": ",
+    "answer": "auf der Hand",
+    "distractors": [
+      "im Nebel",
+      "unter Druck",
+      "vor der Tür"
+    ],
+    "meaning_id": "jelas / sudah barang tentu",
+    "meaning_en": "stands to reason / is obvious",
+    "example": "Dass saubere Energie Zukunft hat, liegt auf der Hand.",
+    "explanation": "Auf der Hand liegen = tampak nyata dan gamblang.",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "Goethe C1",
+    "speakText": "Es liegt auf der Hand."
+  },
+  {
+    "id": "de_x51",
+    "prompt": "Unumgänglich",
+    "reading": "un-um-geng-likh",
+    "question": "Jika suatu perubahan bersifat \"unumgänglich\", artinya:",
+    "answer": "Tak terelakkan dan mutlak diperlukan",
+    "distractors": [
+      "Sangat mudah ditunda terus",
+      "Bersifat rahasia pribadi",
+      "Tidak berpengaruh sama sekali"
+    ],
+    "meaning_id": "tak terelakkan / mutlak perlu",
+    "meaning_en": "inevitable / indispensable",
+    "example": "Angesichts des Wandels ist Weiterbildung heute unumgänglich.",
+    "explanation": "Umgehen (menghindari) -> unumgänglich (tidak bisa dihindari).",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "Goethe C1",
+    "speakText": "unumgänglich"
+  },
+  {
+    "id": "de_x52",
+    "prompt": "\"Zwischen technologischer Machbarkeit und gesellschaftlicher Akzeptanz klafft mitunter eine erhebliche Lücke.\"",
+    "reading": "C2 Feuilleton",
+    "question": "Inti pengamatan sosiologis dalam kalimat di atas adalah:",
+    "answer": "Hal yang mungkin secara teknis belum tentu langsung diterima masyarakat",
+    "distractors": [
+      "Masyarakat selalu menerima semua inovasi tanpa ragu",
+      "Teknologi modern jauh lebih lambat dari hukum negara",
+      "Kesenjangan sosial telah sepenuhnya hilang"
+    ],
+    "meaning_id": "kelayakan teknis tidak selalu sejalan dengan penerimaan publik",
+    "meaning_en": "a gap often remains between technical feasibility and public acceptance",
+    "example": "Akzeptanz entsteht durch offenen Dialog.",
+    "explanation": "klaffen eine Lücke = menganga suatu kesenjangan.",
+    "level": 5,
+    "section": "reading",
+    "examTag": "Goethe C2",
+    "speakText": "Machbarkeit und Akzeptanz klaffen auseinander."
+  },
+  {
+    "id": "de_x53",
+    "prompt": "Verharmlosen",
+    "reading": "fer-harm-lo-zen",
+    "question": "Dalam analisis kritis, apa arti kata kerja \"Probleme verharmlosen\"?",
+    "answer": "Meremehkan atau mengecilkan bahaya masalah yang sesungguhnya serius",
+    "distractors": [
+      "Membesarkan ketakutan publik",
+      "Menyelesaikan masalah secara tuntas",
+      "Mencatat keluhan secara objektif"
+    ],
+    "meaning_id": "meremehkan / menyederhanakan bahaya",
+    "meaning_en": "downplay / trivialize",
+    "example": "Es wäre fahrlässig, die Risiken des Klimawandels zu verharmlosen.",
+    "explanation": "harmlos = tidak berbahaya; verharmlosen = menggambarkan seakan tak berbahaya.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "Goethe C1",
+    "speakText": "Probleme verharmlosen"
+  },
+  {
+    "id": "de_x54",
+    "prompt": "Kaum hatte der Ausschuss den Entwurf gebilligt, ( ＿＿ ) erste Änderungswünsche laut.",
+    "reading": "Temporale Inversion",
+    "question": "Verba Präteritum yang benar untuk melengkapi inversi \"Kaum ..., da ... wurden\":",
+    "answer": "da wurden",
+    "distractors": [
+      "weil waren",
+      "obwohl gingen",
+      "indem kamen"
+    ],
+    "meaning_id": "langsung terdengarlah",
+    "meaning_en": "than immediately arose",
+    "example": "Kaum war der Vortrag beendet, da begannen lebhafte Nachfragen.",
+    "explanation": "\"laut werden\" = mulai disuarakan/disampaikan ke publik; inversi Kaum..., da + Verb.",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "Goethe C2",
+    "speakText": "da wurden erste Änderungswünsche laut"
+  }
+]

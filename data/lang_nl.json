@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "nl_x1",
+    "prompt": "Waar ( ＿＿ ) het dichtstbijzijnde station?",
+    "reading": "basis A1",
+    "question": "Kies het juiste werkwoord:",
+    "answer": "is",
+    "distractors": [
+      "heeft",
+      "gaat",
+      "doet"
+    ],
+    "meaning_id": "di mana stasiun terdekat?",
+    "meaning_en": "where is the nearest station?",
+    "example": "Kunt u mij zeggen waar het station is?",
+    "explanation": "zijn (is) dipakai untuk menyatakan lokasi.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "NT2 A1",
+    "speakText": "Waar is het dichtstbijzijnde station?"
+  },
+  {
+    "id": "nl_x2",
+    "prompt": "sch + r (schrijven / schip)",
+    "reading": "uitspraak",
+    "question": "Hoe wordt de lettercombinatie 'sch' aan het begin van een Nederlands woord meestal uitgesproken?",
+    "answer": "Scherpe keelklank 's + ch' (sg)",
+    "distractors": [
+      "Als een zachte 'z'",
+      "Als Engelse 'sh' in ship",
+      "Helemaal stil zonder klank"
+    ],
+    "meaning_id": "pelafalan khas sch Belanda",
+    "meaning_en": "distinct s + guttural ch sound",
+    "example": "Schiphol, school, schrijven.",
+    "explanation": "Berbeda dari bahasa Inggris/Jerman, 'sch' Belanda melafalkan s diikuti g/ch serak.",
+    "level": 1,
+    "section": "script",
+    "examTag": "NT2 Uitspraak",
+    "speakText": "school schrijven"
+  },
+  {
+    "id": "nl_x3",
+    "prompt": "Ik drink graag ( ＿＿ ) kopje thee.",
+    "reading": "lidwoord",
+    "question": "Onbepaald lidwoord (verkleinwoord eindigend op -je zijn altijd het-woorden):",
+    "answer": "een",
+    "distractors": [
+      "de",
+      "het",
+      "die"
+    ],
+    "meaning_id": "minum secangkir teh",
+    "meaning_en": "drink a cup of tea",
+    "example": "Wil je nog een koekje bij de koffie?",
+    "explanation": "Onbepaald lidwoord 'een' geldt voor zowel de- als het-woorden.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "NT2 A1",
+    "speakText": "Ik drink graag een kopje thee."
+  },
+  {
+    "id": "nl_x4",
+    "prompt": "De fiets ( ＿＿ ) ik gisteren heb gekocht is rood.",
+    "reading": "betrekkelijk voornaamwoord",
+    "question": "Kies 'die' of 'dat' voor een de-woord (de fiets):",
+    "answer": "die",
+    "distractors": [
+      "dat",
+      "wat",
+      "wie"
+    ],
+    "meaning_id": "sepeda yang kemarin saya beli",
+    "meaning_en": "the bike that I bought",
+    "example": "Het boek dat op tafel ligt is van mij.",
+    "explanation": "de-woorden & jamak memakai 'die'; enkelvoudige het-woorden memakai 'dat'.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "NT2 A2",
+    "speakText": "De fiets die ik gisteren heb gekocht is rood."
+  },
+  {
+    "id": "nl_x5",
+    "prompt": "De bezienswaardigheid",
+    "reading": "toerisme B1",
+    "question": "Wat betekent dit Nederlandse woord?",
+    "answer": "Objek wisata menarik",
+    "distractors": [
+      "Jalur sepeda cepat",
+      "Jam buka bank",
+      "Asuransi perjalanan"
+    ],
+    "meaning_id": "tempat wisata menarik",
+    "meaning_en": "tourist attraction / landmark",
+    "example": "De molens van Kinderdijk zijn een bekende bezienswaardigheid.",
+    "explanation": "beziens + waardig = layak dikunjungi/dilihat.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "CNaVT B1",
+    "speakText": "De bezienswaardigheid"
+  },
+  {
+    "id": "nl_x6",
+    "prompt": "( ＿＿ ) het slechte weer werd het festival goed bezocht.",
+    "reading": "tegenstelling",
+    "question": "Voorzetsel gevolgd door een zelfstandig naamwoord ('meskipun cuaca buruk'):",
+    "answer": "Ondanks",
+    "distractors": [
+      "Hoewel",
+      "Omdat",
+      "Want"
+    ],
+    "meaning_id": "meskipun cuaca buruk",
+    "meaning_en": "despite the bad weather",
+    "example": "Ondanks de drukte bleef iedereen vriendelijk.",
+    "explanation": "Ondanks + Frasa Benda; Hoewel + Anak Kalimat (S+V).",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "NT2 B1",
+    "speakText": "Ondanks het slechte weer werd het festival goed bezocht."
+  },
+  {
+    "id": "nl_x7",
+    "prompt": "\"Gelieve het formulier voor aanstaande vrijdag in te leveren.\"",
+    "reading": "lezen B2",
+    "question": "Wat wordt hier gevraagd?",
+    "answer": "Harap menyerahkan formulir sebelum Jumat mendatang",
+    "distractors": [
+      "Formulir harus dibuang setelah diisi",
+      "Pendaftaran ditunda sampai bulan depan",
+      "Kantor tutup setiap hari Jumat"
+    ],
+    "meaning_id": "harap serahkan formulir sebelum Jumat",
+    "meaning_en": "please submit form before Friday",
+    "example": "Gelieve uw fiets niet voor de ingang te plaatsen.",
+    "explanation": "'Gelieve ... te + infinitief' = frasa sopan resmi di pengumuman.",
+    "level": 3,
+    "section": "reading",
+    "examTag": "NT2 B2",
+    "speakText": "Gelieve het formulier voor aanstaande vrijdag in te leveren."
+  },
+  {
+    "id": "nl_x8",
+    "prompt": "Hoe meer je Nederlands spreekt, ( ＿＿ ) vloeiender het gaat.",
+    "reading": "correlatief",
+    "question": "Tweede deel van 'Hoe meer ...':",
+    "answer": "des te / hoe",
+    "distractors": [
+      "als",
+      "omdat",
+      "terwijl"
+    ],
+    "meaning_id": "semakin banyak bicara, semakin lancar",
+    "meaning_en": "the more you speak, the smoother it goes",
+    "example": "Hoe eerder je begint, des te sneller ben je klaar.",
+    "explanation": "Hoe + Komparatief..., des te + Komparatief...",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "CNaVT B2",
+    "speakText": "Hoe meer je Nederlands spreekt, des te vloeiender het gaat."
+  },
+  {
+    "id": "nl_x9",
+    "prompt": "De randvoorwaarde",
+    "reading": "zakelijk C1",
+    "question": "Wat betekent dit woord in beleidsdocumenten?",
+    "answer": "Syarat batas / prasyarat kerangka kerja",
+    "distractors": [
+      "Dampak sampingan kecil",
+      "Jadwal istirahat siang",
+      "Biaya transportasi lokal"
+    ],
+    "meaning_id": "prasyarat kerangka",
+    "meaning_en": "precondition / boundary condition",
+    "example": "Veiligheid is een belangrijke randvoorwaarde bij dit project.",
+    "explanation": "Istilah manajemen & kebijakan C1.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "CNaVT C1",
+    "speakText": "De randvoorwaarde"
+  },
+  {
+    "id": "nl_x10",
+    "prompt": "De aanbevelingen zijn ( ＿＿ ) van het onderzoek overgenomen.",
+    "reading": "formeel C1",
+    "question": "Kies de vaste voorzetseluitdrukking ('sebagai hasil dari'):",
+    "answer": "naar aanleiding",
+    "distractors": [
+      "in tegenstelling",
+      "op grondloos",
+      "met betrekking"
+    ],
+    "meaning_id": "menindaklanjuti hasil riset",
+    "meaning_en": "following / in response to the research",
+    "example": "Naar aanleiding van uw brief neem ik graag contact op.",
+    "explanation": "naar aanleiding van = menindaklanjuti / sehubungan dengan.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "NT2 C1",
+    "speakText": "naar aanleiding van het onderzoek"
+  },
+  {
+    "id": "nl_x11",
+    "prompt": "\"Er valt niet aan te tornen dat deze aanpak zijn vruchten afwerpt.\"",
+    "reading": "C2 tekst",
+    "question": "Wat drukt 'vruchten afwerpen' uit?",
+    "answer": "Membuahkan hasil nyata yang positif",
+    "distractors": [
+      "Memicu perselisihan baru",
+      "Kehilangan seluruh anggaran",
+      "Terpaksa mengulang dari nol"
+    ],
+    "meaning_id": "membuahkan hasil positif",
+    "meaning_en": "bears fruit / yields positive results",
+    "example": "De jarenlange training werpt nu eindelijk zijn vruchten af.",
+    "explanation": "Zowel 'niet aan te tornen' (tak terbantahkan) als 'vruchten afwerpen' zijn C2-niveau.",
+    "level": 5,
+    "section": "reading",
+    "examTag": "NT2 Native",
+    "speakText": "Deze aanpak werpt zijn vruchten af."
+  },
+  {
+    "id": "nl_x12",
+    "prompt": "De spijker op de kop slaan",
+    "reading": "spreekwoord C2",
+    "question": "Wat bedoelt een Nederlander met deze uitdrukking?",
+    "answer": "Mengatakan atau menyimpulkan tepat pada sasaran/intinya",
+    "distractors": [
+      "Merusak peralatan tukang kayu",
+      "Berbicara terlalu lama tanpa arah",
+      "Menolak mengakui kekeliruan"
+    ],
+    "meaning_id": "tepat sekali mengenai inti masalah",
+    "meaning_en": "hit the nail on the head",
+    "example": "Met die opmerking sloeg je de spijker op de kop!",
+    "explanation": "Spreekwoord penutur asli Belanda.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "NL Native",
+    "speakText": "De spijker op de kop slaan"
+  },
+  {
+    "id": "nl_x13",
+    "prompt": "ui / eu / ij (Tweeklanken)",
+    "reading": "diftong Belanda",
+    "question": "Manakah kata Belanda yang mengandung diftong khas \"ui\" [œy]?",
+    "answer": "huis (rumah)",
+    "distractors": [
+      "boek (buku)",
+      "boom (pohon)",
+      "maan (bulan)"
+    ],
+    "meaning_id": "vokal rangkap ui [œy]",
+    "meaning_en": "diphthong ui",
+    "example": "Mijn nieuwe huis heeft een kleine tuin.",
+    "explanation": "Diftong \"ui\" (huis, tuin, buiten) diucapkan dengan bibir agak membulat ke depan.",
+    "level": 1,
+    "section": "script",
+    "examTag": "NT2 A1",
+    "speakText": "huis en tuin"
+  },
+  {
+    "id": "nl_x14",
+    "prompt": "Hoe ( ＿＿ ) het vandaag met jou?",
+    "reading": "werkwoord gaan",
+    "question": "Pilih bentuk verba yang tepat dalam sapaan \"Apa kabarmu hari ini?\":",
+    "answer": "gaat",
+    "distractors": [
+      "gaan",
+      "ga",
+      "ging"
+    ],
+    "meaning_id": "apa kabar (gaat)",
+    "meaning_en": "how is it going",
+    "example": "Goedendag mevrouw, hoe gaat het met u?",
+    "explanation": "\"het gaat\" adalah bentuk orang ketiga tunggal.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "NT2 A1",
+    "speakText": "Hoe gaat het vandaag met jou?"
+  },
+  {
+    "id": "nl_x15",
+    "prompt": "De boodschappen",
+    "reading": "de boat-skha-pen",
+    "question": "Jika seseorang pergi \"boodschappen doen\", ia sedang:",
+    "answer": "Berbelanja kebutuhan sehari-hari",
+    "distractors": [
+      "Membaca koran pagi",
+      "Menulis surat lamaran",
+      "Mencuci sepeda motor"
+    ],
+    "meaning_id": "belanja kebutuhan pokok",
+    "meaning_en": "grocery shopping",
+    "example": "Op zaterdagochtend doe ik altijd boodschappen op de markt.",
+    "explanation": "De boodschappen = belanjaan rumah tangga.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "NT2 A1",
+    "speakText": "boodschappen doen"
+  },
+  {
+    "id": "nl_x16",
+    "prompt": "Ik wil graag twee kaartjes ( ＿＿ ) Amsterdam.",
+    "reading": "voorzetsel richting",
+    "question": "Preposisi arah tujuan kereta untuk tiket menuju Amsterdam:",
+    "answer": "naar",
+    "distractors": [
+      "uit",
+      "onder",
+      "sinds"
+    ],
+    "meaning_id": "ke / menuju",
+    "meaning_en": "to (direction)",
+    "example": "De intercity naar Amsterdam vertrekt over vijf minuten.",
+    "explanation": "\"naar\" digunakan untuk arah menuju kota atau tempat.",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "NT2 A1",
+    "speakText": "twee kaartjes naar Amsterdam"
+  },
+  {
+    "id": "nl_x17",
+    "prompt": "Het openbaar vervoer",
+    "reading": "het o-pen-bar fer-vur",
+    "question": "Apa arti frasa \"het openbaar vervoer\"?",
+    "answer": "Transportasi umum",
+    "distractors": [
+      "Ruang tunggu kantor",
+      "Jalan tol nasional",
+      "Perpustakaan daerah"
+    ],
+    "meaning_id": "transportasi umum",
+    "meaning_en": "public transport",
+    "example": "Veel studenten reizen met het openbaar vervoer.",
+    "explanation": "Openbaar = publik/umum, vervoer = angkutan.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "NT2 A1",
+    "speakText": "het openbaar vervoer"
+  },
+  {
+    "id": "nl_x18",
+    "prompt": "Zij ( ＿＿ ) al drie jaar in Utrecht.",
+    "reading": "tegenwoordige tijd",
+    "question": "Pilih konjugasi \"wonen\" untuk subjek \"zij\" (dia perempuan):",
+    "answer": "woont",
+    "distractors": [
+      "woon",
+      "wonen",
+      "woonde"
+    ],
+    "meaning_id": "tinggal (dia)",
+    "meaning_en": "lives",
+    "example": "Mijn zus woont dicht bij het centraal station.",
+    "explanation": "Stam \"woon\" + -t -> \"woont\".",
+    "level": 1,
+    "section": "grammar",
+    "examTag": "NT2 A1",
+    "speakText": "Zij woont in Utrecht."
+  },
+  {
+    "id": "nl_x19",
+    "prompt": "De afspraak",
+    "reading": "de af-sprak",
+    "question": "Apa yang Anda buat sebelum datang ke dokter gigi (\"een afspraak maken\")?",
+    "answer": "Janji temu",
+    "distractors": [
+      "Pembayaran tunai",
+      "Resep masakan",
+      "Kartu pelajar"
+    ],
+    "meaning_id": "janji temu",
+    "meaning_en": "appointment",
+    "example": "Ik heb morgen om tien uur een afspraak bij de tandarts.",
+    "explanation": "Afspraak = janji bertemu/konsultasi.",
+    "level": 1,
+    "section": "vocab",
+    "examTag": "NT2 A1",
+    "speakText": "een afspraak maken"
+  },
+  {
+    "id": "nl_x20",
+    "prompt": "\"De winkel is open van dinsdag tot zaterdag. Op maandag zijn wij gesloten.\"",
+    "reading": "openingstijden",
+    "question": "Hari apa toko ini tutup?",
+    "answer": "Senin",
+    "distractors": [
+      "Selasa",
+      "Rabu",
+      "Sabtu"
+    ],
+    "meaning_id": "tutup hari Senin",
+    "meaning_en": "closed on Monday",
+    "example": "Op zaterdag kun je nog tot vijf uur winkelen.",
+    "explanation": "Gesloten = tutup.",
+    "level": 1,
+    "section": "reading",
+    "examTag": "NT2 A1",
+    "speakText": "Op maandag zijn wij gesloten."
+  },
+  {
+    "id": "nl_x21",
+    "prompt": "Open en gesloten lettergrepen: \"bomen\" vs \"bommen\"",
+    "reading": "spellingregel",
+    "question": "Mengapa kata jamak \"boom\" ditulis \"bomen\" (satu o), sedangkan \"bom\" menjadi \"bommen\" (dua m)?",
+    "answer": "Agar vokal panjang [oo] tetap panjang di suku kata terbuka bo-men",
+    "distractors": [
+      "Hanya variasi bebas dalam kamus",
+      "Karena bom tidak boleh diakhiri n",
+      "Vokal o selalu menjadi u di depan m"
+    ],
+    "meaning_id": "aturan suku kata terbuka & tertutup",
+    "meaning_en": "open vs closed syllable spelling rule",
+    "example": "Er staan hoge bomen langs de gracht.",
+    "explanation": "Belanda menjaga bunyi vokal: bo-men (terbuka = o panjang), bom-men (tertutup = o pendek).",
+    "level": 2,
+    "section": "script",
+    "examTag": "NT2 A2",
+    "speakText": "bomen en bommen"
+  },
+  {
+    "id": "nl_x22",
+    "prompt": "Morgen ( ＿＿ ) ik vroeg naar mijn werk fietsen.",
+    "reading": "inversie na bijwoord",
+    "question": "Terapkan hukum inversi Belanda saat kalimat diawali keterangan waktu \"Morgen\":",
+    "answer": "moet",
+    "distractors": [
+      "ik moet",
+      "moeten",
+      "ik moest"
+    ],
+    "meaning_id": "harus (inversi)",
+    "meaning_en": "must (subject-verb inversion)",
+    "example": "Vanavond ga ik een nieuw kookboek lezen.",
+    "explanation": "Verba utama selalu di posisi ke-2: Morgen [1] moet [2] ik [3] ...",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "NT2 A2",
+    "speakText": "Morgen moet ik vroeg fietsen."
+  },
+  {
+    "id": "nl_x23",
+    "prompt": "Het weerbericht",
+    "reading": "het veer-be-rikht",
+    "question": "Apa informasi yang disajikan dalam \"het weerbericht\"?",
+    "answer": "Prakiraan cuaca",
+    "distractors": [
+      "Berita olahraga nasional",
+      "Pengumuman harga BBM",
+      "Jadwal ujian masuk"
+    ],
+    "meaning_id": "prakiraan cuaca",
+    "meaning_en": "weather forecast",
+    "example": "Volgens het weerbericht gaat het vanmiddag flink waaien.",
+    "explanation": "Weer = cuaca, bericht = berita/laporan.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "NT2 A2",
+    "speakText": "het weerbericht"
+  },
+  {
+    "id": "nl_x24",
+    "prompt": "Ik heb geen tijd gehad, ( ＿＿ ) ik heb de trein gemist.",
+    "reading": "voegwoord want",
+    "question": "Pilih kata penghubung koordinatif bermakna \"karena/sebab\" tanpa mengubah urutan S-P:",
+    "answer": "want",
+    "distractors": [
+      "omdat",
+      "toen",
+      "hoewel"
+    ],
+    "meaning_id": "karena (tanpa ubah posisi verba)",
+    "meaning_en": "because (coordinating conjunction)",
+    "example": "We blijven binnen, want het regent heel hard.",
+    "explanation": "\"want\" adalah koordinatif (S+V biasa), berbeda dengan \"omdat\" (verba ke akhir).",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "NT2 A2",
+    "speakText": "want ik heb de trein gemist"
+  },
+  {
+    "id": "nl_x25",
+    "prompt": "Zuinig zijn met energie",
+    "reading": "zuy-nikh",
+    "question": "Jika Anda bertindak \"zuinig\" terhadap listrik dan air, artinya Anda:",
+    "answer": "Hemat dan tidak boros",
+    "distractors": [
+      "Menyalakan semua lampu siang hari",
+      "Mengganti kabel setiap bulan",
+      "Mengabaikan tagihan listrik"
+    ],
+    "meaning_id": "hemat / irit",
+    "meaning_en": "economical / frugal",
+    "example": "Zet de verwarming lager als je zuinig wilt stoken.",
+    "explanation": "Zuinig = hemat dalam pemakaian uang atau sumber daya.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "NT2 A2",
+    "speakText": "zuinig met energie"
+  },
+  {
+    "id": "nl_x26",
+    "prompt": "De tas staat ( ＿＿ ) de tafel en de stoel.",
+    "reading": "plaatsvoorzetsel",
+    "question": "Preposisi posisi yang berarti \"di antara dua benda\":",
+    "answer": "tussen",
+    "distractors": [
+      "langs",
+      "sinds",
+      "tijdens"
+    ],
+    "meaning_id": "di antara",
+    "meaning_en": "between",
+    "example": "Utrecht ligt precies tussen Amsterdam en Arnhem.",
+    "explanation": "Tussen = di antara.",
+    "level": 2,
+    "section": "grammar",
+    "examTag": "NT2 A2",
+    "speakText": "tussen de tafel en de stoel"
+  },
+  {
+    "id": "nl_x27",
+    "prompt": "De korting",
+    "reading": "de kor-ting",
+    "question": "Apa keuntungan konsumen saat melihat label \"30% korting\"?",
+    "answer": "Potongan harga sebesar 30 persen",
+    "distractors": [
+      "Biaya tambahan layanan",
+      "Garansi terbatas 30 hari",
+      "Cicilan selama 30 bulan"
+    ],
+    "meaning_id": "diskon / potongan harga",
+    "meaning_en": "discount",
+    "example": "Studenten krijgen vaak korting bij het museum.",
+    "explanation": "Korting = diskon.",
+    "level": 2,
+    "section": "vocab",
+    "examTag": "NT2 A2",
+    "speakText": "dertig procent korting"
+  },
+  {
+    "id": "nl_x28",
+    "prompt": "\"Vergeet niet om bij het uitstappen van de tram uit te checken met uw ov-chipkaart.\"",
+    "reading": "ov-bericht",
+    "question": "Apa yang harus dilakukan penumpang saat turun dari trem?",
+    "answer": "Melakukan tap-out (uitchecken) dengan kartu transportasi",
+    "distractors": [
+      "Membeli tiket baru di dalam trem",
+      "Menyerahkan kartu kepada masinis",
+      "Menunggu hingga terminal terakhir"
+    ],
+    "meaning_id": "tap-out dengan kartu ov-chipkaart",
+    "meaning_en": "check out with ov-chipkaart upon exiting",
+    "example": "Bij de meeste stations staan poortjes voor de ov-chipkaart.",
+    "explanation": "Uitstappen = turun kendaraan, uitchecken = memindai kartu saat keluar.",
+    "level": 2,
+    "section": "reading",
+    "examTag": "NT2 A2",
+    "speakText": "Vergeet niet uit te checken."
+  },
+  {
+    "id": "nl_x29",
+    "prompt": "’t Kofschip / ’t Fokschaap (d of t bij voltooid deelwoord)",
+    "reading": "spelling werkwoorden",
+    "question": "Mengapa participium \"werken\" menjadi \"gewerkt\" (berakhiran -t), bukan \"gewerkd\"?",
+    "answer": "Huruf akar \"k\" termasuk dalam konsonan tak bersuara ’t Kofschip",
+    "distractors": [
+      "Karena kata kerja ini tidak beraturan",
+      "Karena semua kata Belanda selalu berakhir -t",
+      "Karena huruf e selalu berubah menjadi t"
+    ],
+    "meaning_id": "aturan akhiran -t/-d pada participium",
+    "meaning_en": "t-kofschip past participle rule",
+    "example": "Hij heeft de hele middag aan zijn verslag gewerkt.",
+    "explanation": "Konsonan t, k, f, s, ch, p pada akhir stam -> akhiran lampau -te / -t.",
+    "level": 3,
+    "section": "script",
+    "examTag": "NT2 B1",
+    "speakText": "Hij heeft hard gewerkt."
+  },
+  {
+    "id": "nl_x30",
+    "prompt": "Ik moet eerlijk zeggen ( ＿＿ ) ik jouw uitleg heel duidelijk vond.",
+    "reading": "bijzin met dat",
+    "question": "Kata sambung pengantar klausa isi (\"bahwa\"):",
+    "answer": "dat",
+    "distractors": [
+      "wat",
+      "wie",
+      "of"
+    ],
+    "meaning_id": "bahwa",
+    "meaning_en": "that (subordinating conjunction)",
+    "example": "De docent merkte op dat de hele groep vooruitgang boekte.",
+    "explanation": "\"dat\" membuka anak kalimat berita (verba pindah ke akhir).",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "NT2 B1",
+    "speakText": "dat ik jouw uitleg duidelijk vond"
+  },
+  {
+    "id": "nl_x31",
+    "prompt": "De verantwoordelijkheid",
+    "reading": "de fer-ant-vor-de-lekh-hayt",
+    "question": "Apa arti nomina panjang \"de verantwoordelijkheid\"?",
+    "answer": "Tanggung jawab",
+    "distractors": [
+      "Ketidakpastian ekonomi",
+      "Kecepatan jaringan",
+      "Kebebasan berpendapat"
+    ],
+    "meaning_id": "tanggung jawab",
+    "meaning_en": "responsibility",
+    "example": "Iedere collega draagt verantwoordelijkheid voor de kwaliteit.",
+    "explanation": "Verantwoordelijk = bertanggung jawab.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "NT2 B1",
+    "speakText": "de verantwoordelijkheid"
+  },
+  {
+    "id": "nl_x32",
+    "prompt": "Zonder dat je het ( ＿＿ ), leer je elke dag nieuwe woorden bij.",
+    "reading": "bijzin woordvolgorde",
+    "question": "Pilih konjugasi verba di akhir anak kalimat setelah \"zonder dat je\":",
+    "answer": "merkt",
+    "distractors": [
+      "merken",
+      "gemerkt",
+      "merkte niet"
+    ],
+    "meaning_id": "sadari / rasakan",
+    "meaning_en": "notice",
+    "example": "Zonder dat hij iets zei, begon hij meteen op te ruimen.",
+    "explanation": "Dalam anak kalimat ber-subjek \"je\", bentuk Präsens berakhiran -t: \"merkt\".",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "NT2 B1",
+    "speakText": "Zonder dat je het merkt."
+  },
+  {
+    "id": "nl_x33",
+    "prompt": "Samenwerken",
+    "reading": "sa-men-ver-ken",
+    "question": "Apa arti frasa \"effectief samenwerken binnen een team\"?",
+    "answer": "Bekerja sama secara efektif dalam satu tim",
+    "distractors": [
+      "Bekerja lembur sendirian",
+      "Memindahkan tugas ke pihak lain",
+      "Menghindari diskusi mingguan"
+    ],
+    "meaning_id": "bekerja sama secara efektif",
+    "meaning_en": "collaborate effectively",
+    "example": "Door goed samen te werken halen we de deadline gemakkelijk.",
+    "explanation": "Samen = bersama, werken = bekerja.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "NT2 B1",
+    "speakText": "effectief samenwerken"
+  },
+  {
+    "id": "nl_x34",
+    "prompt": "Ik spreek goed Nederlands, maar ik heb nog veel moeite ( ＿＿ ) de uitspraak.",
+    "reading": "vaste voorzetsels",
+    "question": "Preposisi tetap yang berpasangan dengan \"moeite hebben ...\":",
+    "answer": "met",
+    "distractors": [
+      "aan",
+      "voor",
+      "tegen"
+    ],
+    "meaning_id": "mengalami kesulitan dengan",
+    "meaning_en": "have difficulty with",
+    "example": "In het begin hebben veel cursisten moeite met het lidwoord \"het\".",
+    "explanation": "Kolokasi tetap: moeite hebben MET iets.",
+    "level": 3,
+    "section": "grammar",
+    "examTag": "NT2 B1",
+    "speakText": "moeite met de uitspraak"
+  },
+  {
+    "id": "nl_x35",
+    "prompt": "De oorzaak / Het gevolg",
+    "reading": "or-zak / khe-folkh",
+    "question": "Jika polusi udara adalah \"oorzaak\", apakah arti pasangannya \"het gevolg\"?",
+    "answer": "Akibat atau dampaknya",
+    "distractors": [
+      "Anggaran pencegahannya",
+      "Lokasi pengukurannya",
+      "Daftar penemu alatnya"
+    ],
+    "meaning_id": "akibat / konsekuensi",
+    "meaning_en": "the consequence / effect",
+    "example": "Een gebrek aan slaap heeft concentratieproblemen als gevolg.",
+    "explanation": "Oorzaak = sebab; Gevolg = akibat.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "NT2 B1",
+    "speakText": "oorzaak en gevolg"
+  },
+  {
+    "id": "nl_x36",
+    "prompt": "\"Steeds meer gemeenten investeren in veilige fietspaden om forenzen te stimuleren de auto te laten staan.\"",
+    "reading": "B1 krantenbericht",
+    "question": "Apa tujuan pemerintah kota berinvestasi pada jalur sepeda aman?",
+    "answer": "Mendorong para komuter beralih dari mobil ke sepeda",
+    "distractors": [
+      "Melarang semua sepeda memasuki pusat kota",
+      "Mengurangi jumlah halte bus antarkota",
+      "Mewajibkan warga membeli mobil listrik"
+    ],
+    "meaning_id": "mendorong komuter meninggalkan mobil",
+    "meaning_en": "encourage commuters to leave their cars at home",
+    "example": "Veilige fietspaden verlagen de verkeersdruk.",
+    "explanation": "Forens = komuter; \"de auto laten staan\" = tidak memakai mobil.",
+    "level": 3,
+    "section": "reading",
+    "examTag": "NT2 B1",
+    "speakText": "Veilige fietspaden stimuleren fietsen."
+  },
+  {
+    "id": "nl_x37",
+    "prompt": "De aanpak",
+    "reading": "de an-pak",
+    "question": "Apa maksud ungkapan \"een praktische aanpak\"?",
+    "answer": "Cara penanganan atau pendekatan yang praktis",
+    "distractors": [
+      "Kemasan kotak barang",
+      "Penghentian sementara",
+      "Daftar hadir rapat"
+    ],
+    "meaning_id": "pendekatan / cara penanganan",
+    "meaning_en": "practical approach",
+    "example": "Voor dit probleem is een nieuwe aanpak nodig.",
+    "explanation": "Aanpakken = menangani/mengambil tindakan.",
+    "level": 3,
+    "section": "vocab",
+    "examTag": "NT2 B1",
+    "speakText": "een praktische aanpak"
+  },
+  {
+    "id": "nl_x38",
+    "prompt": "Scheidbare vs onscheidbare werkwoorden: \"doorlopen / óverleggen\"",
+    "reading": "klemtoon & scheidbaarheid",
+    "question": "Manakah kalimat dengan verba terpisah \"aanvragen\" yang tepat pada hoofdzin?",
+    "answer": "Wij vragen vandaag een nieuwe vergunning aan.",
+    "distractors": [
+      "Wij aanvragen vandaag een nieuwe vergunning.",
+      "Wij vragen vandaag aan een nieuwe vergunning.",
+      "Wij gevraagd vandaag een nieuwe vergunning aan."
+    ],
+    "meaning_id": "pemisahan verba aanvragen",
+    "meaning_en": "separable verb syntax",
+    "example": "Wanneer vraag je de subsidie precies aan?",
+    "explanation": "Pada kalimat utama, partikel \"aan\" diletakkan di akhir klausa.",
+    "level": 4,
+    "section": "script",
+    "examTag": "NT2 B2",
+    "speakText": "Wij vragen een vergunning aan."
+  },
+  {
+    "id": "nl_x39",
+    "prompt": "Hij heeft er jarenlang naar ( ＿＿ ) om zijn eigen bedrijf te starten.",
+    "reading": "er + voorzetsel + voltooid",
+    "question": "Lengkapi kolokasi \"striving/longing for\" (\"streven naar\"):",
+    "answer": "gestreefd",
+    "distractors": [
+      "gestreeft",
+      "streefde",
+      "gestreven"
+    ],
+    "meaning_id": "berupaya / mengejar cita-cita",
+    "meaning_en": "strived for",
+    "example": "Het team heeft maandenlang naar dit resultaat gestreefd.",
+    "explanation": "f bukan konsonan di ’t Kofschip (f pada streven berasal dari v: strev-en -> v bersuara!), jadi berakhir -d: gestreefd!",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "NT2 B2",
+    "speakText": "Hij heeft ernaar gestreefd."
+  },
+  {
+    "id": "nl_x40",
+    "prompt": "De draagkracht",
+    "reading": "de drakh-krakht",
+    "question": "Dalam isu ekonomi atau ekologi, apa arti \"de draagkracht\"?",
+    "answer": "Daya dukung atau kemampuan memikul beban",
+    "distractors": [
+      "Kecepatan arus sungai",
+      "Tarif pajak impor tahunan",
+      "Jumlah tenaga cadangan"
+    ],
+    "meaning_id": "daya dukung / daya pikul",
+    "meaning_en": "carrying capacity / financial strength",
+    "example": "We moeten rekening houden met de draagkracht van het lokale ecosysteem.",
+    "explanation": "Dragen = memikul/menanggung, kracht = kekuatan.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "NT2 B2",
+    "speakText": "de draagkracht"
+  },
+  {
+    "id": "nl_x41",
+    "prompt": "Naarmate de technologie zich verder ontwikkelt, ( ＿＿ ) de eisen aan digitale veiligheid strenger.",
+    "reading": "voegwoord naarmate",
+    "question": "Lengkapi hubungan berbanding lurus (\"seiring makin ... maka makin ...\"): ",
+    "answer": "worden",
+    "distractors": [
+      "omdat worden",
+      "geworden",
+      "zijn worden"
+    ],
+    "meaning_id": "menjadi (inversi sesudah bijzin)",
+    "meaning_en": "become (verb-second after subordinate clause)",
+    "example": "Naarmate het project vordert, groeit het vertrouwen in de uitkomst.",
+    "explanation": "Sesudah anak kalimat \"Naarmate ...\", klausa utama diawali langsung oleh verba \"worden\".",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "NT2 B2",
+    "speakText": "worden de eisen strenger"
+  },
+  {
+    "id": "nl_x42",
+    "prompt": "Achterhalen",
+    "reading": "akh-ter-ha-len",
+    "question": "Apa arti kata kerja formal \"de waarheid achterhalen\"?",
+    "answer": "Menelusuri hingga menemukan kebenaran atau fakta di balik sesuatu",
+    "distractors": [
+      "Menutupi jejak dokumen lama",
+      "Menunda rapat hingga bulan depan",
+      "Membatalkan hasil penelitian"
+    ],
+    "meaning_id": "mengungkap / menelusuri hingga ketemu",
+    "meaning_en": "uncover / trace / find out",
+    "example": "Onderzoekers probeerden de oorzaak van de storing te achterhalen.",
+    "explanation": "Achterhalen = menyelidiki sampai berhasil menemukan.",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "NT2 B2",
+    "speakText": "de oorzaak achterhalen"
+  },
+  {
+    "id": "nl_x43",
+    "prompt": "De aanvraag moet uiterlijk vrijdag ( ＿＿ ) ingediend.",
+    "reading": "passieve infinitief",
+    "question": "Pilih kata kerja bantu pasif setelah modal \"moet\" (\"harus diajukan\"):",
+    "answer": "worden",
+    "distractors": [
+      "geworden",
+      "werd",
+      "wordt"
+    ],
+    "meaning_id": "harus diajukan (pasif)",
+    "meaning_en": "must be submitted",
+    "example": "Alle declaraties moeten vóór het einde van de maand worden verwerkt.",
+    "explanation": "\"moet + worden + voltooid deelwoord\" menyatakan kewajiban pasif masa kini/mendatang.",
+    "level": 4,
+    "section": "grammar",
+    "examTag": "NT2 B2",
+    "speakText": "De aanvraag moet vrijdag worden ingediend."
+  },
+  {
+    "id": "nl_x44",
+    "prompt": "Doeltreffend",
+    "reading": "dul-tre-fent",
+    "question": "Sebuah kebijakan yang disebut \"doeltreffend\" adalah kebijakan yang:",
+    "answer": "Efektif dan tepat mengenai sasaran",
+    "distractors": [
+      "Mahal dan lamban dilaksanakan",
+      "Rumit tanpa hasil nyata",
+      "Hanya menguntungkan satu pihak"
+    ],
+    "meaning_id": "efektif / tepat sasaran",
+    "meaning_en": "effective / hitting the mark",
+    "example": "Preventieve voorlichting blijkt een doeltreffend middel tegen fraude.",
+    "explanation": "Doel (tujuan) + treffen (mengenai sasaran).",
+    "level": 4,
+    "section": "vocab",
+    "examTag": "NT2 B2",
+    "speakText": "doeltreffend"
+  },
+  {
+    "id": "nl_x45",
+    "prompt": "\"Hoewel korte pilots veelbelovende cijfers laten zien, vraagt structurele opschaling om langjarige financiering.\"",
+    "reading": "B2 beleidsnota",
+    "question": "Syarat apa yang diperlukan untuk memperluas program percontohan secara permanen?",
+    "answer": "Pendanaan jangka panjang",
+    "distractors": [
+      "Pengurangan tenaga ahli",
+      "Penghentian uji coba langsung",
+      "Kenaikan harga jual sementara"
+    ],
+    "meaning_id": "pendanaan jangka panjang",
+    "meaning_en": "multi-year funding",
+    "example": "Langjarige zekerheid voorkomt dat innovaties voortijdig stilvallen.",
+    "explanation": "langjarige financiering = pembiayaan bertahun-tahun.",
+    "level": 4,
+    "section": "reading",
+    "examTag": "NT2 B2",
+    "speakText": "Opschaling vraagt om langjarige financiering."
+  },
+  {
+    "id": "nl_x46",
+    "prompt": "Tussen-n in samenstellingen: \"pannenkoek\" vs \"zonneschijn\"",
+    "reading": "spellingregels C1",
+    "question": "Mengapa kata \"pannenkoek\" memakai huruf penghubung -n-, sedangkan \"zonneschijn\" tidak?",
+    "answer": "\"Pan\" punya bentuk jamak reguler pannen, sedangkan \"zon\" dianggap unik (satu matahari)",
+    "distractors": [
+      "Karena pannenkoek kata serapan Jerman",
+      "Karena zonneschijn tidak bisa dihitung jamaknya sama sekali secara tata bahasa",
+      "Karena semua nama makanan selalu memakai -en-"
+    ],
+    "meaning_id": "aturan tussen-n dalam kompositum",
+    "meaning_en": "interfix -n- rule in compounds",
+    "example": "Boekenkast en bloemenwinkel krijgen wel een tussen-n.",
+    "explanation": "Jika bagian pertama hanya punya jamak -en (pannen), pakai -n-; jika unik (zon, maan), tetap -e-.",
+    "level": 5,
+    "section": "script",
+    "examTag": "CNaVT C1",
+    "speakText": "pannenkoek en zonneschijn"
+  },
+  {
+    "id": "nl_x47",
+    "prompt": "Wat mij betreft, ( ＿＿ ) de commissie dit voorstel beter nogmaals tegen het licht houden.",
+    "reading": "modaal advies C1",
+    "question": "Pilih ungkapan evaluatif kritis \"menurut hemat saya, komite sebaiknya menimbang ulang\":",
+    "answer": "zou",
+    "distractors": [
+      "heeft",
+      "was",
+      "mag wel"
+    ],
+    "meaning_id": "sebaiknya (zou ... moeten/beter)",
+    "meaning_en": "should / would better",
+    "example": "Men zou deze cijfers met enige terughoudendheid moeten interpreteren.",
+    "explanation": "\"zou ... beter + infinitief\" adalah saran santun laras formal C1.",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "CNaVT C1",
+    "speakText": "zou de commissie dit voorstel beter herzien"
+  },
+  {
+    "id": "nl_x48",
+    "prompt": "De nuancering",
+    "reading": "de nu-an-se-ring",
+    "question": "Dalam esai akademik, \"een noodzakelijke nuancering aanbrengen\" berarti:",
+    "answer": "Memberikan pembedaan halus agar pernyataan tidak menyamaratakan secara kaku",
+    "distractors": [
+      "Menghapus seluruh catatan kaki penelitian",
+      "Menyerang argumen lawan secara emosional",
+      "Mengulang kesimpulan tanpa bukti baru"
+    ],
+    "meaning_id": "pemberian pembedaan/nuansa kritis",
+    "meaning_en": "adding necessary nuance",
+    "example": "Zonder verdere nuancering klinkt die stelling te zwart-wit.",
+    "explanation": "Nuancering = memperhalus ketepatan sudut pandang.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "CNaVT C1",
+    "speakText": "een noodzakelijke nuancering"
+  },
+  {
+    "id": "nl_x49",
+    "prompt": "Het blijft ( ＿＿ ) de vraag of de voorgestelde maatregel op de lange termijn standhoudt.",
+    "reading": "feste combinatie",
+    "question": "Lengkapi ungkapan keraguan analitis \"masih sangat patut dipertanyakan\":",
+    "answer": "zeer",
+    "distractors": [
+      "nauwelijks",
+      "geheel niet",
+      "alvast"
+    ],
+    "meaning_id": "masih sangat menjadi tanda tanya",
+    "meaning_en": "very much remains a question",
+    "example": "Het blijft zeer de vraag of alle regio’s gelijktijdig kunnen aansluiten.",
+    "explanation": "\"zeer de vraag blijven\" = masih diragukan keberhasilannya.",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "CNaVT C1",
+    "speakText": "Het blijft zeer de vraag."
+  },
+  {
+    "id": "nl_x50",
+    "prompt": "Ontwrichtend",
+    "reading": "ont-vrikh-tent",
+    "question": "Apa arti sifat masalah yang digambarkan sebagai \"maatschappelijk ontwrichtend\"?",
+    "answer": "Mengguncang dan mengacaukan tatanan kehidupan masyarakat",
+    "distractors": [
+      "Mempererat persatuan antarwarga",
+      "Mempermudah layanan administrasi",
+      "Meningkatkan minat baca anak"
+    ],
+    "meaning_id": "mengguncang tatanan sosial",
+    "meaning_en": "socially disruptive",
+    "example": "Een langdurige stroomstoring heeft een ontwrichtend effect op de hele regio.",
+    "explanation": "Ontwrichten = merusak sendi/keseimbangan sistem.",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "CNaVT C1",
+    "speakText": "ontwrichtend effect"
+  },
+  {
+    "id": "nl_x51",
+    "prompt": "Iets met een korreltje zout nemen",
+    "reading": "spreekwoord C1",
+    "question": "Apa makna idiom Belanda \"een belofte met een korreltje zout nemen\"?",
+    "answer": "Tidak mempercayainya mentah-mentah (bersikap skeptis)",
+    "distractors": [
+      "Menganggapnya sebagai hukum mutlak",
+      "Menambah bumbu masakan bersama teman",
+      "Melupakannya pada detik yang sama"
+    ],
+    "meaning_id": "tidak menelan mentah-mentah / skeptis",
+    "meaning_en": "take with a grain of salt",
+    "example": "Die overdreven cijfers neem ik eerlijk gezegd met een korreltje zout.",
+    "explanation": "Sama dengan idiom Inggris \"take with a grain of salt\".",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "CNaVT C1",
+    "speakText": "met een korreltje zout nemen"
+  },
+  {
+    "id": "nl_x52",
+    "prompt": "\"Wie blindelings vertrouwt op gemiddelden, verliest het zicht op kwetsbare uitschieters in de praktijk.\"",
+    "reading": "C2 beschouwing",
+    "question": "Kritik metodologis apa yang disampaikan kalimat esai ini?",
+    "answer": "Terlalu mengandalkan angka rata-rata mengaburkan kasus ekstrem yang rentan",
+    "distractors": [
+      "Rata-rata statistik selalu salah menghitung angka ganjil",
+      "Semua laporan penelitian wajib membuang data pencapaian",
+      "Praktik lapangan tidak memerlukan data kuantitatif"
+    ],
+    "meaning_id": "bergantung buta pada rata-rata mengaburkan kasus rentan",
+    "meaning_en": "blind reliance on averages obscures vulnerable outliers",
+    "example": "Spreidingsmaten voorkomen een eenzijdig beeld.",
+    "explanation": "uitschieters = pencilan/ekstrem; blindelings = membabi buta.",
+    "level": 5,
+    "section": "reading",
+    "examTag": "CNaVT C1",
+    "speakText": "Wie blindelings vertrouwt op gemiddelden."
+  },
+  {
+    "id": "nl_x53",
+    "prompt": "Behoudens ( ＿＿ ) tegenbericht gaat het symposium door.",
+    "reading": "archaisch-formeel voorzetsel",
+    "question": "Pilih frasa resmi surat-menyurat yang berarti \"kecuali ada pemberitahuan lain\":",
+    "answer": "nader",
+    "distractors": [
+      "vorige",
+      "eerste",
+      "dubbel"
+    ],
+    "meaning_id": "kecuali ada pemberitahuan lebih lanjut",
+    "meaning_en": "barring further notice",
+    "example": "Behoudens onvoorziene omstandigheden wordt het rapport maandag gepubliceerd.",
+    "explanation": "\"Behoudens nader tegenbericht\" adalah ungkapan baku surat resmi.",
+    "level": 5,
+    "section": "grammar",
+    "examTag": "CNaVT C1",
+    "speakText": "Behoudens nader tegenbericht"
+  },
+  {
+    "id": "nl_x54",
+    "prompt": "Onontbeerlijk",
+    "reading": "on-ont-ber-lekh",
+    "question": "Jika keahlian tertentu disebut \"onontbeerlijk\", artinya keahlian tersebut:",
+    "answer": "Mutlak diperlukan dan tidak dapat ditiadakan",
+    "distractors": [
+      "Mudah digantikan dalam sehari",
+      "Bersifat opsional bagi pemula",
+      "Sudah usang ditinggalkan zaman"
+    ],
+    "meaning_id": "mutlak diperlukan / tak tergantikan",
+    "meaning_en": "indispensable",
+    "example": "Goede communicatie is onontbeerlijk bij grensoverschrijdende samenwerking.",
+    "explanation": "Ontberen (kekurangan/hidup tanpa) -> onontbeerlijk (tak bisa tanpa itu).",
+    "level": 5,
+    "section": "vocab",
+    "examTag": "CNaVT C1",
+    "speakText": "onontbeerlijk"
+  }
+]

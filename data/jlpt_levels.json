@@ -1,0 +1,1491 @@
+[
+  {
+    "tier": "N5",
+    "order": 1,
+    "title": "JLPT N5 — Basic Foundation",
+    "title_jp": "日本語能力試験 N5 (入門)",
+    "rank_title": "Genin Novice 下忍",
+    "color": "#22c55e",
+    "time_limit": 14,
+    "boss_id": 1,
+    "boss_hp": 900,
+    "cpu_mult": 0.75,
+    "description_id": "Tingkat dasar: memahami hiragana, katakana, 100+ kanji dasar, kata benda harian, serta pola kalimat sopan ます/です.",
+    "questions": [
+      {
+        "section": "moji_goi",
+        "prompt": "毎朝、公園を＿＿散歩＿＿します。",
+        "reading": "さんぽ",
+        "question": "「散歩」の読み方はどれですか。(Pilih cara baca kanji yang tepat)",
+        "answer": "さんぽ",
+        "distractors": [
+          "ざんぽ",
+          "さんぼ",
+          "ざんぼ"
+        ],
+        "note": "Pembahasan IndJapan: 散歩 (さんぽ) = jalan-jalan santai. Kanji 散 (san) + 歩 (po)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "きょうは＿＿天気＿＿がいいですね。",
+        "reading": "てんき",
+        "question": "「天気」の読み方はどれですか。",
+        "answer": "てんき",
+        "distractors": [
+          "でんき",
+          "てんぎ",
+          "げんき"
+        ],
+        "note": "Pembahasan: 天気 (てんき) = cuaca. Hati-hati jangan tertukar dengan 電気 (denki = listrik) atau 元気 (genki = sehat)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "図書館で＿＿本＿＿を借りました。",
+        "reading": "ほん",
+        "question": "「本」の読み方はどれですか。",
+        "answer": "ほん",
+        "distractors": [
+          "ぼん",
+          "ぽん",
+          "ほんご"
+        ],
+        "note": "Pembahasan: 本 (ほん) = buku."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "来週の＿＿水曜日＿＿にテストがあります。",
+        "reading": "すいようび",
+        "question": "「水曜日」の読み方はどれですか。",
+        "answer": "すいようび",
+        "distractors": [
+          "かようび",
+          "もくようび",
+          "きんようび"
+        ],
+        "note": "Pembahasan: 水曜日 (すいようび) = hari Rabu (Kanji 水 = air)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "駅の＿＿南口＿＿で待っています。",
+        "reading": "みなみぐち",
+        "question": "「南口」の読み方はどれですか。",
+        "answer": "みなみぐち",
+        "distractors": [
+          "きたぐち",
+          "ひがしぐち",
+          "にしぐち"
+        ],
+        "note": "Pembahasan: 南口 (みなみぐち) = pintu gerbang selatan. 南 (みなみ = selatan), 口 (ぐち = pintu masuk/keluar)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "毎晩、日本語を＿＿べんきょう＿＿します。",
+        "reading": "べんきょう",
+        "question": "「べんきょう」の漢字はどれですか。(Pilih penulisan kanji yang tepat)",
+        "answer": "勉強",
+        "distractors": [
+          "勉教",
+          "便強",
+          "勉協"
+        ],
+        "note": "Pembahasan: 勉強 (べんきょう) = belajar. Kanji 勉 (usaha keras) + 強 (kuat)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "あした、友達と映画を＿＿みます＿＿。",
+        "reading": "みます",
+        "question": "「みます」の漢字はどれですか。",
+        "answer": "見ます",
+        "distractors": [
+          "聞きます",
+          "読みます",
+          "書きます"
+        ],
+        "note": "Pembahasan: 見ます (みます) = melihat/menonton. 聞きます (mendengar), 読みます (membaca), 書きます (menulis)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "あには＿＿かいしゃいん＿＿です。",
+        "reading": "かいしゃいん",
+        "question": "「かいしゃいん」の漢字はどれですか。",
+        "answer": "会社員",
+        "distractors": [
+          "会員社",
+          "社会員",
+          "会社人"
+        ],
+        "note": "Pembahasan: 会社員 (かいしゃいん) = karyawan perusahaan. 会社 (perusahaan) + 員 (anggota/staf)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "あしたは テストが ありますから、きょうは しっかり ( 　 ) します。",
+        "reading": "べんきょう",
+        "question": "( 　 ) に入る最もよいものはどれですか。(Pilih kata yang paling sesuai konteks)",
+        "answer": "勉強",
+        "distractors": [
+          "散歩",
+          "買い物",
+          "旅行"
+        ],
+        "note": "Pembahasan IndJapan: Konteks kalimat 'karena besok ada ujian', maka aktivitas yang logis adalah 勉強 (belajar)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "部屋が 暗いですね。( 　 ) を つけてください。",
+        "reading": "でんき",
+        "question": "( 　 ) に入る最もよいものはどれですか。",
+        "answer": "電気",
+        "distractors": [
+          "テレビ",
+          "エアコン",
+          "カーテン"
+        ],
+        "note": "Pembahasan: 'Kamar gelap ya, tolong nyalakan ( )'. Yang dinyalakan saat gelap adalah lampu/listrik: 電気 (でんき)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "お腹が すきましたね。レストランへ ( 　 ) を 食べに行きましょう。",
+        "reading": "ごはん",
+        "question": "( 　 ) に入る最もよいものはどれですか。",
+        "answer": "ご飯",
+        "distractors": [
+          "薬",
+          "お茶",
+          "水"
+        ],
+        "note": "Pembahasan: 'Perut lapar, mari pergi ke restoran makan ( )'. Jawaban tepat: ご飯 (gohan = nasi/makanan)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "のどが かわきましたから、冷たい ( 　 ) が 飲みたいです。",
+        "reading": "みず",
+        "question": "( 　 ) に入る最もよいものはどれですか。",
+        "answer": "水",
+        "distractors": [
+          "パン",
+          "りんご",
+          "魚"
+        ],
+        "note": "Pembahasan: のどがかわく = haus. Minuman dingin yang diminum adalah 水 (mizu = air)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "昨日、友達に電話をかけました。",
+        "reading": "でんわ",
+        "question": "下線部のだいたい同じ意味の文はどれですか。(Pilih kalimat dengan makna serupa)",
+        "answer": "昨日、友達と電話で話しました。",
+        "distractors": [
+          "昨日、友達に手紙を書きました。",
+          "昨日、友達の家へ遊びに行きました。",
+          "昨日、友達からメールをもらいました。"
+        ],
+        "note": "Pembahasan: 電話をかける (menelepon) memiliki makna serupa dengan 電話で話す (berbicara di telepon)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "私は毎朝新聞に目を通します。",
+        "reading": "よみます",
+        "question": "下線部のだいたい同じ意味の文はどれですか。",
+        "answer": "私は毎朝新聞を読みます。",
+        "distractors": [
+          "私は毎朝新聞を買います。",
+          "私は毎朝新聞を捨てます。",
+          "私は毎朝新聞を配ります。"
+        ],
+        "note": "Pembahasan: 目を通す (melihat sekilas/membaca) sepadan maknanya dengan 読む (membaca)."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "わたしは 毎朝 7時 ( 　 ) 起きます。",
+        "reading": "に",
+        "question": "( 　 ) に入る助詞はどれですか。(Pilih partikel yang tepat)",
+        "answer": "に",
+        "distractors": [
+          "で",
+          "を",
+          "へ"
+        ],
+        "note": "Pembahasan: Partikel に digunakan untuk menunjukkan waktu pasti terjadinya kegiatan (jam 7: 7時に)."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "バス ( 　 ) 学校へ 行きます。",
+        "reading": "で",
+        "question": "( 　 ) に入る助詞はどれですか。",
+        "answer": "で",
+        "distractors": [
+          "に",
+          "を",
+          "が"
+        ],
+        "note": "Pembahasan: Partikel で digunakan untuk menyatakan sarana transportasi (naik bus = バスで)."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "きのう、スーパーで りんご ( 　 ) みかんを 買いました。",
+        "reading": "と",
+        "question": "( 　 ) に入る助詞はどれですか。",
+        "answer": "と",
+        "distractors": [
+          "や",
+          "の",
+          "か"
+        ],
+        "note": "Pembahasan: Partikel と menyambungkan kata benda secara tuntas ('apel dan jeruk')."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "この部屋で たばこを 吸わ ( 　 ) ください。",
+        "reading": "ないで",
+        "question": "( 　 ) に入る正しい形はどれですか。",
+        "answer": "ないで",
+        "distractors": [
+          "なくて",
+          "ない",
+          "ずに"
+        ],
+        "note": "Pembahasan: Pola larangan sopan: [Kata Kerja Bentuk-Nai + でください] = 吸わないでください (Tolong jangan merokok)."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "日本料理の なかで、すし ( 　 ) いちばん 好きです。",
+        "reading": "が",
+        "question": "( 　 ) に入る助詞はどれですか。",
+        "answer": "が",
+        "distractors": [
+          "は",
+          "を",
+          "に"
+        ],
+        "note": "Pembahasan: Dalam pola perbandingan [~の中で ~がいちばん], subjek pilihan menggunakan partikel が."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "日曜日は 部屋を ( 　 )、洗濯をしたりしました。",
+        "reading": "そうじしたり",
+        "question": "( 　 ) に入る正しい形はどれですか。",
+        "answer": "掃除したり",
+        "distractors": [
+          "掃除して",
+          "掃除する",
+          "掃除した"
+        ],
+        "note": "Pembahasan: Pola enumerasi tindakan: [~たり ~たりします] = 掃除したり、洗濯をしたりしました."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "きのう ＿＿ ＿＿ ★ ＿＿ 買いました。\n1: 本屋で　2: 面白い　3: 辞書を　4: 新しい",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？(Pilih nomor kata yang tepat pada posisi bintang ★)",
+        "answer": "4: 新しい",
+        "distractors": [
+          "1: 本屋で",
+          "2: 面白い",
+          "3: 辞書を"
+        ],
+        "note": "Pembahasan Migii Star-Order: Susunan kalimat lengkap: きのう [1: 本屋で] [2: 面白い] [★ 4: 新しい] [3: 辞書を] 買いました。(Kemarin di toko buku saya membeli kamus baru yang menarik). Bintang berada pada urutan ke-3, yaitu nomor 4 (新しい)."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "わたしは ＿＿ ＿＿ ★ ＿＿ 行きます。\n1: 友達と　2: 自転車で　3: 駅へ　4: いっしょに",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？",
+        "answer": "2: 自転車で",
+        "distractors": [
+          "1: 友達と",
+          "4: いっしょに",
+          "3: 駅へ"
+        ],
+        "note": "Pembahasan Susunan: わたしは [1: 友達と] [4: いっしょに] [★ 2: 自転車で] [3: 駅へ] 行きます。Posisi bintang adalah nomor 2 (自転車で)."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "机の ＿＿ ＿＿ ★ ＿＿ あります。\n1: 箱の　2: ペンが　3: 上に　4: 中に",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？",
+        "answer": "4: 中に",
+        "distractors": [
+          "3: 上に",
+          "1: 箱の",
+          "2: ペンが"
+        ],
+        "note": "Pembahasan Susunan: 机の [3: 上に] [1: 箱の] [★ 4: 中に] [2: ペンが] あります。(Di atas meja, di dalam kotak ada pena). Posisi bintang adalah nomor 4 (中に)."
+      },
+      {
+        "section": "dokkai",
+        "prompt": "【メモ】\n田中さんへ\nお疲れ様です。今日の会議は午後2時からでしたが、部屋が使えないため午後3時から第2会議室に変更になりました。資料は机の上に置いてあります。\n佐藤より",
+        "reading": "どっかい",
+        "question": "メモの内容と合っているものはどれですか。(Pilih pernyataan yang benar sesuai memo)",
+        "answer": "会議は午後3時から第2会議室で行われる",
+        "distractors": [
+          "会議は予定通り午後2時から始まる",
+          "会議室の場所は変わっていない",
+          "会議の資料は田中さんが持参する"
+        ],
+        "note": "Pembahasan Dokkai: Memo menyebutkan '午後3時から第2会議室に変更になりました' (diubah menjadi jam 3 sore di ruang rapat ke-2)."
+      },
+      {
+        "section": "dokkai",
+        "prompt": "【駅前食堂の営業時間】\n・昼: 11:30 〜 14:30 (ラストオーダー 14:00)\n・夜: 17:30 〜 21:30 (ラストオーダー 21:00)\n・定休日: 毎週水曜日\n※土日・祝日は終日全席禁煙です。",
+        "reading": "じょうほうけんさく",
+        "question": "この食堂について正しいものはどれですか。(Pilih informasi yang benar)",
+        "answer": "水曜日は休みである",
+        "distractors": [
+          "昼は15:00まで注文できる",
+          "土日はタバコが吸える",
+          "夜は17:00から営業している"
+        ],
+        "note": "Pembahasan Info Search: Jelas tertulis 定休日: 毎週水曜日 (Hari libur: setiap hari Rabu)."
+      },
+      {
+        "section": "dokkai",
+        "prompt": "私は昨日、家族とデパートへ行きました。母は靴を買いました。父は帽子を買いました。私は本を買いました。デパートのレストランでみんなでおいしいカレーを食べました。楽しかったです。",
+        "reading": "どっかい",
+        "question": "「私」は何を買いましたか。(Apa yang dibeli oleh 'Watashi'?)",
+        "answer": "本 (Buku)",
+        "distractors": [
+          "靴 (Sepatu)",
+          "帽子 (Topi)",
+          "カレー (Kari)"
+        ],
+        "note": "Pembahasan: Teks menuliskan: 母は靴、父は帽子、私は本を買いました (Ibu beli sepatu, ayah beli topi, saya beli buku)."
+      },
+      {
+        "section": "choukai",
+        "prompt": "【リスニング会話】\n男の人: 「すみません、この近くにコンビニはありますか。」\n女の人: 「はい、この道をまっすぐ行って、最初の信号を右に曲がると、左側にありますよ。」\n男の人: 「ありがとうございます。」",
+        "reading": "ちょうかい",
+        "question": "男の人はこれからどこへ向かいますか。(Ke mana pria tersebut akan pergi?)",
+        "answer": "道をまっすぐ行き、信号を右に曲がる",
+        "distractors": [
+          "信号を左に曲がって戻る",
+          "すぐ後ろの角を右に曲がる",
+          "駅の改札口へ戻る"
+        ],
+        "note": "Pembahasan Choukai: Petunjuk wanita jelas: まっすぐ行って、最初の信号を右に曲がる (Jalan lurus, lalu belok kanan di lampu merah pertama)."
+      },
+      {
+        "section": "choukai",
+        "prompt": "A: 「はじめまして、どうぞよろしくお願いします。」",
+        "reading": "そくじおうとう",
+        "question": "自然な返答として最もよいものはどれですか。(Pilih balasan percakapan paling natural)",
+        "answer": "こちらこそ、よろしくお願いいたします。",
+        "distractors": [
+          "はい、どういたしまして。",
+          "ごちそうさまでした。",
+          "いってらっしゃい。"
+        ],
+        "note": "Pembahasan Respons: Salam perkenalan よろしくお願いします dibalas dengan こちらこそ、よろしくお願いします (Saya juga, mohon bimbingannya)."
+      },
+      {
+        "section": "choukai",
+        "prompt": "【リスニング会話】\n先生: 「山田さん、授業が終わったら職員室に来てください。」\n山田: 「はい、わかりました。」",
+        "reading": "ちょうかい",
+        "question": "山田さんは授業のあと、まず何をしますか。",
+        "answer": "職員室へ行く",
+        "distractors": [
+          "すぐ家に帰る",
+          "食堂へご飯を食べに行く",
+          "図書館へ行く"
+        ],
+        "note": "Pembahasan Choukai: Guru menginstruksikan '授業が終わったら職員室に来てください' (Setelah kelas selesai, datanglah ke ruang guru)."
+      },
+      {
+        "section": "choukai",
+        "prompt": "A: 「このペン、使ってもいいですか。」",
+        "reading": "そくじおうとう",
+        "question": "自然な返答として最もよいものはどれですか。",
+        "answer": "ええ、どうぞ使ってください。",
+        "distractors": [
+          "はい、使いました。",
+          "いいえ、ペンです。",
+          "どういたしまして。"
+        ],
+        "note": "Pembahasan: Meminta izin [~てもいいですか] dibalas dengan persetujuan santun: ええ、どうぞ (Ya, silakan)."
+      }
+    ]
+  },
+  {
+    "tier": "N4",
+    "order": 2,
+    "title": "JLPT N4 — Elementary Mastery",
+    "title_jp": "日本語能力試験 N4 (初級)",
+    "rank_title": "Chūnin Tactician 中忍",
+    "color": "#3b82f6",
+    "time_limit": 12,
+    "boss_id": 17,
+    "boss_hp": 1080,
+    "cpu_mult": 1.0,
+    "description_id": "Tingkat dasar lanjutan: percakapan sehari-hari dengan bentuk potensial, pasif, kausatif, Keigo dasar, dan 300+ kanji.",
+    "questions": [
+      {
+        "section": "moji_goi",
+        "prompt": "工場の機械を＿＿点検＿＿してください。",
+        "reading": "てんけん",
+        "question": "「点検」の読み方はどれですか。",
+        "answer": "てんけん",
+        "distractors": [
+          "てんげん",
+          "でんけん",
+          "てんかん"
+        ],
+        "note": "Pembahasan: 点検 (てんけん) = inspeksi / pemeriksaan teliti."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "約束の時間を＿＿まもって＿＿ください。",
+        "reading": "まもって",
+        "question": "「まもって」の漢字はどれですか。",
+        "answer": "守って",
+        "distractors": [
+          "保って",
+          "持って",
+          "待って"
+        ],
+        "note": "Pembahasan: 守る (まもる) = menepati / menjaga (janji: 約束を守る)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "パスポートの ( 　 ) を延長するために大使館へ行った。",
+        "reading": "きげん",
+        "question": "( 　 ) に入る最もよいものはどれですか。",
+        "answer": "期限",
+        "distractors": [
+          "期間",
+          "時間",
+          "時代"
+        ],
+        "note": "Pembahasan: 期限 (きげん) = batas masa berlaku (deadline/expired date paspor)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "この仕事はとても＿＿複雑＿＿です。",
+        "reading": "ふくざつ",
+        "question": "下線部のだいたい同じ意味の文はどれですか。",
+        "answer": "この仕事は簡単ではありません。",
+        "distractors": [
+          "この仕事はとても退屈です。",
+          "この仕事は危険です。",
+          "この仕事は人気があります。"
+        ],
+        "note": "Pembahasan: 複雑 (rumit/kompleks) = 簡単ではありません (tidak mudah/sederhana)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "【遠慮 (えんりょ)】の使い方で最も適切なものはどれですか。",
+        "reading": "えんりょ",
+        "question": "「遠慮」の使い方が正しいものはどれですか。(Pilih contoh penggunaan yang benar)",
+        "answer": "館内での写真撮影はご遠慮ください。",
+        "distractors": [
+          "毎日漢字を遠慮して覚えます。",
+          "電車の切符を遠慮しました。",
+          "友達と映画館へ遠慮に行きました。"
+        ],
+        "note": "Pembahasan: ご遠慮ください adalah frasa standar untuk 'harap menahan diri / mohon tidak mengambil foto'."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "雨が 降り ( 　 ) な 空ですね。傘を 持っていきましょう。",
+        "reading": "そう",
+        "question": "( 　 ) に入る正しい形はどれですか。",
+        "answer": "そう",
+        "distractors": [
+          "よう",
+          "らしい",
+          "みたい"
+        ],
+        "note": "Pembahasan: [Kata kerja akar Masu + そう] menyatakan dugaan kondisi visual sebentar lagi akan terjadi (降りそう = sepertinya mau turun hujan)."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "日本語が 上手に 話せる ( 　 )、毎日 ラジオを 聴いています。",
+        "reading": "ように",
+        "question": "( 　 ) に入る正しい表現はどれですか。",
+        "answer": "ように",
+        "distractors": [
+          "ために",
+          "ので",
+          "のに"
+        ],
+        "note": "Pembahasan: [Kata Kerja Potensial (話せる) + ように] digunakan untuk tujuan ('supaya bisa lancar bicara'). Pola ために digunakan untuk kata kerja kehendak."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "薬を 飲んだ ( 　 )、まだ 熱が 下がりません。",
+        "reading": "のに",
+        "question": "( 　 ) に入る適切な助詞はどれですか。",
+        "answer": "のに",
+        "distractors": [
+          "ので",
+          "から",
+          "ても"
+        ],
+        "note": "Pembahasan: [~のに] menyatakan kontradiksi / kekecewaan ('padahal sudah minum obat, tapi demam belum turun')."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "先生に 推薦状を 書いて ( 　 ) ました。",
+        "reading": "いただき",
+        "question": "( 　 ) に入る敬語表現はどれですか。",
+        "answer": "いただき",
+        "distractors": [
+          "あげ",
+          "もらい",
+          "くれ"
+        ],
+        "note": "Pembahasan: Menerima kebaikan dari orang yang dihormati (guru) menggunakan bentuk sopan: いただく (書いていただきました)."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "来週の ＿＿ ＿＿ ★ ＿＿ あります。\n1: テストの　2: について　3: 月曜日に　4: 説明が",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？",
+        "answer": "1: テストの",
+        "distractors": [
+          "3: 月曜日に",
+          "2: について",
+          "4: 説明が"
+        ],
+        "note": "Pembahasan Susunan: 来週の [3: 月曜日に] [★ 1: テストの] [2: について] [4: 説明が] あります。(Pada hari Senin minggu depan, ada penjelasan mengenai tes). Posisi bintang adalah nomor 1."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "どんなに ＿＿ ＿＿ ★ ＿＿ あきらめません。\n1: 夢を　2: 大変でも　3: 私は　4: 決して",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？",
+        "answer": "4: 決して",
+        "distractors": [
+          "2: 大変でも",
+          "3: 私は",
+          "1: 夢を"
+        ],
+        "note": "Pembahasan Susunan: どんなに [2: 大変でも] [3: 私は] [★ 4: 決して] [1: 夢を] あきらめません。(Sebesar apa pun kesulitannya, saya tidak akan pernah menyerah pada impian). Posisi bintang adalah nomor 4."
+      },
+      {
+        "section": "dokkai",
+        "prompt": "【社内連絡】\n社員各位\n健康診断の案内です。来週木曜日午前9時から会議室Aで行います。前日の夜9時以降は水とお茶以外の飲食は控えてください。朝食は抜いて来てください。\n総務部",
+        "reading": "どっかい",
+        "question": "健康診断を受ける社員は何をしなければなりませんか。",
+        "answer": "当日の朝ご飯を食べずに参加する",
+        "distractors": [
+          "前日の夜から水も飲んではいけない",
+          "金曜日の午後に会議室Aへ行く",
+          "朝食をしっかり食べてから来る"
+        ],
+        "note": "Pembahasan Dokkai: Memo jelas menuliskan: '朝食は抜いて来てください' (Harap datang tanpa sarapan / puasa pagi)."
+      },
+      {
+        "section": "dokkai",
+        "prompt": "【市役所からのお知らせ ゴミの分別】\n・燃えるゴミ: 火・金 (朝8:30まで)\n・プラスチック資源: 木曜日\n・ビン・缶・ペットボトル: 水曜日\n※祝日も収集を行います。年末年始 (12/31〜1/3) のみ収集はお休みです。",
+        "reading": "じょうほうけんさく",
+        "question": "ペットボトルのゴミはいつ出せばいいですか。",
+        "answer": "水曜日",
+        "distractors": [
+          "木曜日",
+          "火曜日と金曜日",
+          "祝日の翌日"
+        ],
+        "note": "Pembahasan Info Search: Kategori 'ビン・缶・ペットボトル' dikumpulkan pada hari Rabu (水曜日)."
+      },
+      {
+        "section": "choukai",
+        "prompt": "【リスニング会話】\n上司: 「佐藤さん、午後のクライアント向けのプレゼン資料、印刷できた？」\n佐藤: 「すみません、まだ5部しか刷れていません。」\n上司: 「出席者は8人だから、あと3部急いでコピーして会議室に並べておいて。」\n佐藤: 「かしこまりました。」",
+        "reading": "ちょうかい",
+        "question": "佐藤さんはこの後まず何をしますか。",
+        "answer": "資料をあと3部印刷する",
+        "distractors": [
+          "クライアントに電話をかける",
+          "会議室のプロジェクターを点検する",
+          "資料を最初から作り直す"
+        ],
+        "note": "Pembahasan Choukai: Atasan menginstruksikan 'あと3部急いでコピーして' (Cepat cetak 3 rangkap lagi). Tindakan utama: print 3 rangkap."
+      },
+      {
+        "section": "choukai",
+        "prompt": "A: 「先輩、この書類のチェックをお願いしてもよろしいでしょうか。」",
+        "reading": "そくじおうとう",
+        "question": "自然な返答として最もよいものはどれですか。",
+        "answer": "いいよ、今手が空いているから見せて。",
+        "distractors": [
+          "はい、チェックされました。",
+          "いいえ、お願いしました。",
+          "ごめん、チェックしてあげたよ。"
+        ],
+        "note": "Pembahasan: Senior merespons permintaan santun junior dengan ramah: いいよ、今手が空いているから見せて (Boleh, kebetulan saya lagi senggang, perlihatkan sini)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "会議室の＿＿じゅんび＿＿をしてください。",
+        "reading": "じゅんび",
+        "question": "「じゅんび」の漢字はどれですか。",
+        "answer": "準備",
+        "distractors": [
+          "準部",
+          "順備",
+          "準美"
+        ],
+        "note": "Pembahasan: 準備 (じゅんび) = persiapan."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "部屋の電気を＿＿消して＿＿から寝ます。",
+        "reading": "けして",
+        "question": "「消して」の読み方はどれですか。",
+        "answer": "けして",
+        "distractors": [
+          "さして",
+          "こわして",
+          "おとして"
+        ],
+        "note": "Pembahasan: 消す (けす) = mematikan (lampu, api)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "先生に質問があって、研究室を ( 　 ) した。",
+        "reading": "ほうもん",
+        "question": "( 　 ) に入る最もよいものはどれですか。",
+        "answer": "訪問",
+        "distractors": [
+          "旅行",
+          "見学",
+          "出張"
+        ],
+        "note": "Pembahasan: 訪問 (ほうもん) = berkunjung resmi."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "この本は小学生 ( 　 ) 書かれました。",
+        "reading": "むけに",
+        "question": "( 　 ) に入る適切な表現はどれですか。",
+        "answer": "向けに",
+        "distractors": [
+          "向きに",
+          "ように",
+          "ために"
+        ],
+        "note": "Pembahasan: 〜向けに = ditujukan khusus untuk kalangan tertentu (anak SD)."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "彼は英語だけでなく、中国語 ( 　 ) 話せます。",
+        "reading": "も",
+        "question": "( 　 ) に入る助詞はどれですか。",
+        "answer": "も",
+        "distractors": [
+          "が",
+          "を",
+          "に"
+        ],
+        "note": "Pembahasan: [AだけでなくBも] = tidak hanya A, tetapi B juga."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "雨が止んだら ＿＿ ＿＿ ★ ＿＿ 行きましょう。\n1: 散歩に　2: 公園へ　3: すぐに　4: みんなで",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？",
+        "answer": "2: 公園へ",
+        "distractors": [
+          "4: みんなで",
+          "3: すぐに",
+          "1: 散歩に"
+        ],
+        "note": "Pembahasan Susunan: 雨が止んだら [4: みんなで] [3: すぐに] [★ 2: 公園へ] [1: 散歩に] 行きましょう。Bintang adalah nomor 2."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "この薬を ＿＿ ＿＿ ★ ＿＿ よくなりますよ。\n1: すぐに　2: 元気に　3: 飲めば　4: きっと",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？",
+        "answer": "4: きっと",
+        "distractors": [
+          "3: 飲めば",
+          "1: すぐに",
+          "2: 元気に"
+        ],
+        "note": "Pembahasan Susunan: この薬を [3: 飲めば] [1: すぐに] [★ 4: きっと] [2: 元気に] よくなりますよ。Bintang adalah nomor 4."
+      },
+      {
+        "section": "dokkai",
+        "prompt": "【留学生センターからのお知らせ】\n日本文化体験ツアーの参加者を募集します。今回は茶道と着物の着付けを体験します。定員は先着20名です。参加希望者は今週金曜日までに1階の受付で申し込んでください。費用は無料ですが、タオルと靴下を持参してください。",
+        "reading": "どっかい",
+        "question": "参加したい留学生はどうすればいいですか。",
+        "answer": "金曜日までに1階受付で申し込み、タオルと靴下を持っていく",
+        "distractors": [
+          "参加費1000円を受付で支払う",
+          "着物を自分で用意して持参する",
+          "来週の月曜日に直接会場へ行く"
+        ],
+        "note": "Pembahasan Dokkai: Jelas tertera: daftar sebelum Jumat di lantai 1, biaya gratis, bawa handuk dan kaus kaki."
+      },
+      {
+        "section": "choukai",
+        "prompt": "店員: 「いらっしゃいませ。店内でお召し上がりですか、それともお持ち帰りですか。」\n客: 「持ち帰りでお願いします。」\n店員: 「かしこまりました。袋はご利用になりますか。」\n客: 「はい、1枚お願いします。」",
+        "reading": "ちょうかい",
+        "question": "客はこの後どうしますか。",
+        "answer": "持ち帰りの袋に入れてもらって商品を受け取る",
+        "distractors": [
+          "店内の席に座って食べる",
+          "袋はいらないと断る",
+          "注文をキャンセルする"
+        ],
+        "note": "Pembahasan Choukai: Pembeli memesan untuk takeaway (持ち帰り) dan meminta kantong plastik (袋)."
+      },
+      {
+        "section": "choukai",
+        "prompt": "A: 「今日はお招きいただき、本当にありがとうございました。」",
+        "reading": "そくじおうとう",
+        "question": "自然な返答として最もよいものはどれですか。",
+        "answer": "いいえ、お口に合いましたでしょうか。またいらしてくださいね。",
+        "distractors": [
+          "はい、招いてあげましたよ。",
+          "ごちそうさまでした。",
+          "どういたしまして、食べました。"
+        ],
+        "note": "Pembahasan: Tuan rumah menyambut ucapan terima kasih tamu dengan ramah: 'またいらしてくださいね' (silakan datang berkunjung lagi ya)."
+      }
+    ]
+  },
+  {
+    "tier": "N3",
+    "order": 3,
+    "title": "JLPT N3 — Intermediate Bridge",
+    "title_jp": "日本語能力試験 N3 (中級)",
+    "rank_title": "Jōnin Commander 上忍",
+    "color": "#f59e0b",
+    "time_limit": 10,
+    "boss_id": 25,
+    "boss_hp": 1250,
+    "cpu_mult": 1.15,
+    "description_id": "Tingkat menengah: membaca berita singkat, memahami nuansa kalimat sebab-akibat, kutipan formal, serta 650+ kanji.",
+    "questions": [
+      {
+        "section": "moji_goi",
+        "prompt": "新システムの＿＿開発＿＿が計画通りに進んでいる。",
+        "reading": "かいはつ",
+        "question": "「開発」の読み方はどれですか。",
+        "answer": "かいはつ",
+        "distractors": [
+          "かいほつ",
+          "かいばつ",
+          "げんぱつ"
+        ],
+        "note": "Pembahasan Japan Tech Career: 開発 (かいはつ) = development / pengembangan software."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "来月の＿＿のうき＿＿に間に合うよう残業した。",
+        "reading": "のうき",
+        "question": "「のうき」の漢字はどれですか。",
+        "answer": "納期",
+        "distractors": [
+          "納機",
+          "納記",
+          "脳期"
+        ],
+        "note": "Pembahasan: 納期 (のうき) = deadline pengiriman proyek. 納 (setor/antar) + 期 (periode/tenggat)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "テスト環境で重大な ( 　 ) が発見されたため、修正パッチを適用した。",
+        "reading": "ふぐあい",
+        "question": "( 　 ) に入る最も適切なIT専門用語はどれですか。",
+        "answer": "不具合",
+        "distractors": [
+          "都合",
+          "具合",
+          "都合上"
+        ],
+        "note": "Pembahasan IT Vocab: 不具合 (ふぐあい) = bug / defect pada aplikasi."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "彼はいつも時間を＿＿きちょうめん＿＿に守る人だ。",
+        "reading": "きちょうめん",
+        "question": "下線部のだいたい同じ意味の表現はどれですか。",
+        "answer": "非常に正確でまじめ",
+        "distractors": [
+          "とてもせっかち",
+          "のんびりしている",
+          "おおざっぱ"
+        ],
+        "note": "Pembahasan: 几帳面 (きちょうめん) = sangat disiplin, teliti, tepat waktu."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "【仕様書 (しようしょ)】の使い方として最も適切なものはどれですか。",
+        "reading": "しようしょ",
+        "question": "「仕様書」の使い方が正しいものはどれですか。",
+        "answer": "クライアントの要求に基づいてシステムの仕様書を作成した。",
+        "distractors": [
+          "今朝スーパーで野菜の仕様書をもらった。",
+          "駅のホームで電車の仕様書を待った。",
+          "友達とカフェで仕様書を一杯飲んだ。"
+        ],
+        "note": "Pembahasan: 仕様書 (spesifikasi teknis software) dibuat berdasarkan kebutuhan klien."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "大事なプレゼンがあるから、今日ばかりは遅刻する ( 　 )。",
+        "reading": "わけにはいかない",
+        "question": "( 　 ) に入る最も適切な文法はどれですか。",
+        "answer": "わけにはいかない",
+        "distractors": [
+          "わけがない",
+          "はずがない",
+          "に違いない"
+        ],
+        "note": "Pembahasan N3 Bunpo: 〜わけにはいかない = tidak mungkin / tidak bisa begitu saja karena tuntutan moral/tanggung jawab ('karena ada presentasi penting, saya tak boleh terlambat')."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "アンケート調査の結果 ( 　 )、新製品の機能を改善した。",
+        "reading": "にもとづいて",
+        "question": "( 　 ) に入る適切な文法表現はどれですか。",
+        "answer": "に基づいて",
+        "distractors": [
+          "をめぐって",
+          "にかけては",
+          "にともなって"
+        ],
+        "note": "Pembahasan: [~に基づいて] = berlandaskan pada data / hasil kuesioner."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "兄が外交的で活発な ( 　 )、弟は物静かで読書を好む。",
+        "reading": "のにたいして",
+        "question": "( 　 ) に入る対比を表す表現はどれですか。",
+        "answer": "のに対して",
+        "distractors": [
+          "のおかげで",
+          "のせいで",
+          "のついでに"
+        ],
+        "note": "Pembahasan: [~のに対して] digunakan untuk membandingkan dua hal yang berkontras tajam."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "技術の向上 ＿＿ ＿＿ ★ ＿＿ なってきた。\n1: 高度な処理が　2: 可能に　3: に伴って　4: スマホでも",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？",
+        "answer": "1: 高度な処理が",
+        "distractors": [
+          "3: に伴って",
+          "4: スマホでも",
+          "2: 可能に"
+        ],
+        "note": "Pembahasan Susunan: 技術の向上 [3: に伴って] [4: スマホでも] [★ 1: 高度な処理が] [2: 可能に] なってきた。(Seiring kemajuan teknologi, pemrosesan canggih pun menjadi mungkin dilakukan di smartphone). Bintang adalah nomor 1."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "どんな困難が ＿＿ ＿＿ ★ ＿＿ やり遂げる。\n1: 最後まで　2: あろうとも　3: 私は　4: このプロジェクトを",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？",
+        "answer": "4: このプロジェクトを",
+        "distractors": [
+          "2: あろうとも",
+          "3: 私は",
+          "1: 最後まで"
+        ],
+        "note": "Pembahasan Susunan: どんな困難が [2: あろうとも] [3: 私は] [★ 4: このプロジェクトを] [1: 最後まで] やり遂げる。Posisi bintang adalah nomor 4."
+      },
+      {
+        "section": "dokkai",
+        "prompt": "【IT企業 開発部社内アナウンス】\n件名: 本番サーバー定期メンテナンスおよびデプロイに伴う停止予告\n来週土曜日23:00から翌日曜日の午前6:00にかけて、データベース冗長化工事と新バージョンのデプロイを実施します。この時間帯は本番サービスが全面停止します。外部API連携サービスもエラーを返しますので、各担当者はクライアントへの事前周知を金曜日17時までに完了させてください。",
+        "reading": "どっかい",
+        "question": "このアナウンスで担当者が金曜日17時までに行わなければならないことは何ですか。",
+        "answer": "クライアントへサービス停止の事前案内を連絡しておくこと",
+        "distractors": [
+          "データベースの冗長化工事を終わらせること",
+          "新バージョンのデプロイを前倒しで実施すること",
+          "本番サーバーの電源を手動で切断すること"
+        ],
+        "note": "Pembahasan Dokkai: Tertulis tegas: 'クライアントへの事前周知を金曜日17時までに完了させてください' (selesaikan pemberitahuan ke klien sebelum Jumat 17:00)."
+      },
+      {
+        "section": "choukai",
+        "prompt": "【面接の場面】\n面接官: 「これまでのプロジェクトで最も困難だったことと、それをどう乗り越えたか教えていただけますか。」\n応募者: 「はい。前職では納期直前に仕様変更が発生しましたが、優先順位を再設計し、チーム内でタスクを分散することで期日通りにリリースを完了させました。」",
+        "reading": "ちょうかい",
+        "question": "応募者は困難に対してどのような工夫をして解決しましたか。",
+        "answer": "優先順位を整理し直し、チームで分担して作業を進めた",
+        "distractors": [
+          "クライアントからの仕様変更の要求を全て断った",
+          "1人だけで徹夜をして全部プログラミングした",
+          "納期を2ヶ月延長してもらった"
+        ],
+        "note": "Pembahasan Choukai Mensetsu: Pelamar menjawab: 優先順位を再設計し、チーム内でタスクを分散 (mendesain ulang prioritas dan membagi tugas dalam tim)."
+      },
+      {
+        "section": "choukai",
+        "prompt": "クライアント: 「先ほどお送りした設計書の修正案、ご確認いただけましたでしょうか。」",
+        "reading": "そくじおうとう",
+        "question": "相手に対するビジネス返答として最も適切な敬語はどれですか。",
+        "answer": "はい、ただいま拝見いたしました。問題ございません。",
+        "distractors": [
+          "はい、ご覧になりました。",
+          "はい、見せてあげました。",
+          "いいえ、確認させてあげます。"
+        ],
+        "note": "Pembahasan Keigo: Melihat dokumen sendiri di hadapan klien menggunakan Kenjougo (拝見いたしました)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "クライアントの要求を＿＿満たす＿＿設計を行う。",
+        "reading": "みたす",
+        "question": "「満たす」の読み方はどれですか。",
+        "answer": "みたす",
+        "distractors": [
+          "はたす",
+          "みつす",
+          "まんす"
+        ],
+        "note": "Pembahasan: 満たす (みたす) = memenuhi (kriteria, kebutuhan klien)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "新製品の売れ行きは極めて＿＿順調＿＿だ。",
+        "reading": "じゅんちょう",
+        "question": "「順調」の漢字の読みはどれですか。",
+        "answer": "じゅんちょう",
+        "distractors": [
+          "じゅんじょう",
+          "じゅんどう",
+          "じゅんてい"
+        ],
+        "note": "Pembahasan: 順調 (じゅんちょう) = lancar / mulus tanpa kendala."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "朝礼で今日の作業工程をチーム全員に ( 　 ) した。",
+        "reading": "きょうゆう",
+        "question": "( 　 ) に入る最も適切なIT・ビジネス用語はどれですか。",
+        "answer": "共有",
+        "distractors": [
+          "共感",
+          "共通",
+          "共同"
+        ],
+        "note": "Pembahasan JTC Business Vocab: 情報や工程を共有する = men-share / berbagi info jadwal pekerjaan ke tim."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "プログラミングの速さ ( 　 )、社内で彼に敵う者はいない。",
+        "reading": "にかけては",
+        "question": "( 　 ) に入る能力評価の表現はどれですか。",
+        "answer": "にかけては",
+        "distractors": [
+          "にそって",
+          "に際して",
+          "につれて"
+        ],
+        "note": "Pembahasan: [〜にかけては] = kalau bicara soal keahlian dalam bidang tertentu."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "台風が近づいているため、今夜は大雨になる ( 　 ) がある。",
+        "reading": "おそれ",
+        "question": "( 　 ) に入る懸念を表す文法はどれですか。",
+        "answer": "恐れ",
+        "distractors": [
+          "心配",
+          "危険",
+          "不安"
+        ],
+        "note": "Pembahasan: [〜恐れがある] = dikhawatirkan / ada potensi bahaya terjadinya bencana."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "この映画は ＿＿ ＿＿ ★ ＿＿ 作られている。\n1: 実話に　2: 忠実に　3: 基づいて　4: 非常に",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？",
+        "answer": "2: 忠実に",
+        "distractors": [
+          "1: 実話に",
+          "3: 基づいて",
+          "4: 非常に"
+        ],
+        "note": "Pembahasan Susunan: この映画は [1: 実話に] [3: 基づいて] [4: 非常に] [★ 2: 忠実に] 作られている。Bintang adalah nomor 2."
+      },
+      {
+        "section": "dokkai",
+        "prompt": "【社内チャット 障害報告】\nエンジニアA: 「14:20頃より、決済サービスとのAPI通信でタイムアウトが頻発しています。原因は先方の認証サーバーの負荷集中と判明しました。現在、当方側でリトライ間隔を延長し、エラーハンドリングを強化する修正ブランチを作成中です。15:00にステージングへ反映します。」",
+        "reading": "どっかい",
+        "question": "エンジニアAが現在行っている対応は何ですか。",
+        "answer": "リトライ間隔を延長しエラー処理を強化する修正コードを作成している",
+        "distractors": [
+          "先方の決済サーバーの電源を直接再起動している",
+          "本番サービスを無期限に全面閉鎖している",
+          "ユーザー全員に返金手続きを完了させた"
+        ],
+        "note": "Pembahasan JTC IT Reading: Engineer menyatakan jelas: 当方側でリトライ間隔を延長しエラーハンドリングを強化する修正ブランチを作成中."
+      },
+      {
+        "section": "choukai",
+        "prompt": "A: 「田中さん、さっき頼んだ見積書、先方に送ってくれた？」\n田中: 「すみません、課長の承認印をいただいてから送ろうと思いまして、まだ机の上にあります。」\nA: 「あ、課長ならさっき外出から戻られたよ。すぐ印鑑もらってきて。」\n田中: 「承知いたしました。」",
+        "reading": "ちょうかい",
+        "question": "田中さんはこの後すぐに何をしますか。",
+        "answer": "課長に見積書の承認印をもらいに行く",
+        "distractors": [
+          "承認印なしで先方にそのままメールする",
+          "見積書を最初から書き直す",
+          "クライアントに電話して断る"
+        ],
+        "note": "Pembahasan Choukai: Instruksi jelas: 'すぐ印鑑もらってきて' -> segera minta stempel persetujuan kacho."
+      }
+    ]
+  },
+  {
+    "tier": "N2",
+    "order": 4,
+    "title": "JLPT N2 — Business & Formal",
+    "title_jp": "日本語能力試験 N2 (上級前)",
+    "rank_title": "Kage Strategist 影",
+    "color": "#a855f7",
+    "time_limit": 8,
+    "boss_id": 31,
+    "boss_hp": 1450,
+    "cpu_mult": 1.25,
+    "description_id": "Tingkat lanjut bisnis & surat kabar: pola kalimat tertulis formal, keigo perusahaan, serta 1.000+ kanji majemuk.",
+    "questions": [
+      {
+        "section": "moji_goi",
+        "prompt": "システムの＿＿ぜいじゃくせい＿＿を特定し、緊急パッチを配信した。",
+        "reading": "ぜいじゃくせい",
+        "question": "「ぜいじゃくせい」の漢字はどれですか。",
+        "answer": "脆弱性",
+        "distractors": [
+          "脆若性",
+          "危弱性",
+          "脆弱正"
+        ],
+        "note": "Pembahasan Japan Tech Career: 脆弱性 (ぜいじゃくせい) = security vulnerability / celah keamanan sistem."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "今回の提携には双方の妥協が＿＿不可欠＿＿だ。",
+        "reading": "ふかけつ",
+        "question": "「不可欠」の読み方はどれですか。",
+        "answer": "ふかけつ",
+        "distractors": [
+          "ふかかん",
+          "ふかげつ",
+          "ふかけち"
+        ],
+        "note": "Pembahasan: 不可欠 (ふかけつ) = mutlak diperlukan / indispensable."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "急激な円安の進行に ( 　 )、輸出関連企業の業績が回復した。",
+        "reading": "ともなって",
+        "question": "( 　 ) に入る最も適切な表現はどれですか。",
+        "answer": "伴って",
+        "distractors": [
+          "従い",
+          "応じて",
+          "沿って"
+        ],
+        "note": "Pembahasan: [~に伴って] = seiring dengan / sejalan dengan perubahan besar (depresiasi mata uang yen)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "彼女の提案は非常に＿＿画期的＿＿だった。",
+        "reading": "かっきてき",
+        "question": "下線部のだいたい同じ意味の表現はどれですか。",
+        "answer": "これまでにないほど新しく革新的",
+        "distractors": [
+          "極めて保守的で伝統的",
+          "実現可能性が極めて低い",
+          "費用が膨大にかかる"
+        ],
+        "note": "Pembahasan: 画期的 (かっきてき) = sangat revolusioner / terobosan yang membuka babak baru."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "重大なセキュリティ事故が発生した以上、サービスを一時停止 ( 　 )。",
+        "reading": "ざるをえない",
+        "question": "( 　 ) に入る最も適切な文法はどれですか。",
+        "answer": "せざるを得ない",
+        "distractors": [
+          "するわけにはいかない",
+          "するっこない",
+          "するべきではない"
+        ],
+        "note": "Pembahasan: 〜ざるを得ない = terpaksa / mau tidak mau harus dilakukan karena kondisi kritis."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "大変恐縮ですが、お客様のご都合による返品には応じ ( 　 )。",
+        "reading": "かねます",
+        "question": "( 　 ) に入るビジネス拒否の敬語表現はどれですか。",
+        "answer": "かねます",
+        "distractors": [
+          "がたいです",
+          "えません",
+          "きれません"
+        ],
+        "note": "Pembahasan Keigo: [Kata kerja akar Masu + かねる] = dengan berat hati tidak dapat kami penuhi (penolakan santun bisnis)."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "新市場への進出を ＿＿ ＿＿ ★ ＿＿ 行われた。\n1: 激しい議論が　2: 重役たちの間で　3: めぐって　4: 連日",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？",
+        "answer": "1: 激しい議論が",
+        "distractors": [
+          "3: めぐって",
+          "2: 重役たちの間で",
+          "4: 連日"
+        ],
+        "note": "Pembahasan Susunan: 新市場への進出を [3: めぐって] [2: 重役たちの間で] [★ 1: 激しい議論が] [4: 連日] 行われた。(Mengenai ekspansi pasar baru, perdebatan sengit berlangsung berhari-hari di antara para eksekutif). Bintang adalah nomor 1."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "プロジェクトが成功したのは ＿＿ ＿＿ ★ ＿＿ ほかならない。\n1: 努力と　2: チーム全員の　3: 団結に　4: たゆまぬ",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？",
+        "answer": "3: 団結に",
+        "distractors": [
+          "2: チーム全員の",
+          "4: たゆまぬ",
+          "1: 努力と"
+        ],
+        "note": "Pembahasan Susunan: プロジェクトが成功したのは [2: チーム全員の] [4: たゆまぬ] [1: 努力と] [★ 3: 団結に] ほかならない。(Keberhasilan proyek tidak lain adalah berkat kerja keras tanpa henti dan kekompakan seluruh anggota tim). Bintang adalah nomor 3."
+      },
+      {
+        "section": "dokkai",
+        "prompt": "【現代のリーダーシップ論】\n近年、トップダウン型の指示命令ではなく、現場の自律性を重んじる「サーバントリーダーシップ」が脚光を浴びている。リーダーの役割は決定を下すこと以上に、メンバーが直面する障害を取り除き、能力を最大限発揮できる環境を整えることにシフトしているのである。しかし、緊急の危機対応においては依然として迅速果断な意思決定が不可欠であり、状況に応じた柔軟なリーダーシップの使い分けが求められる。",
+        "reading": "どっかい",
+        "question": "筆者が主張する現代のリーダーシップとして最も合致するものはどれですか。",
+        "answer": "日常は環境支援を重視しつつ、危機時には迅速果断に決断する柔軟性が必要である",
+        "distractors": [
+          "常にトップダウンで強い命令を下し続けることが最善である",
+          "指示を一切出さず、すべての判断を現場に丸投げすべきである",
+          "危機管理の場面では多数決でじっくり話し合うべきである"
+        ],
+        "note": "Pembahasan Dokkai: Paragraf menyimpulkan: fleksibilitas memadukan dukungan otonomi tim dengan keputusan tegas cepat saat krisis."
+      },
+      {
+        "section": "choukai",
+        "prompt": "上司: 「君、先方の部長へのアポイント、来週の火曜日に取り付けられたかい？」\n部下: 「あいにく火曜日はご出張中とのことでして、水曜日の午後3時であればお時間をいただけるとのことでした。」\n上司: 「そうか、じゃあ水曜日で確定させておいてくれ。」",
+        "reading": "ちょうかい",
+        "question": "部下は次に何をしますか。",
+        "answer": "水曜日午後3時の面談日程を正式に確定させる",
+        "distractors": [
+          "火曜日に出張先まで出向いて直談判する",
+          "アポイントの約束をすべてキャンセルする",
+          "先方の社長に別の連絡を入れる"
+        ],
+        "note": "Pembahasan Choukai: Atasan menyetujui: 'じゃあ水曜日で確定させておいてくれ' (Kalau begitu tolong jadwalkan fix di hari Rabu)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "プロジェクトの進捗に＿＿遅延＿＿が生じている。",
+        "reading": "ちえん",
+        "question": "「遅延」の読み方はどれですか。",
+        "answer": "ちえん",
+        "distractors": [
+          "おくれ",
+          "ちかん",
+          "ちえき"
+        ],
+        "note": "Pembahasan: 遅延 (ちえん) = keterlambatan / delay."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "彼はチームの＿＿けんいんしゃ＿＿として活躍した。",
+        "reading": "けんいんしゃ",
+        "question": "「けんいんしゃ」の漢字はどれですか。",
+        "answer": "牽引車",
+        "distractors": [
+          "牽引者",
+          "兼引車",
+          "検引者"
+        ],
+        "note": "Pembahasan: 牽引 (けんいん) = lokomotif pendorong / penggerak kemajuan tim."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "法律の規定 ( 　 )、厳正に対処いたします。",
+        "reading": "にのっとって",
+        "question": "( 　 ) に入る適切な表現はどれですか。",
+        "answer": "に則って",
+        "distractors": [
+          "に先立って",
+          "を限りに",
+          "を契機に"
+        ],
+        "note": "Pembahasan: [〜に則って] = berlandaskan / sesuai dengan aturan hukum dan adat."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "時代の急速な変化 ＿＿ ＿＿ ★ ＿＿ ならない。\n1: ビジネスモデルも　2: に伴い　3: 変革せざるを　4: 我々の",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？",
+        "answer": "1: ビジネスモデルも",
+        "distractors": [
+          "2: に伴い",
+          "4: 我々の",
+          "3: 変革せざるを"
+        ],
+        "note": "Pembahasan Susunan: 時代の急速な変化 [2: に伴い] [4: 我々の] [★ 1: ビジネスモデルも] [3: 変革せざるを] ならない。Bintang adalah nomor 1."
+      },
+      {
+        "section": "dokkai",
+        "prompt": "【DX推進に関する社内レポート】\nデジタルトランスフォーメーション (DX) の本質は、単に既存の業務を紙からクラウドツールへと置き換えることではない。真のDXとは、データとデジタル技術を活用して顧客体験を根本から再定義し、組織の意思決定スピードを劇的に加速させる企業文化の変革そのものである。ツール導入をゴールと錯覚する組織は、莫大なコストを投じながらも期待した成果を得られない罠に陥りやすい。",
+        "reading": "どっかい",
+        "question": "筆者が警鐘を鳴らしている「DXの罠」とはどのようなことですか。",
+        "answer": "ツールの導入自体を目的化してしまい、組織文化やビジネスの本質的変革を怠ること",
+        "distractors": [
+          "クラウドツールに一切投資せず、すべての業務を紙に戻すこと",
+          "社員全員にプログラミングを強制すること",
+          "顧客の要望を完全に無視して開発を進めること"
+        ],
+        "note": "Pembahasan Dokkai N2: 筆者批判: 'ツール導入をゴールと錯覚する組織は期待した成果を得られない' (terjebak menganggap adopsi tools sebagai tujuan akhir)."
+      },
+      {
+        "section": "choukai",
+        "prompt": "役員: 「来期の新卒採用だが、エンジニア枠を前年比50%増員したいと考えている。採用チームの感触はどうかな。」\n採用責任者: 「国内の母集団形成には限界がございますので、東南アジアを中心とするグローバル人材のダイレクトリクルーティングを並行して強化すべきと存じます。」\n役員: 「なるほど、合理的だ。具体的な提案書を来週までにまとめてくれ。」",
+        "reading": "ちょうかい",
+        "question": "採用責任者はエンジニア増員のためにどのような方針を提案しましたか。",
+        "answer": "国内だけでなく東南アジアなどグローバル人材の直接スカウトを強化する",
+        "distractors": [
+          "エンジニアの採用目標人数を大幅に削減する",
+          "採用基準を極端に下げて未経験者のみを採用する",
+          "国内の大学だけに限定して会社説明会を開く"
+        ],
+        "note": "Pembahasan Choukai N2: Tanggapan recruiter jelas: グローバル人材のダイレクトリクルーティングを並行して強化 (memperkuat direct recruiting talenta global Asia Tenggara)."
+      }
+    ]
+  },
+  {
+    "tier": "N1",
+    "order": 5,
+    "title": "JLPT N1 — Grandmaster Summit",
+    "title_jp": "日本語能力試験 N1 (最上級)",
+    "rank_title": "Schatetsu Kami 言霊神",
+    "color": "#ef4444",
+    "time_limit": 6,
+    "boss_id": 38,
+    "boss_hp": 1650,
+    "cpu_mult": 1.4,
+    "description_id": "Puncak tertinggi JLPT: bahasa sastra, editorial tingkat tinggi, keigo eksekutif, ungkapan klasik, dan 2.000+ kanji.",
+    "questions": [
+      {
+        "section": "moji_goi",
+        "prompt": "過密なスケジュールのため、計画の変更を＿＿余儀なくされた＿＿。",
+        "reading": "よぎなくされた",
+        "question": "「余儀なくされた」の意味として最も適切なものはどれですか。",
+        "answer": "他の選択肢がなく、やむを得ずそうなった (terpaksa harus)",
+        "distractors": [
+          "予期していなかった喜ばしい展開になった",
+          "周囲の強い反対を押し切って強行した",
+          "自然消滅して何も行われなかった"
+        ],
+        "note": "Pembahasan N1 Moji-Goi: [〜を余儀なくされる] = terpaksa harus dilakukan tanpa ada pilihan lain."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "彼の軽率な行動は非難されて＿＿しかるべき＿＿だ。",
+        "reading": "しかるべき",
+        "question": "「しかるべき」の意味として最も適切なものはどれですか。",
+        "answer": "当然そうであるべきだ (wajar dan sudah sepatutnya)",
+        "distractors": [
+          "絶対に避けるべきだ",
+          "許容されるべきだ",
+          "めったにないことだ"
+        ],
+        "note": "Pembahasan: 然るべき (しかるべき) = sudah semestinya / sepatutnya demikian."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "顧客の信頼を裏切るような行為は、企業の存亡に ( 　 ) 重大な問題である。",
+        "reading": "かかわる",
+        "question": "( 　 ) に入る最も適切な表現はどれですか。",
+        "answer": "関わる",
+        "distractors": [
+          "基づく",
+          "則した",
+          "沿った"
+        ],
+        "note": "Pembahasan: [~に関わる] = menyangkut / mempertaruhkan hal vital (存亡に関わる = menyangkut hidup matinya perusahaan)."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "公金を私的に流用するなど、言語道断であり、卑劣 ( 　 )。",
+        "reading": "きわまりない",
+        "question": "( 　 ) に入る極度を表すN1文法はどれですか。",
+        "answer": "極まりない",
+        "distractors": [
+          "極まらない",
+          "きわめる",
+          "きわまりそう"
+        ],
+        "note": "Pembahasan: [〜極まりない] = sangat amat / sungguh tak termaafkan (digunakan untuk emosi kecaman kuat)."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "世界的な金融危機のあおりを受けて、業績不振の老舗企業が倒産を ＿＿ ＿＿ ★ ＿＿ 至った。\n1: 余儀なくされるに　2: 各地で　3: 相次いで　4: までに",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？",
+        "answer": "1: 余儀なくされるに",
+        "distractors": [
+          "2: 各地で",
+          "3: 相次いで",
+          "4: までに"
+        ],
+        "note": "Pembahasan Susunan: 世界的な金融危機のあおりを受けて、業績不振の老舗企業が [2: 各地で] [3: 相次いで] [倒産を] [★ 1: 余儀なくされるに] 至った。Posisi bintang adalah nomor 1."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "彼一流のユーモアは、 ＿＿ ＿＿ ★ ＿＿ 絶妙なものである。\n1: 経験と洞察力が　2: あっての　3: 長年の　4: 豊かな",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？",
+        "answer": "1: 経験と洞察力が",
+        "distractors": [
+          "3: 長年の",
+          "4: 豊かな",
+          "2: あっての"
+        ],
+        "note": "Pembahasan Susunan: 彼一流のユーモアは、 [3: 長年の] [4: 豊かな] [★ 1: 経験と洞察力が] [2: あっての] 絶妙なものである。(Humor khas kelas satunya hanya bisa terwujud berkat pengalaman bertahun-tahun dan daya wawasannya yang kaya). Bintang adalah nomor 1."
+      },
+      {
+        "section": "dokkai",
+        "prompt": "【科学技術と倫理の相克】\n生成AIの飛躍的発展は、生産性の革命的向上をもたらす一方で、著作権の侵害、ディープフェイクによる世論誘導、さらには知的労働の根幹を揺るがす倫理的ジレンマを突きつけている。技術革新のスピードに法規制が追いつかない現状において、求められるのは単なる事後的な規制ではなく、開発思想そのものに人間中心の倫理規範を組み込む「インテグリティ・バイ・デザイン」の確立である。",
+        "reading": "どっかい",
+        "question": "筆者が最も強調している現代のAI技術への向き合い方はどれですか。",
+        "answer": "技術開発の初期構想段階から倫理的規範を設計に組み込むこと",
+        "distractors": [
+          "すべてのAI研究開発を即座に全面禁止すること",
+          "法規制が整うまでAIの社会実装を一切認めないこと",
+          "市場原理にすべてを任せ、規制を一切撤廃すること"
+        ],
+        "note": "Pembahasan Dokkai N1: 筆者強調: '開発思想そのものに人間中心の倫理規範を組み込む「インテグリティ・バイ・デザイン」の確立' (menanamkan etika berpusat pada manusia sejak tahap desain)."
+      },
+      {
+        "section": "choukai",
+        "prompt": "役員: 「今回の不祥事に関する第三者委員会の調査報告書、目を通したが、ガバナンスの欠如を痛烈に批判されているね。」\n広報部長: 「はい。明日午前の記者会見におきましては、弁明に終始することなく、抜本的な再発防止策と経営責任の所在を真摯に表明すべきと存じます。」",
+        "reading": "ちょうかい",
+        "question": "広報部長は明日の記者会見でどのような対応をとるべきだと進言していますか。",
+        "answer": "言い訳をせず、具体的な再発防止策と責任の所在を真摯に示すこと",
+        "distractors": [
+          "自社の正当性を主張して第三者委員会の報告書を否定すること",
+          "記者会見を無期限に延期して騒ぎが収まるのを待つこと",
+          "すべての責任を担当部署の社員個人に帰すること"
+        ],
+        "note": "Pembahasan Choukai N1: 広報部長進言: '弁明に終始することなく、抜本的な再発防止策と経営責任の所在を真摯に表明' (tidak berfokus pada pembelaan diri, melainkan tindakan pencegahan nyata dan tanggung jawab)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "長年の研究がついに実を結び、業界の＿＿礎＿＿を築いた。",
+        "reading": "いしずえ",
+        "question": "「礎」の読み方はどれですか。",
+        "answer": "いしずえ",
+        "distractors": [
+          "もと",
+          "かなめ",
+          "きそ"
+        ],
+        "note": "Pembahasan N1 Kanji: 礎 (いしずえ) = fondasi / batu penjuru peradaban / industri."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "新興勢力の台頭により、市場の勢力図が＿＿塗り替えられた＿＿。",
+        "reading": "ぬりかえられた",
+        "question": "「塗り替えられた」の意味として最も適切なものはどれですか。",
+        "answer": "情勢が劇的に一変した (peta kekuatan berubah drastis)",
+        "distractors": [
+          "表面の色だけが塗り直された",
+          "過去の記録がすべて抹消された",
+          "取引がすべて白紙撤回された"
+        ],
+        "note": "Pembahasan: 勢力図が塗り替えられる = peta kekuatan pasar berubah total."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "幾多の困難を ＿＿ ＿＿ ★ ＿＿ 成功を掴んだ。\n1: 乗り越えての　2: 末に　3: チームの執念が　4: あってこそ",
+        "reading": "ぶんのくみたて",
+        "question": "★に入る番号はどれですか？",
+        "answer": "3: チームの執念が",
+        "distractors": [
+          "2: 末に",
+          "4: あってこそ",
+          "1: 乗り越えての"
+        ],
+        "note": "Pembahasan Susunan: 幾多の困難を [1: 乗り越えての] [2: 末に] [★ 3: チームの執念が] [4: あってこそ] 成功を掴んだ。Bintang adalah nomor 3."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "最高責任者たる者、いかなる緊急事態においても冷静さを失う ( 　 )。",
+        "reading": "まじき",
+        "question": "( 　 ) に入る道義的禁止を表すN1文法はどれですか。",
+        "answer": "べからず",
+        "distractors": [
+          "まじき",
+          "ものか",
+          "ことなし"
+        ],
+        "note": "Pembahasan: 〜べからず = tidak boleh / pantang dilakukan (larangan keras formal)."
+      },
+      {
+        "section": "dokkai",
+        "prompt": "【学術と批評: 言語の変容について】\n言語は固定された規範ではなく、話者の社会的実践の中で絶えず再構築される動的な生態系である。新語や俗語の発生を「乱れ」と断ずる純血主義的言語観は、言語が本来備えている時代適応の柔軟性を看過している。歴史を紐解けば、今日典雅とされる古典語の多くも、当時の日常語が精錬された結果にすぎない。言語の生命力は、規範の墨守ではなく、変容を許容する受容性にこそ宿るのである。",
+        "reading": "どっかい",
+        "question": "筆者の主張と最も合致するものはどれですか。",
+        "answer": "言語の真の生命力は、時代や社会の変化に応じて柔軟に変容していく受容性にある",
+        "distractors": [
+          "すべての新語や俗語を厳格に排除し、古典の文法規則のみを永久に遵守すべきである",
+          "日常会話で使われる言葉には何の価値もなく、学術用語のみが研究に値する",
+          "言語の変化は文化の退廃を意味するため、政府が強制的に統制すべきである"
+        ],
+        "note": "Pembahasan Dokkai N1: 筆者結論: '言語の生命力は、規範の墨守ではなく、変容を許容する受容性にこそ宿る' (daya hidup bahasa terletak pada fleksibilitas beradaptasi dengan perubahan zaman)."
+      },
+      {
+        "section": "choukai",
+        "prompt": "社長: 「経営企画部、新規事業の立ち上げに関して、社内公募制度の応募状況はどうなっているかね。」\n企画部長: 「予想を上回る若手社員からの応募が集まっております。ただ、事業計画の収益モデルに詰めが甘い提案も散見されるため、外部のインキュベーターによるメンターシップを導入し、ブラッシュアップを図る所存です。」\n社長: 「うむ、挑戦の芽を摘まぬよう、手厚い伴走体制を整えてくれたまえ。」",
+        "reading": "ちょうかい",
+        "question": "企画部長は若手の新規事業提案に対してどのような支援策を行う予定ですか。",
+        "answer": "外部の専門メンターによる指導を導入して計画の収益性を磨き上げる",
+        "distractors": [
+          "収益性が甘い提案をすべて即座に不合格として却下する",
+          "若手社員の応募を禁止し、管理職のみに限定する",
+          "社内公募制度そのものを中止する"
+        ],
+        "note": "Pembahasan Choukai N1: 企画部長の対応: '外部のインキュベーターによるメンターシップを導入し、ブラッシュアップを図る' (membimbing dan mematangkan model bisnis bersama mentor profesional luar)."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "新技術の導入によって作業効率が飛躍的に ( 　 )。",
+        "reading": "こうじょう",
+        "question": "( 　 ) に入る最も適切な漢字語はどれですか。",
+        "answer": "向上した",
+        "distractors": ["低下した", "停滞した", "喪失した"],
+        "note": "Pembahasan N1: 向上 (こうじょう) = peningkatan/kemajuan kualitas maupun efisiensi."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "彼の長年の努力を ( 　 )、今回の受賞は当然の結果と言える。",
+        "reading": "おもえば",
+        "question": "N1 formal: 'Mengingat / menimbang kerja kerasnya selama ini':",
+        "answer": "思えばこそ",
+        "distractors": ["思わんばかりに", "思いきや", "思うまじき"],
+        "note": "Pembahasan N1: 〜を思えば / 〜ばこそ menandai alasan kuat di balik pencapaian."
+      },
+      {
+        "section": "moji_goi",
+        "prompt": "会議での発言は、客観的なデータに ( 　 ) ものでなければならない。",
+        "reading": "もとづいた",
+        "question": "Kolokasi N1 'berlandaskan data objektif':",
+        "answer": "基づいた",
+        "distractors": ["背いた", "離れた", "反した"],
+        "note": "Pembahasan N1: 〜に基づく (もとづく) = didasarkan / berlandaskan."
+      },
+      {
+        "section": "bunpo",
+        "prompt": "どんなに困難な状況に陥ろう ( 　 )、諦めるわけにはいかない。",
+        "reading": "とも",
+        "question": "Pola konsesif klasik N1 pasangan kata kerja bentuk Volitional (陥ろう〜):",
+        "answer": "とも",
+        "distractors": ["つつ", "なり", "がてら"],
+        "note": "Pembahasan N1: Volitional + とも / と = bagaimanapun / sekalipun terjadi demikian."
+      }
+    ]
+  }
+]

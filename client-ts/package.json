@@ -1,0 +1,16 @@
+{
+  "name": "schatetsu",
+  "version": "1.0.0",
+  "description": "Schatetsu - Polyglot Language Learning Fighting Game",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "esbuild src/main.ts --bundle --outfile=../web/dist/schatetsu.bundle.js --format=iife --platform=browser",
+    "dev": "esbuild src/main.ts --bundle --outfile=../web/dist/schatetsu.bundle.js --format=iife --platform=browser --watch",
+    "test": "node tests/engine.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.0"
+  }
+}

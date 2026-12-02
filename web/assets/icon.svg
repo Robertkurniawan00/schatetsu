@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="30" fill="#FFF9F2" stroke="#2A2438" stroke-width="6"/>
+  <rect x="56" y="10" width="16" height="18" rx="8" fill="#FFD166" stroke="#2A2438" stroke-width="5"/>
+  <path d="M26 52c0-18 16-30 38-30s38 12 38 30v36c0 14-12 24-26 24H52c-14 0-26-10-26-24V52z" fill="#FF5C77" stroke="#2A2438" stroke-width="6"/>
+  <rect x="34" y="42" width="60" height="34" rx="14" fill="#2A2438"/>
+  <path d="M44 59l7-6 7 6M70 59l7-6 7 6" stroke="#38D9A9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="44" cy="67" r="4" fill="#FF8DA1"/>
+  <circle cx="84" cy="67" r="4" fill="#FF8DA1"/>
+  <text x="64" y="102" font-family="Fredoka, 'Segoe UI', sans-serif" font-weight="900" font-size="22" text-anchor="middle" fill="#FFFFFF">S</text>
+</svg>
